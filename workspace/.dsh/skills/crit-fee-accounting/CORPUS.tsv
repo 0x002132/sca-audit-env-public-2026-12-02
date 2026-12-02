@@ -1,0 +1,23 @@
+finding_id	language	protocol	tags	title
+269	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Liquidation,Oracle Manipulation	56385 sc critical repayment fee can be paid from the pool even when the account has no collateral left
+288	solidity	Audit Comp | Belong	Fee Manipulation	57039 sc critical processing fee logic flaw in paytovenue causes permanent loss of platform revenue
+293	solidity	Audit Comp | Alchemix V3	Liquidation	57122 sc critical mismatch between capped fee and returned fee in resolverepaymentfee&#x20;
+295	solidity	Audit Comp | Alchemix V3	Liquidation	57330 sc critical resolverepaymentfee returns initial fee when fee is greater collateral balance
+300	solidity	Audit Comp | Alchemix V3	Liquidation,Proxy / Upgrade	57441 sc critical repay only fee drain in alchemistv3
+305	solidity	Audit Comp | Alchemix V3	Denial of Service,Fee Manipulation,Liquidation	57617 sc critical protocol paid repayment fee transfer allows draining of protocol myt yield&#x20;
+321	javascript	Audit Comp | Alchemix V3	Liquidation	58036 sc critical incorrect fee deduction may drain collateral pool when account balance is insufficient
+323	solidity	Audit Comp | Alchemix V3	Liquidation	58125 sc critical repayment fee overpayment from pooled collateral
+328	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Liquidation,Proxy / Upgrade	58234 sc critical there is a problem related ot repayment fee overpayment can lead to protocol insolvency
+331	solidity	Audit Comp | Alchemix V3	Integer Overflow,Liquidation	58280 sc critical repayment s fee is charged from other users causing the contract to fail when the myt total balance of a user cannot cover the fee
+332	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Liquidation,Precision Loss	58288 sc critical incorrect fee payment logic leads to underpayment&#x20;
+334	solidity	Audit Comp | Alchemix V3	Liquidation	58306 sc critical repayment fee not adjusted for insufficient collateral
+335	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Liquidation	58320 sc critical incorrect fee return value in resolverepaymentfee enables fund theft under extreme conditions
+337	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Liquidation	58338 sc critical alchemistv3 repayment fee can exceed remaining collateral leading to position insolvency
+342	solidity	Audit Comp | Alchemix V3	Liquidation	58464 sc critical repayment fee paid from protocol funds when user collateral is depleted
+343	solidity	Audit Comp | Alchemix V3	Liquidation	58507 sc critical repayment fee after forcerepay could result in socialized loss during global undercollateralization
+348	solidity	Audit Comp | Alchemix V3	Liquidation,Oracle Manipulation,Precision Loss	58573 sc critical alchemistv3 repayment fee cross account theft vulnerability
+356	solidity	Audit Comp | Alchemix V3	Liquidation	58793 sc critical repayment fee overpayment from global collateral pool
+505	unknown	Audit Competition | ENS	Weird ERC20	91640 w a critical bulk renewal signs a different label than the name displayed so the fee renews an unintended name displayed vs signed mismatch&#x20;
+513	javascript	Audit Competition | ENS	Weird ERC20	91724 w a critical extending a name from the address page renews the ensip 15 normalized twin while every screen shows the raw indexer name so the fee extends someone else s registration
+682	javascript	Mitigation Audit | Folks Finance	Cross Chain,Fee Manipulation	Mitigation Audit _ Folks Finance 34929 - [Smart Contract - Critical] Accounting Discrepancy in Fee R
+72804	unknown	Cyfrin Majority Protocol		Users can participate in an infinite number of games they haven't joined, bypassing all entry fee requirements while still becoming winners and claiming prizes

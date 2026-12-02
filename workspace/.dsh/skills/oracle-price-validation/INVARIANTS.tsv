@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the priced accounting state	the oracle or feed whose value enters state	every external price must be validated for range, staleness, sign, decimals and zero-answer before it can move value	one unvalidated check lets the feed mover reprice accounts at will
+the validation set	a protocol user repriced from the feed	two consumers of one price must validate it identically or the difference must be named	two validation sets on one value are two-components-one-state

@@ -1,0 +1,12 @@
+{
+  "name": "sca-audit",
+  "displayName": "Smart Contract Audit",
+  "description": "Smart contract security auditing environment for Antigravity: thinking stances, P0-P8 audit spine, lifecycle guardrails, learned playbook injection, and 100%-parity stage runner over SMART_CONTRACT_AUDIT gates.",
+  "version": "1.0.0",
+  "author": "SMART_CONTRACT_AUDIT",
+  "suggestedPrompts": [
+    "Resume the active smart contract audit run and report live state and next high-yield unit",
+    "Run index-first reconnaissance (type, map, codebook, axioms) on the current target scope",
+    "Validate current COVERAGE.tsv rows and candidate claims through eval_rows and blind_guard"
+  ]
+}

@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the accounting mid-update	the counterparty whose transfer is being processed	no external code may run between the state write and its resync	the callback reads half-written accounting and extracts or double-spends the difference
+the reentered path	any caller of the hook token	the write of the moving value must precede every external call on its path	the second call sees the pre-write state and moves the same value twice

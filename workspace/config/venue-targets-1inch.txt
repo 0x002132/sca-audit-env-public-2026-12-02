@@ -1,0 +1,8 @@
+https://github.com/1inch/limit-order-protocol/tree/4.3.4
+https://github.com/1inch/fusion-protocol/tree/3.1.1
+https://github.com/1inch/token-plugins/tree/2.0.0
+https://github.com/1inch/farming/tree/4.0.0
+https://github.com/1inch/delegating/tree/2.0.0
+https://github.com/1inch/solana-crosschain-protocol/tree/1.1.0
+https://github.com/1inch/solana-crosschain-protocol
+https://github.com/1inch/solana-fusion/tree/1.0.0-release

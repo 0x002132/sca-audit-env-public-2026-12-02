@@ -1,0 +1,23 @@
+# One vocabulary, read by every gate and prompt. Columns: section, id, definition, aliases.
+# section: shape | problem_class | direction
+# A plugin that hardcodes one of these lists is a second copy, and a second copy drifts.
+shape	window	value moves with no state write, then a call	compose_with required
+shape	finality	two components disagree about when a value is final	compose_with required
+shape	composition	one defect bounds the loss, a second defect lands it	compose_with required
+shape	theft	value moved to an address that did not pay for it	
+shape	freeze	value or authority nothing can move	removers= and recovery= required
+shape	accounting	a rate, index, cap or balance stops describing the assets	identity= required
+shape	insolvency	spend and credit diverge so a later honest exit cannot be paid	identity= required
+problem_class	accounting-state-corruption	the identity no longer describes the assets; victim pool and depositors	
+problem_class	unreachable-state	value or authority exists that no function can move; victim the party it belongs to	
+problem_class	wrong-outcome	a legitimate flow completes with a different result than it returned; victim that user	
+problem_class	insolvency	spend or credit diverges so a later honest exit cannot be paid; victim the exiting user	
+problem_class	ordering	same inputs, different state by which lands first; victim the later arrival	
+problem_class	config	a deployment or setup parameter makes a path dead or a rate wrong; victim its user	
+problem_class	authority	a key that should not move value can; victim the user whose value it moves	
+problem_class	value-capture	the only harm is that an address ends with value another paid; pays zero novelty here	refused as a claim
+direction	P->U	protocol to any user (protocol acts, user loses)	protocol-to-user
+direction	U->U	any user to any user (both records stay locally valid)	any-user-to-user
+direction	U->P	any user to the protocol	any-user-to-protocol
+direction	U->{U,P}	any user to user and protocol (each side blind to the other's loss)	any-user-to-both
+direction	A->U{impact U,P}	protocol code/function or authority to any user, impact on user and protocol	authority-to-user

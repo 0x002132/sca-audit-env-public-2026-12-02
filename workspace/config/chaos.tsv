@@ -1,0 +1,19 @@
+# The chaos classes: what an attacker can make the program do that its own arithmetic no longer describes.
+# Columns: chaos_id, class, identity_broken, actor, needs_trust, visible_to (who can see the state: protocol|user|both|neither), hidden_test (the executed timeline that shows the class), problem_class
+# A claim names one chaos_id in chaos=; judge() refuses an unknown id, a problem_class that disagrees with the row, and a hidden_from that contradicts visible_to.
+chaos_id	class	identity_broken	actor	needs_trust	visible_to	hidden_test	problem_class
+CH01	window-take	which step owns the value between two steps of another actor's flow	attacker	none	neither	two-step timeline: step 1 leaves value addressable, step 2 of another flow reads it before settlement	ordering
+CH02	finality-race	one component's settlement is final only after its dependency	attacker	none	protocol	component A settles and pays while component B's result is still pending	wrong-outcome
+CH03	composition	two individually bounded defects compose into an unbounded loss	attacker	none	neither	two timelines run in sequence; neither alone pays, the second reads the first's residue	accounting-state-corruption|insolvency
+CH04	identity-break	the accounting sum equals the real balance	attacker	none	neither	a sibling writer changes one side of the sum and the promoted reading never recomputes	accounting-state-corruption
+CH05	direct-theft	value belongs to the address that paid for it	attacker	none	neither	a value exit pays an address that did not fund the position	accounting-state-corruption
+CH06	permanent-freeze	a state has a remover for every path that can set it	attacker	none	user	enumerate every remover, then show the path the attacker takes has none	unreachable-state
+CH07	claim-after-backing	claims are backed by value that has not left	attacker	none	both	mint or keep a claim, then move the backing out in the same flow	insolvency
+CH08	authority-bypass	who may move value is enforced on every entry	attacker	none	both	the guarded entry and the unguarded sibling reach one state	authority
+CH09	config-delta	deployed parameters bound the reachable values	attacker	none	both	compare the deployed value with the documented one; the delta is the reach	config
+CH10	signature-replay	a signed payload is valid once, on one chain, for one target	attacker	none	both	resubmit the same signature to a sibling target, a second nonce window or another chain	authority
+CH11	revert-as-leak	a failed call reveals nothing the caller did not already hold	attacker	none	protocol	send a value that makes the target revert; read the plaintext back out of the calldata	ordering
+CH12	parallel-settlement	multi-component settlement is atomic	attacker	none	protocol	the second component is submitted before the first is known to succeed	wrong-outcome
+CH13	library-divergence	one rule is evaluated the same way off-chain and on-chain	attacker	none	protocol	one acceptance set off-chain (v=0/1, high-s) refused on-chain; the caller's data becomes public	wrong-outcome
+CH14	event-versus-state	an indexer's record equals the on-chain state	attacker	none	both	an event carries a caller-supplied field that the state writes differently, and the indexer trusts the event	accounting-state-corruption
+CH15	trust-role-deviation	the trusted role behaves as documented	trust	none	both	if the harm needs the trusted party to deviate, the row is a centralization note, not a finding	authority

@@ -1,0 +1,100 @@
+{
+  "program": "hackenproof",
+  "display_name": "HackenProof smart-contract severity matrix (classification quoted from four submitted reports: ember queue freeze, swap-vm opcode divergence, 1inch ERC-721 proxy, nado slow-mode fees)",
+  "source": "the four reports attached by the operator 2026-11-17; payout numbers are per-program and live on each program page \u2014 this file carries the classification, not the purse",
+  "currency": "USD",
+  "rounding": {
+    "nearest": 0,
+    "ties": "up",
+    "floor": 0,
+    "cap": 0,
+    "floor_requires_external_path": false
+  },
+  "severity": {
+    "Critical": "theft of or permissionless freeze of user principal (an exit that can never be mined, funds moved to a party that did not pay)",
+    "High": "loss of funds up to 100% of the affected position, including a position sold for a fraction of its signed price",
+    "Medium": "loss of protocol-owned funds (not user principal) permanently locked without an upgrade, OR the contract fails to deliver its advertised function / griefing with cost",
+    "Low": "no loss of funds"
+  },
+  "likelihood": {
+    "Probable": "trivial or deterministic: any user action, no race, no privilege",
+    "Possible": "low difficulty, needs a counterpart or a specific state that ordinary operation reaches",
+    "Rare": "needs a privileged role or several coordinated parties"
+  },
+  "matrix": {
+    "Critical": {
+      "Probable": 0,
+      "Possible": 0,
+      "Rare": 0
+    },
+    "High": {
+      "Probable": 0,
+      "Possible": 0,
+      "Rare": 0
+    },
+    "Medium": {
+      "Probable": 0,
+      "Possible": 0,
+      "Rare": 0
+    },
+    "Low": {
+      "Probable": 0,
+      "Possible": 0,
+      "Rare": 0
+    }
+  },
+  "modifiers": [
+    {
+      "key": "mod_permanent",
+      "label": "permanent, unfixable without upgrade",
+      "factor": 1.25,
+      "trigger": "locked funds or a denied feature with no on-chain remedy short of an implementation upgrade (quoted: permanent, unfixable-without-upgrade nature)"
+    },
+    {
+      "key": "mod_growing",
+      "label": "the loss grows with usage",
+      "factor": 1.1,
+      "trigger": "every new ordinary action adds to the locked or lost amount (quoted: grows with usage, monotonic increase)"
+    },
+    {
+      "key": "mod_recovery_path",
+      "label": "a documented recovery path exists",
+      "factor": 0.75,
+      "trigger": "the documented next step returns the funds or restores the feature"
+    }
+  ],
+  "classification_rules": [
+    "loss of user principal beats everything; protocol-owned loss is Medium at most",
+    "feature denial with cost is Medium (contract fails to deliver its advertised function)",
+    "permanent and unfixable-without-upgrade raises the band within its class, it does not cross into principal",
+    "the venue's own bands apply, not another venue's numbers"
+  ],
+  "freeze_likelihood_drop": 0,
+  "not_eligible": [
+    {
+      "key": "privileged_only",
+      "rule": "the path needs a role the reporter cannot reach"
+    },
+    {
+      "key": "not_normal_operation",
+      "rule": "the bug does not fire in normal operation"
+    },
+    {
+      "key": "no_fund_loss",
+      "rule": "no principal or protocol-owned value is lost or locked"
+    }
+  ],
+  "poc_required": {
+    "Critical": true,
+    "High": true,
+    "Medium": true,
+    "Low": false
+  },
+  "out_of_scope_components": [
+    "none declared in the four reports"
+  ],
+  "edge_cases": [
+    "payout table is per program; re-band each claim against its program page before submitting",
+    "evidence standard these reports hold: 100 percent certainty from storage-proven facts, a multi-point historical storage timeline for permanence, the release known-issues list checked for duplicates, and a control that removes the harm"
+  ]
+}

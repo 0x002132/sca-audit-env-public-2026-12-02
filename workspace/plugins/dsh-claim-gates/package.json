@@ -1,0 +1,17 @@
+{
+  "name": "dsh-claim-gates",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The three gates AGENTS.md names by moment and no tool owned: design_gate (does the claim answer the venue's design questions), novelty_gate (is it already known or duplicated), impact_check (what breaks before a destructive change). Each returns the script's exit code, so a claim cannot be waved through in prose.",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "keywords": ["dsh", "dsh-plugin", "audit", "gate"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

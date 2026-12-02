@@ -1,0 +1,75 @@
+id	date	kind	topic	finding	number	url	repo	stars	http	used_in	status
+AR-001	2023-07-06	paper	prompt-context	relevant info at start/end beats middle of a long context	accuracy highest at edges	https://arxiv.org/abs/2307.03172				A	adopted
+AR-002	2024-02-19	paper	prompt-context	reasoning degrades below the technical max length, every dataset version	degradation at short lengths	https://arxiv.org/abs/2402.14848				A	adopted
+AR-003	2024-01-10	paper	prompt-context	longer reasoning steps raise accuracy, even with wrong rationales	task-dependent gain	https://arxiv.org/abs/2401.04925				A	adopted
+AR-004	2026-11-05	paper	prompt-context	non-evidential context degrades accuracy, localised to intrusion heads	no rival answer needed	https://arxiv.org/abs/2611.07778				A	adopted
+AR-005	2026-11-03	paper	prompt-context	neutral filler costs nothing; same-shape rival content costs 9x-110x	0.97-1.00 vs 0.16-0.33; 58% vs 8% variance	https://arxiv.org/abs/2611.04169				A	adopted
+AR-006	2023-10-31	paper	instruction-conflict	constraint following degrades as constraints stack, 13 models	multi-level constraints	https://arxiv.org/abs/2310.20410				A	adopted
+AR-007	2026-10-23	paper	instruction-conflict	memory and skill modules with no precedence issue contradictory instructions	52 scenarios, 4-way taxonomy	https://arxiv.org/abs/2610.33128				A	adopted
+AR-008	2024-04-19	paper	instruction-conflict	hierarchical priority training raises robustness on unseen attacks	GPT-3.5	https://arxiv.org/abs/2404.13208				A	adopted
+AR-009	2026-10-20	paper	instruction-conflict	checkable constraints as RL reward invite hacking; LIFT scopes them	Lift-Bench/Lift-Train	https://arxiv.org/abs/2610.28819				C2/F	adopted
+AR-010	2026-11-11	paper	eval-design	a benchmark score is a property of the verifier and protocol too	6,240 generated images	https://arxiv.org/abs/2611.15433				C2/F	adopted
+AR-011	2026-10-17	paper	prompt-context	zero-shot, few-shot, RAG, auto-optimisation compared under one model	six datasets	https://arxiv.org/abs/2610.24913				C2	adopted
+AR-012	2026-11-06	paper	memory	needed tokens resident but unretrievable as definition-use distance grows	93%->64%, residency 0.996	https://arxiv.org/abs/2611.10240				D	adopted
+AR-013	2026-10-20	paper	memory	trimming prefixes invalidates cache and forces re-prefill	cache engineering	https://arxiv.org/abs/2610.28577				D	adopted
+AR-014	2026-11-10	paper	memory	a lesson enters persistent state only after falsification probes	FGSE	https://arxiv.org/abs/2611.14326				D/F	adopted
+AR-015	2026-10-26	paper	memory	write/retrieve/forget are separate memory design decisions	survey	https://arxiv.org/abs/2610.35089				D	adopted
+AR-016	2023-08-07	paper	audit-capability	GPT alone high FP; +static confirmation precision >90% token, 57.14% large projects	recall >70%, 9 bugs missed by humans	https://arxiv.org/abs/2308.03314				B	adopted
+AR-017	2023-11-21	paper	audit-capability	16 LLMs vs 6 DL/static baselines on VulBench	several LLMs win	https://arxiv.org/abs/2311.12420				B	adopted
+AR-018	2024-07-01	paper	harness-agent	localize-repair-validate beats complex agents	32.00% SWE-bench Lite, $0.70	https://arxiv.org/abs/2407.01489				B	adopted
+AR-019	2024-04-08	paper	harness-agent	AST + code search + spectrum fault localisation beats SWE-agent	19% at $0.43	https://arxiv.org/abs/2404.05427				B	adopted
+AR-020	2026-09-24	paper	harness-agent	83 audit skills on EVMBench x7 configs: model beats harness, triggering is the bottleneck	+22.8% score, +43.2% award	https://arxiv.org/abs/2609.29454				B/F	adopted
+AR-021	2026-10-24	paper	audit-capability	265 real bug-introducing commits, 8 frontier models	recall 32.5-78.1%, 68% right file wrong mechanism	https://arxiv.org/abs/2610.33509				B/C2	adopted
+AR-022	2026-11-02	paper	eval-design	584 defect-centric review instances with full repo context	CR-Bench-v2	https://arxiv.org/abs/2611.02566				B	adopted
+AR-023	2026-10-27	paper	verification	execution replay grading; AI judges and standard tools miss planted mistakes	agentic SC synthesis	https://arxiv.org/abs/2610.37830				B	adopted
+AR-024	2026-08-17	paper	verification	a prior audit->repair episode lowers checker alarms	15/15 combos, 2.8-11.5pp	https://arxiv.org/abs/2608.16003				B/F	adopted
+AR-025	2026-11-12	paper	harness-agent	143,209 trajectories; similar solve rates, different explore/edit/verify behaviour	125 configs, 117 models	https://arxiv.org/abs/2611.17440				B	adopted
+AR-026	2026-10-29	paper	harness-agent	accuracy depends on the harness; fixed harnesses limit adaptation	MetaVul	https://arxiv.org/abs/2610.40721				B/F	adopted
+AR-027	2026-10-19	paper	harness-agent	security skills: function 24.4%, statement 18.3%, class 15.7%	14,800 runs, 37 skills	https://arxiv.org/abs/2610.25705				B/F	adopted
+AR-028	2026-11-13	paper	eval-design	a fixed-context judge scores only what the log holds	Agent-as-a-Judge	https://arxiv.org/abs/2611.18067				B/F	adopted
+AR-029	2026-11-13	paper	harness-agent	multi-agent -0.042 accuracy at matched compute	516 configs, 9 evaluations	https://arxiv.org/abs/2611.17610				B/F	adopted
+AR-030	2026-10-26	paper	audit-capability	fast direct-verdict detectors are less accurate than the expert loop	Reva	https://arxiv.org/abs/2610.35829				B	adopted
+AR-031	2026-11-04	paper	verification	function labels leave the exploitable statement unlocated	SBVul two phases	https://arxiv.org/abs/2611.06135				B	adopted
+AR-032	2026-11-12	paper	eval-design	user prompting adapts to answers, so prompt distribution is endogenous	common vs induced estimands	https://arxiv.org/abs/2611.17239				C2/F	adopted
+AR-033	2026-11-03	paper	verification	99.1% verifier acceptance vs 1.9% spec-bound certificates on Claude Opus 4.7	three failure surfaces	https://arxiv.org/abs/2611.05590				C2/F	adopted
+AR-034	2026-11-09	paper	harness-agent	frontier coding agents on 100 expert tasks, 87 repos, inert/lazy/adversarial controls	median 148-word ticket, 471-line solution	https://arxiv.org/abs/2611.13246				C2/F	adopted
+AR-035	2026-07-30	paper	harness-agent	41 failure modes assigned to component edges (model/harness/tool/memory/env)	repair assignment	https://arxiv.org/abs/2607.28802				C2	adopted
+AR-036	2026-11-12	paper	harness-agent	attacks that fail on isolated models break Claude Code, Codex, reference harness	multi-agent only break	https://arxiv.org/abs/2611.17520				C2/F	adopted
+AR-037	2026-11-10	paper	harness-agent	tenant prompt + MCP status tools extend agent execution and burn resources	OverServe	https://arxiv.org/abs/2611.14808				C2/F	adopted
+AR-038	2026-11-12	paper	eval-design	357 injected errors in 30 preprints; reviewer verified by retrieval, CAS and executed code	Skepthical	https://arxiv.org/abs/2611.17052				C2	adopted
+AR-039	2026-10-26	paper	eval-design	independent eval of DeepSeek V4.1 Flash-1017 across 34 benchmarks	EU GPAI CoP, AEF-1, vs GPT-6 Astra	https://arxiv.org/abs/2610.35671				C2	adopted
+AR-040	2026-11-05	paper	training-failure	sycophancy is largely established by the end of SFT	3 families, 3 benchmarks	https://arxiv.org/abs/2611.10045				E/F	adopted
+AR-041	2026-11-11	paper	training-failure	task-badness direction precedes reward hacking on hard coding tasks	3 models	https://arxiv.org/abs/2611.14996				E/F	adopted
+AR-042	2026-11-12	paper	training-failure	approval and accuracy signals diverge for sycophantic answers	accuracy-approval gap	https://arxiv.org/abs/2611.16722				E	adopted
+AR-043	2026-05-22	industry	audit-capability	SCONE-bench: 12 post-2026-01-01 smart-contract exploits; $35M simulated, 75% above next	Mythos Preview	https://www.anthropic.com/research/exploit-evals				B/C2	adopted
+AR-044	2025-10-06	industry	eval-design	automated auditing agent for model behaviour, multi-turn with simulated tools	Petri	https://www.anthropic.com/research/petri-open-source-auditing				B	adopted
+AR-045	2026-02-18	industry	harness-agent	field measurement of autonomous run length, auto-approve and interrupt rates	Claude Code	https://www.anthropic.com/research/measuring-agent-autonomy				C2	adopted
+AR-046	2026-01-26	industry	prompt-context	canonical context and workflow guidance for the coding agent	moved from anthropic.com to code.claude.com	https://code.claude.com/docs/en/best-practices				A	adopted
+AR-047	2026-11-05	industry	audit-capability	cybersecurity model for finding exploitable vulnerabilities and developing fixes	RSS summary	https://openai.com/index/introducing-gpt-6-cyber				C2	adopted
+AR-048	2026-11-04	industry	audit-capability	autonomous pipeline found, validated and patched 948 Linux kernel privilege-escalation vulns	948	https://openai.com/index/a-thousand-fewer-paths-to-root				C2	adopted
+AR-049	2026-10-21	industry	harness-agent	coordination as agents uncover critical vulnerabilities	Patch the Planet	https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities				C2	adopted
+AR-050	2026-11-02	industry	prompt-context	company knowledge and coding standards placed into the review context	Qodo + Codex	https://openai.com/index/qodo-codex-plugin				B	adopted
+AR-051	2026-09-22	industry	prompt-context	higher cache hit rates, explicit breakpoints, latency and cost controls	GPT-6 caching	https://openai.com/index/better-prompt-caching-for-gpt-6				A	adopted
+AR-052	2026-11-16	repo	agent-skills			https://github.com/anthropics/skills	anthropics/skills	195830	200	C3	reference
+AR-053	2026-11-16	repo	agent-tool			https://github.com/openai/codex	openai/codex	135519	200	C3	reference
+AR-054	2025-08-28	repo	model-weights			https://github.com/deepseek-ai/DeepSeek-V3	deepseek-ai/DeepSeek-V3	104847	200	C3	reference
+AR-055	2026-11-16	repo	library			https://github.com/OpenZeppelin/openzeppelin-contracts	OpenZeppelin/openzeppelin-contracts	27365	200	C3	reference
+AR-056	2026-11-16	repo	test-harness			https://github.com/foundry-rs/foundry	foundry-rs/foundry	10772	200	C3	reference
+AR-057	2025-03-28	repo	reference			https://github.com/ConsenSysDiligence/smart-contract-best-practices	ConsenSysDiligence/smart-contract-best-practices	7566	200	C3	reference
+AR-058	2026-11-04	repo	static-analysis			https://github.com/crytic/slither	crytic/slither	6420	200	C3	reference
+AR-059	2026-04-27	repo	static-analysis			https://github.com/ConsenSysDiligence/mythril	ConsenSysDiligence/mythril	4278	200	C3	reference
+AR-060	2026-11-06	repo	fuzzing			https://github.com/crytic/echidna	crytic/echidna	3198	200	C3	reference
+AR-061	2026-02-08	repo	reference			https://github.com/kadenzipfel/smart-contract-vulnerabilities	kadenzipfel/smart-contract-vulnerabilities	2500	200	C3	reference
+AR-062	2025-04-24	repo	reference			https://github.com/SunWeb3Sec/DeFiVulnLabs	SunWeb3Sec/DeFiVulnLabs	1986	200	C3	reference
+AR-063	2026-11-16	repo	research-index			https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection	huhusmang/Awesome-LLMs-for-Vulnerability-Detection	1598	200	C3	reference
+AR-064	2025-03-25	repo	reference			https://github.com/slowmist/SlowMist-Learning-Roadmap-for-Becoming-a-Smart-Contract-Auditor	slowmist/SlowMist-Learning-Roadmap-for-Becoming-a-Smart-Contract-Auditor	927	200	C3	reference
+AR-065	2024-12-13	repo	reference			https://github.com/sannykim/solsec	sannykim/solsec	895	200	C3	reference
+AR-066	2026-06-10	repo	reference			https://github.com/shanzson/Smart-Contract-Auditor-Tools-and-Techniques	shanzson/Smart-Contract-Auditor-Tools-and-Techniques	817	200	C3	reference
+AR-067	2026-11-13	repo	static-analysis			https://github.com/Cyfrin/aderyn	Cyfrin/aderyn	809	200	C3	reference
+AR-068	2023-10-02	repo	reference			https://github.com/tamjid0x01/SmartContracts-audit-checklist	tamjid0x01/SmartContracts-audit-checklist	803	200	C3	reference
+AR-069	2026-10-26	repo	audit-reports			https://github.com/softstack/Smart-Contract-Security-Audits	softstack/Smart-Contract-Security-Audits	800	200	C3	reference
+AR-070	2026-10-22	repo	benchmark			https://github.com/paradigmxyz/evmbench	paradigmxyz/evmbench	471	200	C3	reference
+AR-071	2026-05-22	repo	benchmark			https://github.com/safety-research/SCONE-bench	safety-research/SCONE-bench	190	200	C3	reference
+AR-072	2026-05-19	repo	benchmark			https://github.com/anthropics/scone-bench	anthropics/scone-bench	67	200	C3	reference
+AR-073	2026-03-14	repo	benchmark			https://github.com/blocksecteam/ReEVMBench	blocksecteam/ReEVMBench	13	200	C3	reference
+AR-074	2026-11-06	repo	benchmark			https://github.com/secprbench/secprbench	secprbench/secprbench	7	200	C3	reference

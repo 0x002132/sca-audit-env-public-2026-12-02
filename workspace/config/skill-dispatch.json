@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "skills": {
+    "audit-report": {
+      "trigger": "writing or repairing a finding report",
+      "priority": "always",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "foundry": {
+      "trigger": "Solidity PoC, fork test, -vvvv trace",
+      "priority": "always",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "assumptions": {
+      "trigger": "before trusting a target's docs or a mock",
+      "priority": "P1",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "rule-overlap": {
+      "trigger": "two rules or two skills disagree",
+      "priority": "P2",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "floorplan": {
+      "trigger": "mapping a codebase before hunting",
+      "priority": "P1",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "ctx-doctor": {
+      "trigger": "context-mode failure",
+      "priority": "P2",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "ctx-stats": {
+      "trigger": "token savings question",
+      "priority": "P2",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "ctx-upgrade": {
+      "trigger": "context-mode upgrade request",
+      "priority": "P2",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "diagram-design": {
+      "trigger": "presenting architecture or a flow",
+      "priority": "P2",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "find-skills": {
+      "trigger": "a task with no matching installed skill",
+      "priority": "P2",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "lending-erc4626-share-inflation": {
+      "trigger": "vault/staking share pricing, donation, zero-share rounding",
+      "priority": "P1",
+      "area": "lending",
+      "language": "solidity",
+      "status": "proven"
+    },
+    "plugin-author": {
+      "trigger": "adding a tool, hook or command to the workspace plugin",
+      "priority": "P2",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "mcp-author": {
+      "trigger": "adding an MCP server or debugging one that never lists tools",
+      "priority": "P2",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "code-scan": {
+      "trigger": "first contact with a repo, before any hypothesis",
+      "priority": "always",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "critical-path": {
+      "trigger": "choosing severity, or a candidate drifting to medium/low",
+      "priority": "always",
+      "area": "cross-cutting",
+      "language": "any",
+      "status": "draft"
+    },
+    "proxy-initialization": {
+      "trigger": "upgradeable proxy, initializer, clone",
+      "priority": "P1",
+      "area": "upgrade",
+      "language": "solidity",
+      "status": "draft"
+    },
+    "signature-replay": {
+      "trigger": "off-chain signature verification, permit, relayer",
+      "priority": "P1",
+      "area": "auth",
+      "language": "solidity",
+      "status": "draft"
+    },
+    "loop-engineering": {
+      "area": "cross-cutting",
+      "language": "any",
+      "status": "proven",
+      "when": "a round closes and nothing resumes; a closing sentence is proposed as a stop; a second harness is proposed"
+    },
+    "verification-before-claim": {
+      "area": "cross-cutting",
+      "language": "any",
+      "status": "proven",
+      "when": "about to claim a row is proven, a gate passes, a fix works, or a round is done"
+    },
+    "eoa-boundary": {
+      "trigger": "EOA boundary: tx.origin, code.length/extcodesize gates, EOA admin, EIP-7702 delegation, ERC-4337 validation",
+      "priority": "P1",
+      "area": "auth",
+      "language": "solidity",
+      "status": "draft"
+    },
+    "ai-post-training": {
+      "trigger": "post-training recipe: task contract, verifier, data, SFT, RLVR, eval gate",
+      "priority": "P2",
+      "area": "ai-engineering",
+      "language": "any",
+      "status": "recipe"
+    },
+    "hunt-interaction-timing": {
+      "trigger": "interaction timing, window, interleaving, ordering gap, stale value, two components one state; when a round found only fail-closed guards",
+      "phase": "hunt"
+    },
+    "micro-gap-cognition": {
+      "trigger": "wei, dust, rounding direction, off-by-one, truncation, sentinel collision, tautology, boundary parameter; when numbers are rounded or a sweep finds nothing",
+      "phase": "hunt"
+    },
+    "accounting-corruption-removal-flows": {
+      "trigger": "delete, remove, reset, clear, close, revoke adjacent to total/sum/count/share/reward/debt; quota or liquidity accounting",
+      "phase": "hunt"
+    },
+    "first-depositor-inflation": {
+      "trigger": "totalSupply == 0, convertToShares, convertToAssets, pricePerShare, ERC4626 vault share pricing",
+      "phase": "hunt"
+    },
+    "chained-multi-defect": {
+      "trigger": "two individually bounded rows on one value path; chain, compose, bypass chain",
+      "phase": "hunt"
+    },
+    "oracle-price-validation": {
+      "trigger": "oracle, price feed, latestRoundData, signedPrice, rate, basefee entering accounting",
+      "phase": "hunt"
+    },
+    "quote-execution-slippage": {
+      "trigger": "quote, rate, deadline, minAmountOut, maxFee computed at one step and consumed at another",
+      "phase": "hunt"
+    },
+    "duplicate-entry-state-reset": {
+      "trigger": "reset/re-enroll adding to push/add/enqueue collections; duplicate entries",
+      "phase": "hunt"
+    },
+    "static-domain-separator-replay": {
+      "trigger": "DOMAIN_SEPARATOR, eip712Domain, chainId, cached separator, cross-chain replay",
+      "phase": "hunt"
+    },
+    "timelock-queue-cancellation": {
+      "trigger": "timelock, queue, schedule, execute, cancel, proposal",
+      "phase": "hunt"
+    },
+    "concurrent-fulfillment-overwrite": {
+      "trigger": "fulfillment, requestId, houseId, overwrite, concurrent, slot key",
+      "phase": "hunt"
+    },
+    "precondition-band-high": {
+      "trigger": "role-gated, whitelisted, registered, resolver, relayer, delay, timelock, precondition, authorized caller, privileged trigger on a loss path",
+      "phase": "hunt"
+    },
+    "housekeeping-exit-missing-bounds": {
+      "trigger": "rescue, sweep, recover, drain, cleanup, refund, stray, leftover, housekeeping, emergency exit",
+      "phase": "hunt"
+    },
+    "jit-yield-observation-window": {
+      "trigger": "rate clock, yield accrual, observation, lastUpdated, checkpoint, harvest, sync, reward per share",
+      "phase": "hunt"
+    },
+    "settlement-void-no-verification": {
+      "trigger": "settle, finalize, close, markDone, commit, attestation without dependent-state verification",
+      "phase": "hunt"
+    },
+    "fee-window-bad-debt-composition": {
+      "trigger": "fee drift, queued claims, withdrawal fee, last writer, absorption, bad debt, N requests one price",
+      "phase": "hunt"
+    },
+    "zombie-weight-debt-socialization": {
+      "trigger": "config change, weight update, zero weight, freeze claims, socialized loss, zombie position",
+      "phase": "hunt"
+    },
+    "transfer-hook-callback-reentrancy": {
+      "trigger": "transfer hook, tokensReceived, onTransferReceived, callback, ERC777, ERC1363, plugin notification",
+      "phase": "hunt"
+    },
+    "integration-lock-bypass": {
+      "trigger": "lock bypass, rate limit, limit bypass, second entry, integration, adapter, wrapper",
+      "phase": "hunt"
+    },
+    "unit-row-contract": {
+      "trigger": "writing coverage rows (lane-rows, COVERAGE.tsv) or dispatching/closing a hunt unit",
+      "priority": "always",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "attestation-announced-vs-measured": {
+      "trigger": "an attestor, signer or settlement service credits an announced amount instead of a measured delta",
+      "priority": "P1",
+      "area": "oracle",
+      "language": "any",
+      "status": "proven"
+    },
+    "identity-break-sibling-path": {
+      "trigger": "one path maintains an accounting identity and a sibling path changes one side without the other",
+      "priority": "P1",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    },
+    "transit-custody-boundary": {
+      "trigger": "value from one party is held in an intermediary across a lifecycle boundary and ownership or size is read before/after it (held at, in transit, pending, queued, epoch, settlement, snapshot)",
+      "priority": "P1",
+      "area": "any",
+      "language": "any",
+      "status": "draft"
+    }
+  }
+}

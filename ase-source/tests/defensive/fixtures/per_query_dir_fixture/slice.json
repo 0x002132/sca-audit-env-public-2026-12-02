@@ -1,0 +1,16 @@
+{
+  "symbol": "omni_bridge::remove_role_holder",
+  "file": "aptos/sources/omni_bridge.move",
+  "line": 700,
+  "end_line": 711,
+  "language": "move",
+  "visibility": "friend",
+  "definition": "fun remove_role_holder(...) { if (role == ROLE_ADMIN) { assert!(holders.length() > 1, E_CANNOT_REMOVE_LAST_ADMIN); } }",
+  "callers": [{"symbol": "omni_bridge::revoke_role", "file": "aptos/sources/omni_bridge.move", "line": 282}],
+  "callees": [],
+  "state_reads": ["roles"],
+  "state_writes": ["roles"],
+  "guards": ["ROLE_ADMIN", "E_CANNOT_REMOVE_LAST_ADMIN"],
+  "unresolved_edges": 0,
+  "truncated": false
+}

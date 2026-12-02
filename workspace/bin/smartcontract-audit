@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# smartcontract-audit — controlled entry point for the standalone audit project.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ENTRY="$ROOT/dist/smartcontract-audit/cli.js"
+if [[ ! -f "$ENTRY" ]]; then
+  echo "FAIL_CLOSED: dist/smartcontract-audit/cli.js missing — run 'npm run build' first" >&2
+  exit 1
+fi
+exec /usr/bin/node "$ENTRY" "$@"

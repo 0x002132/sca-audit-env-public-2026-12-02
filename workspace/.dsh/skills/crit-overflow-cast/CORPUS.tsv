@@ -1,0 +1,9 @@
+finding_id	language	protocol	tags	title
+92	rust	Boost | Shardeum: Core	Integer Overflow	33428 - [BC - Critical] Validators can be crashed via pp
+346	solidity	Audit Comp | Alchemix V3	Integer Overflow,Liquidation,Proxy / Upgrade	58544 sc critical it is possible to underflow on sync making positions bricked forever
+654	unknown	Attackathon | Fuel Network	Slippage	Attackathon _ Fuel Network 33519 - [Smart Contract - Critical] Silent Stack overflow on variables be
+54487	unknown	report	Integer Overflow	report cantinacode sky 250825 spark vaults
+54700	unknown	omni solidity	Cross Chain,Integer Overflow,Precision Loss	Omni Solidity Spearbit Security Review September 2024
+71710	unknown	Cyfrin Paladin Valkyrie	Integer Overflow,Precision Loss,Type Casting	Reward tokens can become inaccessible due to revert when `rewardPerTokenStored` is downcast and overflows
+71949	unknown	Cyfrin Remora Pledge	Integer Overflow,Precision Loss,Proxy / Upgrade	`PledgeManager::pledge`, `refundTokens` will revert due to overflow when `pricePerToken * numTokens > type(uint32).max`
+72206	unknown	Cyfrin Atum Tron Contracts	Access Control,Cross Chain,Signature Verification	requires addresses to be cast to `uint160` but `address` in TRON Solidity doesn't store the prefix so casting is unnecessary

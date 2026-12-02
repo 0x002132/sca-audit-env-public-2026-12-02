@@ -1,0 +1,10 @@
+technique	rows	converted	yield	runs	mean_evidence	mechanisms	status
+window	226	5	0.0221	24	3.09		pays
+invariant	1191	25	0.021	38	1.81		pays
+execution	87	1	0.0115	16	2.54		pays
+unclassified	2363	17	0.0072	36	1.93		pays
+non-hunt	2924	0	0	19	1.01		not-a-hunt
+quote	313	0	0	21	1.78		dead-weight
+capability	301	0	0	29	2.41		dead-weight
+differential	277	0	0	26	2.18		dead-weight
+history	101	0	0	9	2.06		unproven

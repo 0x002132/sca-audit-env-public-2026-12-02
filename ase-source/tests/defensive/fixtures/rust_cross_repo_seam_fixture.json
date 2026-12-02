@@ -1,0 +1,121 @@
+{
+  "stats": {
+    "files_indexed": 64,
+    "total_lines": 11200,
+    "languages": {"rust": 64},
+    "symbols": 520,
+    "edges": 1280,
+    "seams": 6
+  },
+  "slices": {
+    "EthConnectorContract::withdraw": {
+      "symbol": "EthConnectorContract::withdraw",
+      "file": "eth-connector/src/lib.rs",
+      "line": 553,
+      "end_line": 571,
+      "language": "rust",
+      "visibility": "pub",
+      "definition": "pub fn withdraw(&mut self, recipient_address: Address, amount: NearToken) -> Promise { self.ft.internal_withdraw(&sender_id, amount.as_yoctonear()); ext_omni_bridge::ext(self.controller.clone()).finish_withdraw_v2(...) }",
+      "callers": [],
+      "callees": [
+        {"symbol": "ft.internal_withdraw", "file": "eth-connector/src/lib.rs", "line": 562},
+        {"symbol": "ext_omni_bridge::finish_withdraw_v2", "file": "eth-connector/src/connector.rs", "line": 65}
+      ],
+      "state_reads": ["controller"],
+      "state_writes": ["ft_balance"],
+      "guards": ["attached_deposit_1_yocto"],
+      "seams": [
+        {"producer": "EthConnectorContract::withdraw", "consumer": "OmniBridge::finish_withdraw_v2", "file": "eth-connector/src/lib.rs", "line": 564}
+      ],
+      "unresolved_edges": 0,
+      "truncated": false
+    },
+    "OmniBridge::finish_withdraw_v2": {
+      "symbol": "OmniBridge::finish_withdraw_v2",
+      "file": "omni-bridge/near/omni-bridge/src/lib.rs",
+      "line": 1070,
+      "end_line": 1109,
+      "language": "rust",
+      "visibility": "pub",
+      "definition": "pub fn finish_withdraw_v2(&mut self, sender_id: &AccountId, amount: u128, recipient: String) { require!(self.is_deployed_token(&token_id)); }",
+      "guards": ["is_deployed_token", "promise_then_refund_callback_expected_on_caller"],
+      "state_writes": ["transfer_event"],
+      "unresolved_edges": 0,
+      "truncated": false
+    }
+  },
+  "callgraph": {
+    "symbol": "EthConnectorContract::withdraw",
+    "entrypoints": [
+      {"symbol": "EthConnectorContract::withdraw", "file": "eth-connector/src/lib.rs", "line": 553, "visibility": "pub", "guards": ["attached_deposit_1_yocto"]}
+    ],
+    "callers": [],
+    "callees": [
+      {"symbol": "ft.internal_withdraw", "file": "eth-connector/src/lib.rs", "line": 562},
+      {"symbol": "ext_omni_bridge::finish_withdraw_v2", "file": "eth-connector/src/connector.rs", "line": 65}
+    ],
+    "nodes": ["EthConnectorContract::withdraw", "OmniBridge::finish_withdraw_v2"],
+    "edges": [["EthConnectorContract::withdraw", "OmniBridge::finish_withdraw_v2"]],
+    "unresolved_edges": 0
+  },
+  "stateflow": {
+    "state_vars": [
+      {"name": "ft_balance"},
+      {"name": "pending_withdraw_refund"}
+    ],
+    "writers": [
+      {
+        "symbol": "EthConnectorContract::withdraw",
+        "file": "eth-connector/src/lib.rs",
+        "line": 562,
+        "writes": ["ft_balance"],
+        "guards": ["attached_deposit_1_yocto"]
+      }
+    ],
+    "transitions": [],
+    "unguarded_paths": [],
+    "readers": [{"symbol": "OmniBridge::finish_withdraw_v2", "file": "omni-bridge/near/omni-bridge/src/lib.rs", "line": 1070}]
+  },
+  "storage": {
+    "contracts": ["EthConnectorContract"],
+    "slots": [{"contract": "EthConnectorContract", "name": "ft", "type": "FungibleToken"}],
+    "collisions": []
+  },
+  "seams": {
+    "seams": [
+      {
+        "producer": "EthConnectorContract::withdraw",
+        "consumer": "OmniBridge::finish_withdraw_v2",
+        "file": "eth-connector/src/lib.rs",
+        "line": 564,
+        "producer_params": ["AccountId", "u128", "String"],
+        "consumer_params": ["AccountId", "u128", "String"],
+        "missing_refund_callback": true,
+        "severity": "MEDIUM"
+      }
+    ],
+    "mismatches": [
+      {
+        "symbol": "EthConnectorContract::withdraw",
+        "file": "eth-connector/src/lib.rs",
+        "line": 564,
+        "severity": "MEDIUM",
+        "message": "Pre-promise burn lacks .then(...) failure-refund recovery callback across NEAR repo seam."
+      }
+    ]
+  },
+  "recovery": {
+    "symbol": "EthConnectorContract::withdraw",
+    "recovery_paths": [
+      {
+        "symbol": "EthConnectorContract::withdraw",
+        "file": "eth-connector/src/lib.rs",
+        "line": 564,
+        "missing_refund_callback": true,
+        "independent": false,
+        "severity": "MEDIUM"
+      }
+    ],
+    "independent_paths": []
+  }
+}

@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the summed accounting state	any account whose claim is priced from the sum	every path that removes an element must update every derived sum atomically	other accounts claims are priced from a sum describing state that no longer exists
+the collection	an account owner who can remove or reset their own entry	a removal cannot make one element count twice or count zero while its claim stands	duplicate or ghost entries hand out value that was never deposited

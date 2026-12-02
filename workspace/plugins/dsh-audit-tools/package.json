@@ -1,0 +1,33 @@
+{
+  "name": "dsh-audit-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The nine SMART_CONTRACT_AUDIT audit tools (loop_step, audit_state, knowledge_forge, fixture_scaffold, sight_pack, run_check, poc_lint, research_grow, lead_review) on the DeepSeek Harness, ported from the OpenCode harness-v2 plugin.",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/build.mjs --check",
+    "selftest": "node tools/selftest.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "smart-contract-audit"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

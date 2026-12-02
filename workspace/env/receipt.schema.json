@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "env/receipt.schema.json",
+  "title": "Environment integrity receipt",
+  "type": "object",
+  "required": [
+    "schema",
+    "ok",
+    "pack_sha256",
+    "decision",
+    "tool_calls",
+    "claims",
+    "receipt",
+    "receipt_note"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "envcheck/2"},
+    "ok": {"type": "boolean"},
+    "pack_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "evidence_available": {"type": "array", "items": {"type": "string"}},
+    "decision": {
+      "type": "object",
+      "required": ["status", "repairs"],
+      "properties": {
+        "status": {"enum": ["accept", "repair", "abstain", "invalid", "missing"]},
+        "reason": {"type": "string"},
+        "repairs": {"type": "array"}
+      }
+    },
+    "tool_calls": {
+      "type": "object",
+      "required": ["provided", "count", "sha256"],
+      "properties": {
+        "provided": {"type": "boolean"},
+        "count": {"type": "integer", "minimum": 0},
+        "sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim_id", "ok", "errors", "strength", "refs", "assertion_verified"],
+        "properties": {
+          "claim_id": {"type": "string"},
+          "ok": {"type": "boolean"},
+          "errors": {"type": "array", "items": {"type": "string"}},
+          "strength": {"type": "string"},
+          "refs": {"type": "array", "items": {"type": "string"}},
+          "assertion_verified": {"type": "boolean"}
+        }
+      }
+    },
+    "errors": {"type": "array", "items": {"type": "string"}},
+    "receipt": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "receipt_version": {"const": "envcheck/2"},
+    "receipt_note": {"type": "string"}
+  }
+}

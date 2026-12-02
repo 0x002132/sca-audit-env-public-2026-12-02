@@ -1,0 +1,45 @@
+# heavy / derived — never in history
+targets/
+audits/
+reports/
+findings/
+maps/
+work/
+datasets/
+tools/
+.state/
+cache/
+dist/
+round5/
+corpus-index/
+knowledge/
+floorplan/
+studio/
+harnesses/proof/
+crytic-export/
+.opencode/audit-data/
+.opencode/node_modules/
+node_modules/
+*.db
+*.sqlite
+*.pyc
+__pycache__/
+.git.old-*
+# jcode room: secret and harness state never enter history (room's code and skill do)
+rooms/jcode/home/tokenharbor.key
+rooms/jcode/home/sessions/
+rooms/jcode/home/sessions-bak-prune.stamp
+rooms/jcode/home/logs/
+rooms/jcode/home/state/
+rooms/jcode/home/active_pids
+rooms/jcode/home/streaming_pids
+rooms/jcode/home/*.sqlite3
+rooms/jcode/home/*.sqlite3-shm
+rooms/jcode/home/*.sqlite3-wal
+rooms/jcode/home/mcp-schema-cache.json
+rooms/jcode/home/migrations/
+# room bundles and room data: binaries and case artefacts stay out of history
+rooms/jcode/bin/jcode-launch
+rooms/jcode/bin/jcode-linux-x86_64.bin
+rooms/jcode/world/
+rooms/jcode/mata/engine/__pycache__/

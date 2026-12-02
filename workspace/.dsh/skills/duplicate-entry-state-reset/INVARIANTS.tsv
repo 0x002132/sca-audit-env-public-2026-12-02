@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the collection membership	an account that can trigger a reset or re-enroll	an element cannot exist twice in one collection after any reset path	every sum and loop over the collection double-counts the duplicate
+the guard state	the entry owner who re-enrolls	the membership guard and the element must be added and removed together	a guard cleared without the element re-opens the duplicate

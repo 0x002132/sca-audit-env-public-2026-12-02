@@ -1,0 +1,16 @@
+{
+  "symbol": "omni_bridge::remove_role_holder",
+  "recovery_paths": [
+    {
+      "symbol": "omni_bridge::set_pause_flags",
+      "file": "aptos/sources/omni_bridge.move",
+      "line": 299,
+      "depends_on": ["roles"],
+      "independent": true,
+      "accessible": true
+    }
+  ],
+  "independent_paths": [
+    {"symbol": "omni_bridge::set_pause_flags", "file": "aptos/sources/omni_bridge.move", "line": 299}
+  ]
+}

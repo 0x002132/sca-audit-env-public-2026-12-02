@@ -1,0 +1,11 @@
+# Harness catalogue: the workspace's own code (scripts/, plugins/, bin/). Kept in its own file so
+# these labels never attach to a target's python/typescript. Apply with --labels with both files.
+id	languages	area	pattern	match	purpose	invariants	weaknesses	source
+H01	python	harness	cli-entry	^cmd_[a-z0-9_]+$	one CLI subcommand of a script	every refusal returns a non-zero exit code; 0 means the whole check passed	— (harness code, not an audit target)	AGENTS.md rule 14 (enforcement is a command)
+H02	python	harness	gate	^(check|verify|gate|guard|audit|doctor|selftest)$|_check$|_gate$	the check that a rule is enforced	exits 1 on the broken condition, prints the failing item, and never '@'-passes an empty set	— (harness code)	scripts/*_check gates named in AGENTS.md
+H03	python	harness	reader	^(scan|walk|parse|load|read|collect|iter)_	reads artifacts into memory for a gate	never writes; records what it could not parse rather than dropping it	M12 (invariant violation: a silent drop)	scripts/map_gate.py, scripts/repo_flow.py
+H04	python	harness	writer	^(build|write|render|emit|generate|gen|dump)_	writes an artifact a later gate reads	bounded output (caps, not truncation of evidence); every write names its source	M20 (unbounded output)	scripts/codebook.py caps
+H05	python	harness	refusal	^(refuse|die|fail|exit_)	the refusal path	a refusal carries the command and exit code, never a bare message	— (harness code)	AGENTS.md rule 21
+H06	python	harness	ledger	^(report|stats|status|summary)	reports state without judging it	numbers only; a ratio is printed with its denominator	M22 (magnitude without denominator)	scripts/loop_next.py, scripts/stack_doctor.py
+H07	javascript,typescript	harness	tool-registration	^[a-z][a-z0-9]*_[a-z][a-z0-9_]*$	a DSH tool a plugin registers	one awaited registration per tool; returns the underlying script's exit code verbatim	— (harness code)	AGENTS.md tool wiring; plugins/selftest.mjs
+H08	python	harness	selftest	^(test|selftest|_test)	exercises a tool/gate against a known input	fails on a load error, a missing execute, or a silent '@'-success	— (harness code)	plugins/selftest.mjs, plugins/guard-selftest.mjs

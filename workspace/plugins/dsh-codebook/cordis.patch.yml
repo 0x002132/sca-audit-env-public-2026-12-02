@@ -1,0 +1,6 @@
+# dsh-codebook bundle patch: registers the five codebook tools.
+- insert:
+    - id: codebook
+      name: 'dsh-codebook'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

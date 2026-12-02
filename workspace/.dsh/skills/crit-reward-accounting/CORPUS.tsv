@@ -1,0 +1,54 @@
+finding_id	language	protocol	tags	title
+14	solidity	Boost | Alchemix	Governance	30671 - [SC - Critical] Reward token permanent freeze due to bulk call ...
+22	solidity	Boost | Alchemix	Governance	30898 - [SC - Critical] Call the deposit function before the distribute...
+28	solidity	Boost | Alchemix	Governance	30990 - [SC - Critical] Users can use Voterpoke to accrue Flux tokens i...
+34	solidity	Boost | Alchemix	Governance	31082 - [SC - Critical] Expired locks can be used to claim rewards
+37	solidity	Boost | Alchemix	Governance	31141 - [SC - Critical] Permanent freezing of unclaimed yield of reward...
+39	solidity	Boost | Alchemix	Governance	31163 - [SC - Critical] Malicious actor can acquire bribe rewards by bl...
+46	solidity	Boost | Alchemix	Governance	31223 - [SC - Critical] Disproportionate Rewards Manipulation in Bribesol
+48	solidity	Boost | Alchemix	Front-Running,Governance,Proxy / Upgrade	31249 - [SC - Critical] malicious user can back-run Voterdistribute to ...
+59	solidity	Boost | Alchemix	Governance	31408 - [SC - Critical] Killed Gauge continue to accrue and steal rewar...
+60	solidity	Boost | Alchemix	Denial of Service	31409 - [SC - Critical] Users can grief Bribe rewards forcing them to b...
+66	solidity	Boost | Alchemix	Governance	31466 - [SC - Critical] Wrong reward calculation leads to rewards being...
+69	solidity	Boost | Alchemix	Governance	31481 - [SC - Critical] Undound FLUX accrual through reset and merge
+71	solidity	Boost | Alchemix	Governance	31485 - [SC - Critical] Miscalculation of distributed tokens at revenue...
+72	solidity	Boost | Alchemix	Governance	31488 - [SC - Critical] Merging tokens allows multiple Flux accruals wi...
+73	solidity	Boost | Alchemix	Governance	31495 - [SC - Critical] Users cannot claim rewards from RevenueHandler ...
+80	solidity	Boost | Alchemix	Governance	31556 - [SC - Critical] Unfair Revenue Distribution in Non-Alchemix Rev...
+103	javascript	Boost | Shardeum: Core	Integer Overflow	33922 - [BC - Critical] Steal Rewards and Take over Network by Faking A...
+152	unknown	Audit Comp | Shardeum: Core III		[BC-Critical] Lack of authorization on InitClaimReward transaction allows attacker to prevent all nodes from being rewarded
+153	unknown	Audit Comp | Shardeum: Core III	Governance,Missing Check	[BC-Critical] Insufficient validation on ClaimReward transaction allows attacker to claim an inflated reward OR prevent all nodes from being rewarded
+156	unknown	Audit Comp | Shardeum: Core III	Missing Check	[BC-Critical] Reward Exploitation via Unvalidated Node Status in "initRewardTX"
+167	javascript	Audit Comp | Shardeum: Core III	Slippage	[BC-Critical] Lack of validation of node activation time in `InitRewardTimes` allows to steal rewards
+168	javascript	Audit Comp | Shardeum: Core III	Slippage	[BC-Critical] Lack of validation of node deactivation time in `ClaimRewards` allows to steal rewards
+169	javascript	Audit Comp | Shardeum: Core III	Slippage	[BC-Critical] Receiving rewards multiple times for the same period
+173	unknown	Audit Comp | Shardeum: Core III	Front-Running	[BC-Critical] Standard node rewarding flow can be blocked
+183	solidity	Audit Comp | Yeet		[SC-Critical] `accumulatedDeptRewardsYeet()` accounts for tokens under unstaking process
+186	solidity	Audit Comp | Yeet	Denial of Service	[SC-Critical] Calculation of accumulatedDeptRewardsYeet is incorrect lead to user lost of fund
+188	solidity	Audit Comp | Yeet		[SC-Critical] `executeRewardDistributionYeet` will count user withdraws as rewards
+189	solidity	Audit Comp | Yeet		[SC-Critical] Updates totalSupply before transferring the tokens which causes calculating more reward tokens
+191	solidity	Audit Comp | Yeet		[SC-Critical] Unstaked tokens incorrectly counted as rewards during vesting period
+192	solidity	Audit Comp | Yeet		[SC-Critical] Incorrect Reward Calculation in accumulatedDeptRewardsYeet() Function Leads to Loss of User Funds During Vesting Period
+194	solidity	Audit Comp | Yeet	Denial of Service,Wrong Math	[SC-Critical] users funds can get lost when the executeRewardDistributionYeet function invoked after users unstake
+195	solidity	Audit Comp | Yeet	Wrong Math	[SC-Critical] Incorrect Calculation of Accumulated Rewards Due to Unstaked Tokens
+196	solidity	Audit Comp | Yeet	Denial of Service	[SC-Critical] StakeV2 leaks user tokens as rewards and eventually will become insolvent.
+197	solidity	Audit Comp | Yeet		[SC-Critical] Miscalculation of excess rewards via external token transfers leads to contract insolvency and incomplete withdrawals
+198	solidity	Audit Comp | Yeet	Wrong Math	[SC-Critical] Incorrect calculation of deposited rewards yeet leads to Staker's not being able to get their staked amount back
+200	solidity	Audit Comp | Yeet	Denial of Service	[SC-Critical] Unstake process manipulation and reward distribution vulnerability
+204	solidity	Audit Comp | Yeet		[SC-Critical] Inaccurate calculation in `accumulatedDeptRewardsYeet()` causes double counting of vesting tokens as excess, leading to permanent loss of user funds
+208	solidity	Audit Comp | Yeet	Denial of Service,Integer Overflow	[SC-Critical] `StakeV2::accumulatedDeptRewardsYeet` fails to account for pending vesting withdrawals which could cause contract insolvency
+212	solidity	Audit Comp | Yeet		[SC-Critical] Theft of User Funds in executeRewardDistributionYeet During Vesting Period
+213	javascript	Audit Comp | Yeet	Denial of Service	[SC-Critical] Calling `StakeV2::executeRewardDistributionYeet` by manager during an ongoing unstaking period for stakers can result in them being unable to unstake permanently
+215	solidity	Audit Comp | Yeet		[SC-Critical] Incorrect computation of excess rewards leads to permanent freezing of user funds
+219	javascript	Audit Comp | Yeet	Wrong Math	[SC-Critical] Potential Loss of Staked Tokens During Unstaking, Incorrect calculation of excess tokens in`accumulatedDeptRewardsYeet`
+220	javascript	Audit Comp | Yeet	Denial of Service	[SC-Critical] Loss of funds during the reward distribution in executeRewardDistributionYeet() of StakeV2 contract
+221	solidity	Audit Comp | Yeet	Denial of Service	[SC-Critical] Unstaked Tokens Included in Excess Reward Calculation Can Cause DoS for Unstaking Users
+222	solidity	Audit Comp | Yeet		[SC-Critical] startUnstake() Reduces Total Supply, but StakingToken Balance in contract Remains Constant, Leading to Inflated accumulatedDeptRewardsYeet()
+266	solidity	Attackathon | Plume Network		53037 sc critical commission changes can retroactively affect user rewards
+303	solidity	Audit Comp | Alchemix V3		57587 sc critical earmark reduction of transmuterdifference does not always account for the full transmuter balance diff which can cause permanent earmark to accrue in alchemist
+340	solidity	Audit Comp | Alchemix V3		58443 sc critical incorrect consumption of yield cover in redeem leading to reuse of accrued yield&#x20;
+54737	unknown	botanix	Access Control,Denial of Service,Initialization,Proxy / Upgrade	Botanix Spearbit Security Review April 2025
+71268	unknown	Cyfrin Casimir		Delayed rewards can be claimed without updating internal accounting
+71711	unknown	Cyfrin Paladin Valkyrie	Access Control,Denial of Service,Weird ERC20	`poolRewards` arrays can grow without bounds, resulting in DoS of core functionality
+72007	unknown	Cyfrin Suzaku Core		Future epoch cache manipulation via `calcAndCacheStakes` allows reward manipulation
+72802	unknown	Cyfrin Majority Protocol		`DepositManager::_refundEntryFee` doesn't deduct referral rewards allowing users to join then leave games to drain tokens via inflated referral rewards they aren't entitled to

@@ -1,0 +1,29 @@
+finding_id	language	protocol	tags	title
+94	javascript	Boost | Shardeum: Core	Denial of Service	33632 - [BC - Critical] Signature forgery on behalf of other nodes lead...
+123	unknown	Audit Comp | Shardeum: Core II	Missing Check	[BC-Critical] Absence of signature deduplication for receipt in the binary_repair_oos_account
+146	unknown	Attackathon | Stacks	Centralization	[BC-Critical] SBTC Signer WSTS implementation allows nonce replays such that a malicious sign
+149	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] tricking legit node to sign their own apoptosis request payload
+157	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] Bypass certificate signing validation by double counting signatures due to capitalization
+158	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] bypass certificate signing validation by double counting signatures
+161	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] Bypass `SetCertTime` transaction signature check #1
+162	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] Bypass `SetCertTime` transaction signature check #2
+164	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] Bypass certificate signing validation by double counting signatures due to signature malleability
+170	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] Signature forgery on behalf of network nodes using binary_sign_app_data endpoint
+171	typescript	Audit Comp | Shardeum: Ancillaries III	Signature Verification	39893 [W\&A-Critical] malicious validator can modify txid in global transactions
+176	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] Tricking nodes into signing nearly-arbitrary data
+178	javascript	Audit Comp | Shardeum: Ancillaries III	Signature Verification	[W\&A-Critical] Multiple vulnerabilities in signature verification during receipt processing o
+179	javascript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] removal of node out of network via remove by app gossip and signature
+209	rust	Attackathon | Movement Labs	Replay Attack,Signature Verification	42153 [BC-Critical] attackers can exploit bug in blob verification to execute replay attack by re executing blobs
+378	unknown	Audit Comp | Quantus	Cross Chain,Denial of Service	89007 w a critical accessibility bypass of the wallet lock screen permits an unauthenticated sweep of the entire wormhole balance
+420	unknown	Audit Comp | Quantus	Hardcoded Address	89802 w a critical missing chain identity validation in the quantus sdk signing path lets a malicious rpc endpoint obtain signatures valid on an unintended chain
+528	typescript	Audit Competition | ENS	Signature Verification	92043 w a critical explorer renewal sends renew the ensip 15 normalized label while every rendered string is the raw on chain label the user pays full rent their own name gains zero seconds&#x20;
+535	typescript	Audit Competition | ENS	Cross Chain,Signature Verification	92155 w a critical renewal flow checks and displays one ens name but signs renew calldata for a different one so the user pays to extend a name they were never shown
+560	solidity	Audit Competition | ENS	Hardcoded Address	92552 w a critical portal remove user from all roles revokes only one resolver scope the surviving scope permits a profile description write that remains after role cleanup
+583	typescript	Audit Competition | ENS	Cross Chain,Signature Verification	92713 w a critical a phishing link renews the attacker s own junk registration with the victim s money while manager displays the victim s real name
+630	solidity	Audit Competition | ENS	Access Control,Signature Verification	93043 w a critical erc1271 signature mode confusion lets a bounded hca session drain the account s refund token
+54536	unknown	tenbin	Replay Attack,Signature Verification	Tenbin Spearbit Security Review January 2026
+54688	unknown	sphinx	Signature Verification	Sphinx Spearbit Security Review
+54711	unknown	overprotocol	Replay Attack,Signature Verification	Overprotocol Spearbit vCISO May 2024
+72106	unknown	Cyfrin Securitize Onofframp Bridge	Proxy / Upgrade,Replay Attack,Signature Verification	Missing nonce validation in signature verification allows transaction replay attacks
+72519	unknown	Cyfrin Remora Dynamic Tokens	Proxy / Upgrade,Signature Verification	`SignatureValidator::setAllowlist` is unrestricted leading to free purchases of tokens
+72520	unknown	Cyfrin Remora Dynamic Tokens	Access Control,Replay Attack,Signature Verification	Signatures on `TokenBank` and `AllowList` can be reused in perpetuity an infinite amount of times

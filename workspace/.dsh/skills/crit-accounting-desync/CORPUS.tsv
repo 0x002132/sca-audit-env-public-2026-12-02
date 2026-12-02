@@ -1,0 +1,29 @@
+finding_id	language	protocol	tags	title
+76	solidity	Boost | Alchemix	Governance,Wrong Math	31520 - [SC - Critical] Incorrect accounting of totalVoting leads to pe...
+78	solidity	Boost | Alchemix	Governance	31527 - [SC - Critical] No accounting for totalVoting in Bribesolwithdr...
+109	unknown	Boost | Shardeum: Core	Denial of Service	34012 - [BC - Critical] Improper input validation in repair_oos_account...
+122	unknown	Audit Comp | Shardeum: Core II	Signature Verification	[BC-Critical] An attacker can change the account balance after the transaction has been proce
+129	unknown	Audit Comp | Shardeum: Core II		[BC-Critical] Reusing old transaction receipt to rollback account balance
+134	unknown	Audit Comp | Shardeum: Ancillaries II		[W\&A-Critical] A malicious validator can overwrite the account data of any archive server con
+172	unknown	Audit Comp | Shardeum: Core III		[BC-Critical] accountDeserializer isn't type safe
+174	javascript	Audit Comp | Shardeum: Core III	Denial of Service	[BC-Critical] Total network shutdown via fixDeserializedWrappedEVMAccount call through binary_repair_oos_accounts endpoint
+180	typescript	Audit Comp | Shardeum: Core III	Signature Verification	[BC-Critical] Drain node staking account due to improper validation of SetCertTime internal transaction
+217	solidity	Audit Comp | Yeet		[SC-Critical] Critical Balance/Supply Desynchronization Leading to Protocol Insolvency and Loss of User Funds
+252	rust	IOP | Paradex	Access Control	[SC-Critical] `account_transfer_partial` should not be enabled when `transfer_registry_address` is not configured.
+353	solidity	Audit Comp | Alchemix V3	Slippage	58724 sc critical partial redemption burns full position accounting desynchronization and potential underpayment in transmuter claimredemption&#x20;
+377	rust	Audit Comp | Quantus	Cross Chain	88841 bc critical high security accounts are drained irreversibly through the transaction tip which no high security check in the runtime models the guardian delay cancel and recover funds are&#x20;
+380	typescript	Audit Competition | ENS	Access Control,Cross Chain	89253 w a critical wrong resource revocation in resolver roles lets a removed account retain role set addr and redirect another ens name
+396	typescript	Audit Competition | ENS	Access Control	89420 w a critical resolver roles sidebar collapses an account s multiple role resources into one write scope so remove user displays one scope and writes another leaving removed accounts wit&#x20;
+460	typescript	Audit Competition | ENS	Access Control,Governance	90784 w a critical critical portal account only role grouping collapses resolver scopes leaving an offboarded collaborator able to redirect ens resolution
+469	typescript	Audit Competition | ENS	Cross Chain	90904 w a critical mis scoped resolver role removal leaves a removed account able to repoint any name the resolver serves
+488	typescript	Audit Competition | ENS	Denial of Service,Hardcoded Address	91306 w a critical explorer s resolver roles editor builds every transaction against a scope it never displays silently granting an account authority over every name a resolver serves
+548	javascript	Audit Competition | ENS	Access Control	92429 w a critical the explorer s remove user filters the root scope out of the resource it revokes so an account the operator removed keeps write authority over the address record of every na&#x20;
+569	unknown	Audit Competition | ENS	Access Control,Proxy / Upgrade	92584 w a critical explorer s resolver role table omits role set data so remove user throws for every account the registration flow provisions and otherwise leaves write access the roles table r&#x20;
+579	typescript	Audit Competition | ENS	Cross Chain	92632 w a critical a resolver role row whose scope the ui cannot resolve is saved as a root grant so one click on a single account s row signs grantrootroles over every name on the resolver
+623	typescript	Audit Competition | ENS		92990 w a critical cross account receipt reuse skips resolver role revocation and makes portal render an attacker controlled ens address
+71271	unknown	Cyfrin Casimir		Incorrect accounting of `tipBalance` can indefinitely stall report execution
+71294	unknown	Cyfrin Zaros	Access Control	Attacker can steal user deposited collateral tokens by updating account nft token to a custom attack contract address
+71378	unknown	Cyfrin Securitize Vault V1	Event / Logging,Liquidation	Avoid emitting unnecessary events
+71911	unknown	Cyfrin Strata Predeposit	Precision Loss	An attacker can drain the entire protocol balance of sUSDe during the yield phase due to incorrect redemption accounting logic in `pUSDeVault::_withdraw`
+73173	unknown	Cyfrin Linea Mixed Upgrade	Event / Logging,Proxy / Upgrade	`LivenessRecovery::setLivenessRecoveryOperator` will emit misleading event when role is not granted
+73174	unknown	Cyfrin Linea Mixed Upgrade	Cross Chain,Event / Logging	Inconsistent handling of update/set transactions which don't actually change values

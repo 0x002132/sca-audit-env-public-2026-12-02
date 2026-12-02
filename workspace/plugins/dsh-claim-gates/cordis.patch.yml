@@ -1,0 +1,11 @@
+# dsh-claim-gates bundle patch.
+#
+# Three gates, one package, because they share a moment: before a claim is filed or an
+# environment change is made. The other 30-odd scripts that reference .opencode are batch
+# builds and corpus migrations; they are already runnable through rule_run and deliberately
+# get no tool of their own, so the tool list does not become a menu.
+- insert:
+    - id: claim-gates
+      name: 'dsh-claim-gates'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

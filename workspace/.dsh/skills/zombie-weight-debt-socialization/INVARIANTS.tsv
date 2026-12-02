@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the position's debt	the owner of a position whose weight a config change zeroed	a position with surviving debt must never be left weightless while its claims are live	the debt socializes to other users while the zombie owner's claims freeze
+the claim path	every other claimant in the pool	a config change must not freeze claims that were valid when signed	late claimants are frozen while the loss spreads

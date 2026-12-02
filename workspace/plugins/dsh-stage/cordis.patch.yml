@@ -1,0 +1,5 @@
+- insert:
+    - id: stage
+      name: dsh-stage
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

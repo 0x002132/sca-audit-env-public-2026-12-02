@@ -1,0 +1,9 @@
+finding_id	language	protocol	tags	title
+93	unknown	Boost | Shardeum: Core	Denial of Service	33483 - [BC - Critical] shardeum validator bypass loop breaking increme...
+115	javascript	Boost | Shardeum: Core	Signature Verification	34252 - [BC - Critical] Bypass Certificate Signing Validation
+119	unknown	Boost | Shardeum: Core		34481 - [BC - Critical] Bypassing sender verification in gossip-final-s...
+126	unknown	Audit Comp | Shardeum: Core II	Governance,Signature Verification	[BC-Critical] Consensus can be bypassed by single validator node from transaction execution g
+166	typescript	Audit Comp | Shardeum: Ancillaries III	Governance,Signature Verification	39872 [W\&A-Critical] bypass receipt signing validation
+247	rust	IOP | Paradex	Access Control	[SC-Critical] Bypass of Restrictions When Paraclear_transfer_registry Is Unregistered
+374	rust	Audit Comp | Quantus	Denial of Service	88609 bc critical high security whitelist is incomplete the transaction tip bypasses the guardian delay entirely
+73315	unknown	Cyfrin Molecule Onchainlab	Signature Verification	`OnChainLab::executeFromExecutor` pre-listing module backdoor bypasses marketplace anti-fraud surfaces

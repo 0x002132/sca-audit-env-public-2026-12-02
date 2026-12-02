@@ -1,0 +1,80 @@
+finding_id	language	protocol	tags	title
+98	unknown	Boost | Shardeum: Core		33696 - [BC - Critical] Failure to validate golden ticket admin cert
+207	unknown	Attackathon | Movement Labs	Centralization	[BC-Critical] Decompressing a maliciously crafted blob leads to shutting down all Movement DA Light Nodes in a Movement based network which using a centralized Sequencer.
+381	solidity	Audit Competition | ENS	Access Control	89264 w a critical persistent root resolver authorization survives ens name transfer allowing former owners to rewrite sold name records and unrelated resolver resources
+382	typescript	Audit Competition | ENS		89270 w a critical manager profile page resolves records from the raw url name but owner expiry from the normalized name letting an attacker display their own address under a victim name s identity
+384	solidity	Audit Competition | ENS	Proxy / Upgrade	89279 w a critical previous owner permanently controls what a transferred ens name resolves to
+387	typescript	Audit Competition | ENS		89336 w a critical v1 to v2 migration grants stale owners resolver control
+389	typescript	Audit Competition | ENS		89360 w a critical the name profile route resolves one url parameter as two ens names rendering an attacker s receiving address under the victim s genuine owner and expiry
+392	typescript	Audit Competition | ENS	Centralization,Hardcoded Address,Type Casting	89395 w a critical unsafe owner fallback in the shared address resolver leads to irreversible transfer of ens names to an unintended address
+394	typescript	Audit Competition | ENS		89408 w a critical the manager profile page asks the attacker s resolver for the victim s node and renders the answer under the victim s real ownership and expiry
+406	javascript	Audit Competition | ENS	Centralization,Hardcoded Address	89516 w a critical v1 v2 migration assigns the migrated name s resolver to a third party and grants them the role that keeps it
+407	javascript	Audit Competition | ENS		89535 w a critical manager profile page renders an attacker chosen eth address next to a name s genuine owner
+410	typescript	Audit Competition | ENS		89585 w a critical critical name transfer resolves its recipient to the v1 registry controller not the erc 721 holder the explorer also labels that controller as owner
+412	javascript	Audit Competition | ENS	Hardcoded Address	89601 w a critical missing ensip 15 normalisation in the manager registration path causes users to pay for and receive a different permanently unresolvable name than the one the app showed as av&#x20;
+417	typescript	Audit Competition | ENS		89728 w a critical explorer app fabricates a resolved for recordless ens names silently substitutes the name s owner sending name transfers and registry wide role grants to an attacker s ad&#x20;
+423	typescript	Audit Competition | ENS		89864 w a critical ens explorer silently resolves a name with no addr 60 record to its token owner owner fallback and consumes it on irreversible authority granting action paths misdirectin&#x20;
+426	typescript	Audit Competition | ENS	Cross Chain	89930 w a critical manager profile displays a trusted name s owner but an attacker controlled receiving address owner node vs records node normalization split&#x20;
+428	typescript	Audit Competition | ENS	Centralization	89960 w a critical raw name ownership check can transfer a different normalized ensv2 token
+456	typescript	Audit Competition | ENS	Missing Check	90693 w a critical the manager profile page reads records from the raw url name and ownership from its ensip 15 name so an attacker controlled address record is rendered under a real name s owner
+462	typescript	Audit Competition | ENS		90820 w a critical the manager checks name ownership with one canonicalization function and builds the renewal transaction with another so one invisible character in a url makes a user pay to re&#x20;
+464	javascript	Audit Competition | ENS		90852 w a critical the explorer s irreversible name transfer resolves a recipient name with no address record to its registry controller silently delivering the name to the previous owner while&#x20;
+466	typescript	Audit Competition | ENS		90883 w a critical the manager renewal flow reads one name and pays for another so a name s owner funds an attacker s registration while their own name is untouched
+473	javascript	Audit Competition | ENS	Access Control,Cross Chain	91004 w a critical the explorer transfer flow checks ownership of the name in the url and moves its normalized sibling
+474	typescript	Audit Competition | ENS	Access Control,Signature Verification	91014 w a critical scoped hca sessions are downgraded to owner mode bypassing refund authorization and transferring hca tokens
+475	typescript	Audit Competition | ENS	Centralization	91044 w a critical explorer authorises a raw ens name but transfers the normalised name so a user disposing of a decoy burns their genuine name
+477	typescript	Audit Competition | ENS	Type Casting	91063 w a critical owner fallback in portal s ens name resolution pre fills an unpublished address sending role grants and name transfers to an unintended recipient
+478	javascript	Audit Competition | ENS	Cross Chain	91080 w a critical a visually identical link makes a name holder pay to extend somebody else s registration manager decides ownership expiry and the third party renewal warning on the ens norma&#x20;
+482	typescript	Audit Competition | ENS	Centralization	91121 w a critical manager profile page resolves one route name against two different ens nodes rendering an attacker controlled receiving address beside the victim s genuine ownership data
+485	typescript	Audit Competition | ENS		91224 w a critical explorer renew transfer encode the on chain write from a normalizing helper while the ownership gate and displayed transaction use the raw name a victim renews or transfers a&#x20;
+501	typescript	Audit Competition | ENS	Governance	91580 w a critical resolver roles editor writes a scope the admin was never shown defaulting to root
+502	javascript	Audit Competition | ENS	Access Control	91602 w a critical incorrect privilege assignment in the v1 to v2 migration leads to resolver hijack and loss of funds
+503	unknown	Audit Competition | ENS		91635 w a critical incorrect resolution on the manager profile page displays an attacker controlled receiving address under a legitimate ens name s owner identity
+504	javascript	Audit Competition | ENS	Precision Loss	91637 w a critical manager profile page renders an attacker controlled receiving address under a genuine name s verified owner identity
+507	unknown	Audit Competition | ENS	Centralization,Hardcoded Address	91645 w a critical wrong field ens ownership resolution in the explorer s recipient input sends name transfers to a v1 name s former controller instead of its owner
+518	javascript	Audit Competition | ENS	Hardcoded Address	91838 w a critical migration grants a stale v1 controller a permanent role set resolver on the migrated v2 name letting a third party repoint what the victim s name resolves to
+521	javascript	Audit Competition | ENS		91869 w a critical normalization mismatch between the owner and records queries in the manager profile route displays an attacker s name and address under the victim s ownership causing stealthy&#x20;
+522	javascript	Audit Competition | ENS	Denial of Service,Hardcoded Address	91900 w a critical explorer resolves a recipient ens name that has no addr 60 record to the owner of its ens v2 registry entry so one ordinary paid v2 registration by a stranger redirects a nam&#x20;
+524	javascript	Audit Competition | ENS		91967 w a critical ownership check on the wrong name in the explorer transfer flow leads to hijacking of a victim s ens name leaving it inaccessible after the flow
+527	unknown	Audit Competition | ENS	Hardcoded Address	92042 w a critical ensv2 migration grants role set resolver on migrated names to a subgraph sourced manager address it never verifies on chain or shows the user resolver hijack&#x20;
+534	javascript	Audit Competition | ENS	Flash Loan	92128 w a critical inconsistent ens name normalization in the manager profile page renders a trusted name s owner beside an attacker controlled receiving address leading to theft of user funds
+541	typescript	Audit Competition | ENS	Centralization	92278 w a critical both renewal routes prove one ens name is renewable and then bill the user to renew a different one
+543	typescript	Audit Competition | ENS	Centralization	92345 w a critical attacker can register a name s normalized twin to redirect the owner s bulk renew payment and let their name expire
+551	typescript	Audit Competition | ENS		92465 w a critical owner controller role confusion in the explorer s address resolution fallback resolveensowner leads to irreversible transfer of the user s ens name to an unintended recipient
+553	javascript	Audit Competition | ENS		92475 w a critical a profile url carrying one invisible codepoint renders the victim s verified owner beside an address published by a name the attacker registered
+555	solidity	Audit Competition | ENS	Centralization	92510 w a critical portal authorizes an attacker gifted raw nfd name but transfers the victim s distinct nfc erc 1155 name token
+556	typescript	Audit Competition | ENS	Cross Chain	92522 w a critical unconditional owner fallback in explorer name resolution leads to the app resolving a record less ens name to its owner an attacker controlled address pre filled into the nam&#x20;
+557	javascript	Audit Competition | ENS	Type Casting	92527 w a critical the explorer s resolver roles editor writes a scope the administrator never chose narrow grants are signed as resolver wide root and remove from all roles leaves root sta&#x20;
+561	javascript	Audit Competition | ENS	Access Control,Denial of Service,Governance	92555 w a critical name transfer never revokes the seller s resolver roles letting the former owner rewrite the buyer s eth address record and redirect resolution to an attacker name hijack a&#x20;
+562	typescript	Audit Competition | ENS		92559 w a critical explorer reuses a former owner ens resolution and encodes the wrong recipient in an ensv2 nft transfer
+568	unknown	Audit Competition | ENS		92581 w a critical the explorer names the ensv1 registry controller as a name s owner so a seller who has already handed over the nft is still shown as the owner on the official ens explorer
+571	solidity	Audit Competition | ENS	Access Control,Cross Chain	92588 w a critical transfer ownership signs the token id of getlabel name while every screen shows the raw route param so the name that leaves the victim s wallet is not the name the flow displ&#x20;
+576	typescript	Audit Competition | ENS	Type Casting	92616 w a critical explorer resolves a typed ens name to a previous owner and builds the wrong recipient transaction
+578	solidity	Audit Competition | ENS	Hardcoded Address	92626 w a critical manager bulk renewal renders the raw indexer name on every row and signs the normalized label so the victim s stablecoins extend a registration that appears nowhere in the dialog
+580	typescript	Audit Competition | ENS		92651 w a critical explorer transfer resolves an ens recipient to the name s v1 controller rather than its owner sending the user s name to a party that does not own the name they addressed
+585	typescript	Audit Competition | ENS	Governance	92716 w a critical index based row identity in portal s resolver roles table lets an admin s stale draft silently grant a global resolver role to an uninvolved account
+587	solidity	Audit Competition | ENS	Centralization,Hardcoded Address	92740 w a critical missing ensip 15 normalization on the manager s name route splits one profile page across two ens nodes rendering an attacker controlled address beside the real owner and&#x20;
+596	javascript	Audit Competition | ENS	Centralization	92775 w a critical manager renders a lookalike ens name with the victim s identity above the attacker s receiving address
+603	typescript	Audit Competition | ENS	Centralization	92840 w a critical explorer s renewal builder substitutes the name it signs the user pays to renew a different ens name than the one displayed
+610	typescript	Audit Competition | ENS		92890 w a critical high manager authorizes record edits via the resolver s stale internal roles instead of registry ownership a name s previous owner keeps full write access incl the coins&#x20;
+614	javascript	Audit Competition | ENS		92925 w a critical the manager profile page normalizes the name for the owner query but not for the records query resolving an ens name to an attacker controlled address
+620	typescript	Audit Competition | ENS	Cross Chain	92967 w a critical the manager checks name ownership on one node and writes to another
+621	typescript	Audit Competition | ENS	Centralization,Governance,Race Condition	92971 w a critical manager falsely confirms a canonical ens renewal while extending an attacker owned raw unicode name
+622	typescript	Audit Competition | ENS	Cross Chain	92978 w a critical portal transfer flow authorises ownership of one ens node and then executes irreversible writes against a different one
+624	typescript	Audit Competition | ENS	Governance	92993 w a critical explorer send name checks the name in the url and signs away the owner s real name
+625	javascript	Audit Competition | ENS		93010 w a critical profile page reads ownership and records from two different names so a look alike name displays an attacker controlled receiving address
+627	typescript	Audit Competition | ENS	Cross Chain	93018 w a critical raw cased profile url renders the real owner over an attacker resolver s address
+632	typescript	Audit Competition | ENS		93045 w a critical explorer resolves a recipient ens name to the ens v1 registry controller so a retained controller name silently redirects name transfers subname ownership and role grants t&#x20;
+638	typescript	Audit Competition | ENS		93090 w a critical explorer send name resolves a recipient ens name with no address record to the name s registry owner instead of failing
+642	typescript	Audit Competition | ENS	Hardcoded Address	93111 w a critical ens falsely shows a victim as owner of an attacker s v1 name via unconsented setowner suppressing the third party renewal warning so the victim pays to renew the attacker s name
+649	javascript	Audit Competition | ENS		93127 w a critical ens manager profile page reads ownership from the normalized name and records from the raw url name letting an attacker show their own receiving address on a victim s profile
+54507	unknown	semantic layer	Hardcoded Address,Slippage	Semantic Layer Spearbit Security Review May 2025
+54558	unknown	report	Centralization	report cantinacode coinbase sunrisedotdev 1115
+54666	unknown	collar	Centralization,Missing Check	Collar Spearbit Security Review December 2024
+54736	unknown	optimism	Centralization,Proxy / Upgrade	Optimism Spearbit Security Review July 2025
+54770	unknown	liquidcollectivepr	Centralization,Cross Chain	LiquidCollectivePR Spearbit Security Review July
+54781	unknown	morpho	Centralization,Liquidation	Morpho Spearbit Security Review October 2024
+54789	unknown	steakhouse app web2	Centralization	Steakhouse App Web2 Spearbit Security Review September 2025
+71536	unknown	Cyfrin One World Project	Access Control,Front-Running,Governance	DAO creator can inflate their privileges to mint/burn membership tokens, steal profits, and abuse approvals to `MembershipERC1155`
+71679	unknown	Cyfrin Stakedotlink Stakingproxy	Access Control,Denial of Service,Proxy / Upgrade	Unrestricted reSDL token deposits with privileged withdrawals can lead to accidental loss of reSDL tokens
+73171	unknown	Cyfrin Linea Mixed Upgrade		`SECURITY_COUNCIL_ROLE` unpausing a type leads to automatically marking as expired any other pause types, whether they were enacted by the `SECURITY_COUNCIL_ROLE` or not

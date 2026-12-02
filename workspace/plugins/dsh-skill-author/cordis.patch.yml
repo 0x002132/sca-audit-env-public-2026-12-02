@@ -1,0 +1,17 @@
+# dsh-skill-author bundle patch.
+#
+# The meta-layer the workspace was missing: a skill is authored against the same
+# contract the lints enforce, and a corpus row is refused when its harm is a
+# precondition rather than an invariant break.
+#
+#   skill_scaffold        write SKILL.md in contract order + INVARIANTS.tsv
+#   skill_invariant_check every row names asset, actor and invariant; a revert-only
+#                         or precondition-only harm is rejected (AGENTS.md rule 23)
+#   skill_gate            hedge_lint + directive_lint + skill_frontmatter --check +
+#                         skill_contract_lint, one verdict with exit codes
+- insert:
+    - id: skill-author
+      name: 'dsh-skill-author'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT
+        python: /usr/bin/python3

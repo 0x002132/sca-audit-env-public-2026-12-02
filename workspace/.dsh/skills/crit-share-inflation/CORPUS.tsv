@@ -1,0 +1,15 @@
+finding_id	language	protocol	tags	title
+44	solidity	Boost | Alchemix	Denial of Service,Governance	31211 - [SC - Critical] Inflation Of Total Votes and Potential Freeze o...
+280	solidity	Audit Comp | Belong	Denial of Service,First Depositor,Precision Loss	56850 sc critical donation attack posible on staking sol because its totalasset uses asset balanceof&#x20;
+281	solidity	Audit Comp | Belong	First Depositor	56863 sc critical first depositor advantage
+283	solidity	Audit Comp | Belong	Denial of Service,First Depositor	56896 sc critical staking contract is vulnerable to inflation attack making malicious 1st staker grief the following stakers
+284	solidity	Audit Comp | Belong	First Depositor,Front-Running,Precision Loss	56907 sc critical attacker can steal first depositor s asset with inflation attack
+285	solidity	Audit Comp | Belong	First Depositor	56941 sc critical staking vault vulnerable to first depositor donation attack
+296	solidity	Audit Comp | Alchemix V3	Denial of Service,Fee Manipulation,Liquidation	57360 sc critical unreconciled repayment fee transfer enables myt overpayment and tvl inflation
+299	unknown	Audit Comp | Belong	First Depositor,Front-Running	57401 sc critical erc4626 inflation attack vulnerability
+310	unknown	Audit Comp | Belong	Precision Loss	57716 sc critical erc4626 inflation bug in staking contract
+311	typescript	Audit Comp | Belong	First Depositor,Precision Loss	57736 sc critical first depositor attack is possible
+313	solidity	Audit Comp | Belong	First Depositor,Oracle Manipulation,Precision Loss	57809 sc critical inflation of shares in staking contract
+317	solidity	Audit Comp | Belong	First Depositor,Precision Loss	57924 sc critical the staking contract is suceptible to the classic first depositor exploit
+658	javascript	Boost | Folks Finance		Boost _ Folks Finance 33665 - [Smart Contract - Critical] Collateral Inflation Exploit via Zero-Amou
+71379	unknown	Cyfrin Securitize Vault V1	First Depositor,Governance,Liquidation,Proxy / Upgrade	General notes on the design

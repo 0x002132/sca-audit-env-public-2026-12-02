@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the queued action	the governance participant who queued or voted	every queued action must be cancellable by its documented canceller until execution and must check execution success	a queued action executes unopposed or executes with a silent failure
+the queue liveness	any participant whose action shares the queue	one queue entry must not block every other entry	one stuck entry freezes the whole queue

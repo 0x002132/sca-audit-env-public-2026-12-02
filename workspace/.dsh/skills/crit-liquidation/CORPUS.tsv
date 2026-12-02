@@ -1,0 +1,30 @@
+finding_id	language	protocol	tags	title
+128	unknown	Audit Comp | Shardeum: Core II		[BC-Critical] Specifically crafted penalty TX may cause total network shutdown.
+132	unknown	IOP | Swaylend	Liquidation	[SC-Critical] constanct value is used to check `price.confidence`
+246	solidity	IOP | Term Structure Institutional	Liquidation	[SC-Critical] direct theft of users funds when expired loan get liquidated
+250	solidity	IOP | Term Structure Institutional	Liquidation,Missing Check	[SC-Critical] Missing Settlement Status Validation in Loan Operations
+268	solidity	Audit Comp | Alchemix V3	Liquidation	56365 sc critical liquidation fee overdraft drains pooled collateral
+270	solidity	Audit Comp | Alchemix V3	Liquidation	56435 sc critical alchemistv3 repayment only liquidation pays liquidator from pool fee leak theft of unclaimed yield
+272	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Liquidation,Precision Loss	56519 sc critical unchecked repayment fee transfer in liquidate pays liquidators from other users collateral
+273	solidity	Audit Comp | Alchemix V3	Front-Running	56555 sc critical user can avoid bad debt ratio scaling when claiming redeem leading to protocol insolvency
+274	solidity	Audit Comp | Alchemix V3	Liquidation	56622 sc critical repayment fee overpays liquidators using pooled collateral after forcerepay
+277	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Liquidation	56740 sc critical unbounded liquidation fee allows theft of shared collateral
+278	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Liquidation	56794 sc critical liquidators can be overpaid due to accounting error&#x20;
+322	solidity	Audit Comp | Alchemix V3	Liquidation	58101 sc critical repayment only liquidation overpays fee from pooled collateral
+326	solidity	Audit Comp | Alchemix V3	Liquidation	58138 sc critical liquidator fees could surpass the user remaining collateral resulting in protocol insolvency
+329	solidity	Audit Comp | Alchemix V3	Liquidation,Precision Loss	58270 sc critical incorrect handling of debt cover in redeem can affect early liquidation and incorrectly sync accounts
+333	solidity	Audit Comp | Alchemix V3	Integer Overflow,Liquidation,Proxy / Upgrade	58301 sc critical accounting issue in liquidation logic after force repay we charge repayment fee even if collateral balanc cannot account for it
+344	solidity	Audit Comp | Alchemix V3	Denial of Service,Liquidation	58518 sc critical liquidation will steal repayment fee from innocent users funds
+349	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Integer Overflow,Liquidation	58626 sc critical repayment fee overpayment in liquidation repay only path
+351	solidity	Audit Comp | Alchemix V3	Denial of Service,Fee Manipulation,Liquidation	58688 sc critical alchemistv3 liquidate can steal other users collateral
+355	solidity	Audit Comp | Alchemix V3	Liquidation	58772 sc critical resolverepaymentfee overpays liquidators when collateral is gone letting attackers drain myt
+665	javascript	Boost | Folks Finance	Liquidation	Boost _ Folks Finance 34190 - [Smart Contract - Critical] Liquidated users can mix and manipulate st
+54521	unknown	avara aptos v3.1 v3.3 core	Liquidation,Proxy / Upgrade	Avara Aptos V3.1 V3.3 Core Spearbit Security Review
+54704	unknown	size	Liquidation	Size Spearbit Security Review
+54754	unknown	morpho av3	Liquidation	Morpho Av3 Spearbit Security Review
+54755	unknown	morphov1	Liquidation	MorphoV1 Spearbit Security Review
+71296	unknown	Cyfrin Zaros	Liquidation	Impossible to liquidate accounts with multiple active markets as `LiquidationBranch::liquidateAccounts` reverts due to corruption of ordering in `TradingAccount::activeMarketsIds`
+71426	unknown	Cyfrin The Standard Smart Vault	Liquidation,Oracle Manipulation	USDs stability can be compromised as collateral deposited to Gamma vaults is not considered during liquidation
+71644	unknown	Cyfrin The Standard Auto Redemption	Governance,Liquidation,Slippage	Vaults can be made erroneously liquidatable due to incorrect swap path
+72057	unknown	Cyfrin Vii	Front-Running,Liquidation	Liquidations can be made to revert by an attacker through various means, causing losses to liquidators and bad debt to accrue in the vault
+72223	unknown	Cyfrin Licredity	Liquidation,Proxy / Upgrade	Proxy-Based self-liquidation creates bad debt for lenders

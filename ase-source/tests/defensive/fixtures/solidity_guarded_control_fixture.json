@@ -1,0 +1,128 @@
+{
+  "stats": {
+    "files_indexed": 28,
+    "total_lines": 5400,
+    "languages": {"solidity": 28},
+    "symbols": 240,
+    "edges": 510,
+    "seams": 2
+  },
+  "slices": {
+    "EmberVault.bridgeMint": {
+      "symbol": "EmberVault.bridgeMint",
+      "file": "contracts/EmberVault.sol",
+      "line": 1084,
+      "end_line": 1108,
+      "language": "solidity",
+      "visibility": "external",
+      "definition": "function bridgeMint(address to, uint256 amount) external onlyBridgeAdapter { _mint(to, amount); }",
+      "callers": [{"symbol": "LayerZeroAdapter.lzReceive", "file": "contracts/LayerZeroAdapter.sol", "line": 88}],
+      "callees": [{"symbol": "_mint", "file": "contracts/EmberVault.sol", "line": 1106}],
+      "state_reads": ["bridgeAdapter"],
+      "state_writes": ["shares"],
+      "guards": ["onlyBridgeAdapter"],
+      "unresolved_edges": 0,
+      "truncated": false
+    },
+    "EmberVault.bridgeBurn": {
+      "symbol": "EmberVault.bridgeBurn",
+      "file": "contracts/EmberVault.sol",
+      "line": 1114,
+      "end_line": 1153,
+      "language": "solidity",
+      "visibility": "external",
+      "definition": "function bridgeBurn(address from, uint256 amount) external onlyBridgeAdapter { ... }",
+      "guards": ["onlyBridgeAdapter", "isAccountBlacklisted"],
+      "state_writes": ["shares"],
+      "unresolved_edges": 0,
+      "truncated": false
+    },
+    "V4Vault._withdraw": {
+      "symbol": "V4Vault._withdraw",
+      "file": "src/vault/V4Vault.sol",
+      "line": 1209,
+      "end_line": 1245,
+      "language": "solidity",
+      "visibility": "internal",
+      "definition": "function _withdraw(...) internal { dailyLendNetInflow = assets < inflow ? inflow - assets : 0; }",
+      "guards": ["dailyLendIncreaseLimitCheck"],
+      "state_writes": ["dailyLendNetInflow", "totalSupply"],
+      "unresolved_edges": 0,
+      "truncated": false
+    },
+    "V4Vault._deposit": {
+      "symbol": "V4Vault._deposit",
+      "file": "src/vault/V4Vault.sol",
+      "line": 1166,
+      "end_line": 1206,
+      "language": "solidity",
+      "visibility": "internal",
+      "definition": "function _deposit(...) internal { dailyLendNetInflow += assets; }",
+      "guards": ["dailyLendIncreaseLimitCheck"],
+      "state_writes": ["dailyLendNetInflow", "totalSupply"],
+      "unresolved_edges": 0,
+      "truncated": false
+    }
+  },
+  "callgraph": {
+    "symbol": "EmberVault.bridgeMint",
+    "entrypoints": [
+      {"symbol": "EmberVault.bridgeMint", "file": "contracts/EmberVault.sol", "line": 1084, "visibility": "external", "guards": ["onlyBridgeAdapter"]}
+    ],
+    "callers": [{"symbol": "LayerZeroAdapter.lzReceive", "file": "contracts/LayerZeroAdapter.sol", "line": 88}],
+    "callees": [{"symbol": "_mint", "file": "contracts/EmberVault.sol", "line": 1106}],
+    "nodes": ["EmberVault.bridgeMint", "_mint"],
+    "edges": [["EmberVault.bridgeMint", "_mint"]],
+    "unresolved_edges": 0
+  },
+  "stateflow": {
+    "state_vars": [
+      {"name": "shares", "coupled_with": ["totalAssets"]},
+      {"name": "dailyLendNetInflow", "coupled_with": ["totalSupply"]}
+    ],
+    "writers": [
+      {
+        "symbol": "V4Vault._deposit",
+        "file": "src/vault/V4Vault.sol",
+        "line": 1199,
+        "writes": ["dailyLendNetInflow", "totalSupply"],
+        "guards": ["dailyLendIncreaseLimitCheck"],
+        "sibling_group": "dailyLendNetInflow"
+      },
+      {
+        "symbol": "V4Vault._withdraw",
+        "file": "src/vault/V4Vault.sol",
+        "line": 1241,
+        "writes": ["dailyLendNetInflow", "totalSupply"],
+        "guards": ["dailyLendIncreaseLimitCheck"],
+        "sibling_group": "dailyLendNetInflow"
+      }
+    ],
+    "transitions": [],
+    "unguarded_paths": [],
+    "readers": [{"symbol": "EmberVault.redeemShares", "file": "contracts/EmberVault.sol", "line": 1186}]
+  },
+  "storage": {
+    "contracts": ["EmberVault"],
+    "slots": [
+      {"contract": "EmberVault", "name": "protocolConfig", "slot": 0, "offset": 0, "size": 20},
+      {"contract": "EmberVault", "name": "bridgeAdapter", "slot": 1, "offset": 0, "size": 20}
+    ],
+    "collisions": []
+  },
+  "seams": {
+    "seams": [
+      {"producer": "LayerZeroAdapter.lzReceive", "consumer": "EmberVault.bridgeMint", "producer_params": ["address", "uint256"], "consumer_params": ["address", "uint256"]}
+    ],
+    "mismatches": []
+  },
+  "recovery": {
+    "symbol": "EmberVault.bridgeMint",
+    "recovery_paths": [
+      {"symbol": "EmberProtocolConfig.setVaultPausedStatus", "file": "contracts/EmberProtocolConfig.sol", "line": 414, "independent": true}
+    ],
+    "independent_paths": [
+      {"symbol": "EmberProtocolConfig.setVaultPausedStatus", "file": "contracts/EmberProtocolConfig.sol", "line": 414}
+    ]
+  }
+}

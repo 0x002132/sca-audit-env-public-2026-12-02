@@ -1,0 +1,56 @@
+{
+  "program": "relay",
+  "display_name": "relay",
+  "source": "audits/relay-core-20261125/PROGRAM-TERMS-SOURCE.md",
+  "currency": "USD",
+  "rounding": {
+    "nearest": 500,
+    "ties": "up",
+    "floor": 500,
+    "cap": 100000
+  },
+  "severity": {
+    "S4": "Critical — : Total fund theft or protocol insolvency with no time to react.",
+    "S3": "High — : Large-scale fund theft or permanent freeze.",
+    "S2": "Medium — : Bounded drain or slow drain with a response window. Temporary freeze.",
+    "S1": "Low — : Griefing, minor economic damage, DoS with no fund loss, or an admin-only bug with no external exploit path."
+  },
+  "likelihood": {
+    "L3": "High — L2 — Medium L1 — Low",
+    "L2": "Medium — : Requires specific conditions: flash loan infra, a particular chain state, MEV infrastructure.",
+    "L1": "Low — : Requires privileged access (operator, solver, oracle), very specific market conditions."
+  },
+  "matrix": {
+    "S4": {
+      "L3": 100000,
+      "L2": 50000,
+      "L1": 20000
+    },
+    "S3": {
+      "L3": 30000,
+      "L2": 15000,
+      "L1": 7500
+    },
+    "S2": {
+      "L3": 10000,
+      "L2": 5000,
+      "L1": 2000
+    },
+    "S1": {
+      "L3": 2000,
+      "L2": 1000,
+      "L1": 500
+    }
+  },
+  "modifiers": [],
+  "modifier_range": null,
+  "classification_rules": [
+    "an admin-only bug is the lowest tier and is eligible only when an external path reaches the role"
+  ],
+  "freeze_likelihood_drop": 0,
+  "parsed_from": {
+    "sha256": "044c290356e7390f4c1ef618bc073b23e59ea424c3bb1d115b9a6c4b17a1408f",
+    "bytes": 955,
+    "read_at": "2026-11-25"
+  }
+}

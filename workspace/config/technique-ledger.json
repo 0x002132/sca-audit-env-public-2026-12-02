@@ -1,0 +1,113 @@
+{
+  "generated_from": "audits/*/COVERAGE*.tsv",
+  "runs": 40,
+  "rows_total": 7783,
+  "converted_total": 48,
+  "techniques": [
+    {
+      "technique": "window",
+      "rows": 226,
+      "converted": 5,
+      "refuted": 139,
+      "runs": 24,
+      "mean_evidence": 3.09,
+      "yield": 0.0221,
+      "mechanisms": []
+    },
+    {
+      "technique": "invariant",
+      "rows": 1191,
+      "converted": 25,
+      "refuted": 566,
+      "runs": 38,
+      "mean_evidence": 1.81,
+      "yield": 0.021,
+      "mechanisms": []
+    },
+    {
+      "technique": "execution",
+      "rows": 87,
+      "converted": 1,
+      "refuted": 39,
+      "runs": 16,
+      "mean_evidence": 2.54,
+      "yield": 0.0115,
+      "mechanisms": []
+    },
+    {
+      "technique": "unclassified",
+      "rows": 2363,
+      "converted": 17,
+      "refuted": 847,
+      "runs": 36,
+      "mean_evidence": 1.93,
+      "yield": 0.0072,
+      "mechanisms": []
+    },
+    {
+      "technique": "non-hunt",
+      "rows": 2924,
+      "converted": 0,
+      "refuted": 55,
+      "runs": 19,
+      "mean_evidence": 1.01,
+      "yield": 0,
+      "mechanisms": []
+    },
+    {
+      "technique": "quote",
+      "rows": 313,
+      "converted": 0,
+      "refuted": 111,
+      "runs": 21,
+      "mean_evidence": 1.78,
+      "yield": 0,
+      "mechanisms": []
+    },
+    {
+      "technique": "capability",
+      "rows": 301,
+      "converted": 0,
+      "refuted": 139,
+      "runs": 29,
+      "mean_evidence": 2.41,
+      "yield": 0,
+      "mechanisms": []
+    },
+    {
+      "technique": "differential",
+      "rows": 277,
+      "converted": 0,
+      "refuted": 168,
+      "runs": 26,
+      "mean_evidence": 2.18,
+      "yield": 0,
+      "mechanisms": []
+    },
+    {
+      "technique": "history",
+      "rows": 101,
+      "converted": 0,
+      "refuted": 8,
+      "runs": 9,
+      "mean_evidence": 2.06,
+      "yield": 0,
+      "mechanisms": []
+    }
+  ],
+  "dead": [
+    "quote",
+    "capability",
+    "differential"
+  ],
+  "unclassified_rows": 2363,
+  "vocabulary": [
+    "window",
+    "differential",
+    "capability",
+    "quote",
+    "history",
+    "execution",
+    "invariant"
+  ]
+}

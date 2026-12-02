@@ -1,0 +1,17 @@
+{
+  "name": "dsh-learn",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "link:../dsh-team/node_modules/@deepseek-ai/schemastery",
+    "@deepseek-ai/dsh-tools": "link:../dsh-team/node_modules/@deepseek-ai/dsh-tools",
+    "@deepseek-ai/cordis": "link:../dsh-team/node_modules/@deepseek-ai/cordis"
+  },
+  "description": "Session-native self-improvement loop: the learned playbook is re-read at every prompt assembly, gate refusals are captured automatically, and every session appends to the ledger"
+}

@@ -1,0 +1,5 @@
+- insert:
+    - id: program-terms
+      name: 'dsh-program-terms'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

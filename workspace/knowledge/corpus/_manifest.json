@@ -1,0 +1,150 @@
+{
+  "schema": "corpus-knowledge/1",
+  "files": [
+    {
+      "tag": "Access Control",
+      "file": "knowledge/corpus/access-control.md",
+      "sha256": "f29f644fef3934146434c4b05e770a0e332d41b2a362e02bfdbc1223e5cad444"
+    },
+    {
+      "tag": "Centralization",
+      "file": "knowledge/corpus/centralization.md",
+      "sha256": "444d3675a24d9e0a44011e61acd2a8c3fafcf2a862c2fcfda177e727602c5983"
+    },
+    {
+      "tag": "Cross Chain",
+      "file": "knowledge/corpus/cross-chain.md",
+      "sha256": "fc98db127350e89920d156c2682f3ae9813ce0f98aff691b17dba0252dd29707"
+    },
+    {
+      "tag": "Denial of Service",
+      "file": "knowledge/corpus/denial-of-service.md",
+      "sha256": "5abb701f5510a8fda258c6ac4d44a985fff0612fcefc910cfc32e5704b5e687a"
+    },
+    {
+      "tag": "Event / Logging",
+      "file": "knowledge/corpus/event-logging.md",
+      "sha256": "14bd7291359904e133e852f14ed3f6ca1cf34543b20c33b648d9ce58acbc47e1"
+    },
+    {
+      "tag": "Fee Manipulation",
+      "file": "knowledge/corpus/fee-manipulation.md",
+      "sha256": "b9f1842b39f8279ce652fe87d5f8a4efd1c3de64a1b351e02a3b91c355d439d0"
+    },
+    {
+      "tag": "First Depositor",
+      "file": "knowledge/corpus/first-depositor.md",
+      "sha256": "df8c5b923484004a8da9594796663c8eb34af116c4c31091d010c8a37f4c657e"
+    },
+    {
+      "tag": "Flash Loan",
+      "file": "knowledge/corpus/flash-loan.md",
+      "sha256": "803ac4f4352c65cd6d9178253c2a61cd8deef4bff1e68b936a0cf750922a8dd7"
+    },
+    {
+      "tag": "Front-Running",
+      "file": "knowledge/corpus/front-running.md",
+      "sha256": "cccbeb0f4fbbee0ee439316b527371da6cf2e97322e77b0dee73dce3caa443ba"
+    },
+    {
+      "tag": "Governance",
+      "file": "knowledge/corpus/governance.md",
+      "sha256": "89b25f5a62d60c2323c06feaec7e58a45b1e03eaaafd693e86cf20b765291b35"
+    },
+    {
+      "tag": "Hardcoded Address",
+      "file": "knowledge/corpus/hardcoded-address.md",
+      "sha256": "2e26f8c502ae06b91a700e7c3e07817b686d9027fd5f36d1453d09b4d7b8810a"
+    },
+    {
+      "tag": "Initialization",
+      "file": "knowledge/corpus/initialization.md",
+      "sha256": "3f5481f01053d277ed7f5f1d4e249044b276f60137b4249e7d4f5d141c4bb9fc"
+    },
+    {
+      "tag": "Integer Overflow",
+      "file": "knowledge/corpus/integer-overflow.md",
+      "sha256": "edc624d5c443e1da004494ddb7947acb931351910ea42f7e80a22bcbb7e74021"
+    },
+    {
+      "tag": "Liquidation",
+      "file": "knowledge/corpus/liquidation.md",
+      "sha256": "ed73102abb844d64e2add2e6d76545c97bc5409800c95cb46ef398a93ff2e5c3"
+    },
+    {
+      "tag": "Missing Check",
+      "file": "knowledge/corpus/missing-check.md",
+      "sha256": "221b2ac0c6dcea422e3f4e125ca551aceb33596c21d0cf83d43374dd2b8311d6"
+    },
+    {
+      "tag": "Oracle Manipulation",
+      "file": "knowledge/corpus/oracle-manipulation.md",
+      "sha256": "5d7994406b83dd670e341ba9e29792aa9577ed14597279defbe7ff0cc5855ad0"
+    },
+    {
+      "tag": "Precision Loss",
+      "file": "knowledge/corpus/precision-loss.md",
+      "sha256": "fafdd28c650822f9d3da5487e1362da1a92348fbd02e9ce85a6ded0e023709a7"
+    },
+    {
+      "tag": "Proxy / Upgrade",
+      "file": "knowledge/corpus/proxy-upgrade.md",
+      "sha256": "aa983f20dd42048453d918221ca873bbe140d54f8c8f7289988dd7da715a85de"
+    },
+    {
+      "tag": "Race Condition",
+      "file": "knowledge/corpus/race-condition.md",
+      "sha256": "0ab8e0d6fa2bea73ddabd650fe2f958535683cb26b9a73dedaf90b7423805d43"
+    },
+    {
+      "tag": "Reentrancy",
+      "file": "knowledge/corpus/reentrancy.md",
+      "sha256": "2de5bd6fe4c2e855d63645853e5913fc56f29c5dadc949b5dd2bb1257c5eac8f"
+    },
+    {
+      "tag": "Replay Attack",
+      "file": "knowledge/corpus/replay-attack.md",
+      "sha256": "6141eb5628de24d307f77d0e5adeb2e28b589b5e0132805e0d82f6f87f4a7a92"
+    },
+    {
+      "tag": "Selfdestruct",
+      "file": "knowledge/corpus/selfdestruct.md",
+      "sha256": "c33c686626aa07ccbb5443e79e6a60e03ada2d834ec8b3ecdb9119350880dd2b"
+    },
+    {
+      "tag": "Signature Verification",
+      "file": "knowledge/corpus/signature-verification.md",
+      "sha256": "7449e7b2931c7d8a2d8b4c6cf02b4ed419d11d0b8bc0604ec4649053f3c05821"
+    },
+    {
+      "tag": "Slippage",
+      "file": "knowledge/corpus/slippage.md",
+      "sha256": "988d5d11a608e91c90db6114599e94c63e4d76eaf64a6351c09775fef345f511"
+    },
+    {
+      "tag": "Storage Collision",
+      "file": "knowledge/corpus/storage-collision.md",
+      "sha256": "21d165d9b318d2c4cc96ab6d28f872843ff1a22eede6eb0362ba617286181ecb"
+    },
+    {
+      "tag": "Type Casting",
+      "file": "knowledge/corpus/type-casting.md",
+      "sha256": "f0616b5a892bc103291aad7e53725bcb2e7dd802f19836d4c124d7a414b717b6"
+    },
+    {
+      "tag": "Unchecked Return Value",
+      "file": "knowledge/corpus/unchecked-return-value.md",
+      "sha256": "0a3c082a6640e4bc7682cb7ab6880b2ac34c0989d54bef168bb0d99e810cf2be"
+    },
+    {
+      "tag": "Weird ERC20",
+      "file": "knowledge/corpus/weird-erc20.md",
+      "sha256": "35704bd8d9890e3a74ed684ad63610768dfa231034d643226b5eafb9f512d1f3"
+    },
+    {
+      "tag": "Wrong Math",
+      "file": "knowledge/corpus/wrong-math.md",
+      "sha256": "c81297764b3a2d02b72188815f388341cb11694293ef03862ec21a2f4fc5609a"
+    }
+  ]
+}

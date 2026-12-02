@@ -1,0 +1,17 @@
+{
+  "name": "dsh-repo-graph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Group a multi-repository target before any file is read for a finding: discover repositories, extract cross-repository edges with file:line evidence, cluster by coupling, split clusters into file groups, and drive the arm loop over the groups.",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "keywords": ["dsh", "dsh-plugin", "audit", "multi-repo", "grouping"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

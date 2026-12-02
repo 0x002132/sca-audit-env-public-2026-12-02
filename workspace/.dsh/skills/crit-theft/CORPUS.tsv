@@ -1,0 +1,24 @@
+finding_id	language	protocol	tags	title
+3	solidity	Boost | ZeroLend	Governance	29031 - [SC - Critical] VestedZeroNFT tokens can be directly stolen thr...
+4	solidity	Boost | ZeroLend	Governance	29062 - [SC - Critical] Attacker can steal locked balance of staked nft...
+7	solidity	Boost | ZeroLend	Governance	29204 - [SC - Critical] Direct theft of Users VestedZeroNFT by using sp...
+9	javascript	Boost | ZeroLend	Governance,Missing Check	29288 - [SC - Critical] all NFTs can be stolen by calling VestedZeroNFT...
+30	solidity	Boost | Alchemix	Governance	31071 - [SC - Critical] User can steal bribes and prevent other users f...
+56	solidity	Boost | Alchemix	Governance	31386 - [SC - Critical] Malicious user can steal FLUX token by abusing ...
+63	solidity	Boost | Alchemix	Governance	31453 - [SC - Critical] The balance of RevenueHandler can be drained
+68	javascript	Boost | Alchemix	Governance	31472 - [SC - Critical] Stealing all revenue from the Alchemix protocol
+100	javascript	Boost | Shardeum: Core	Signature Verification	33750 - [BC - Critical] Abusing setCertTime Transactions to drain node ...
+147	rust	Attackathon | Stacks		[BC-Critical] The coordinator can submit empty BTC transactions to drain BTC tokens in the mu
+239	unknown	Attackathon | Movement Labs	Access Control	[BC-Critical] Attackers can drain TIA from nodes in networks running in sequencer mode
+400	typescript	Audit Competition | ENS		89456 w a critical renewal route prices and displays the normalized name but signs the raw label so a crafted url renews an attacker s lookalike name with the victim s funds
+403	typescript	Audit Competition | ENS	Cross Chain	89474 w a critical explorer transfer flow moves a different ens name than the one displayed stealing the victim s name
+445	typescript	Audit Competition | ENS	Access Control	90459 w a critical incomplete resolver role revocation leaves attacker control over another ens name and enables direct fund theft
+461	typescript	Audit Competition | ENS	Centralization	90794 w a critical explorer confirms an uppercase ensv2 transfer but signs the distinct lowercase token id causing direct nft theft
+494	solidity	Audit Competition | ENS	Signature Verification	91348 w a critical public safe erc 1271 transcript can be redeemed first to steal an ens seven day jwt
+497	typescript	Audit Competition | ENS		91485 w a critical missing ens normalization in the manager renewal flow leads to a victim extending the attacker s name with their own funds
+669	solidity	IOP | ThunderNFT		IOP _ ThunderNFT 34605 - [Smart Contract - Critical] ERC tokens can be stolen because the amount is
+670	rust	IOP | ThunderNFT		IOP _ ThunderNFT 34629 - [Smart Contract - Critical] Theft of Deposited Funds
+72401	unknown	Cyfrin Securitize Dstoken Rebasing	Weird ERC20	Investors can steal tokens from other investors since `StandardToken::transferFrom` never checks spending approvals
+73033	unknown	Cyfrin Spiral Stake V2		Arbitrary external call in `FlashLeverageRouter::swapAndLeverage` allows draining tokens via dangling approvals
+73134	unknown	Cyfrin Sablier Bob Escrow		Adapter vault `_userWstETH` not cleared after redemption enables theft of other users' funds
+73465	unknown	Cyfrin Stbl Ess		Full redemption pool drain via inverted split-piece assignment in `STBL_Redemption_Core.iWithdraw`

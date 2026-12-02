@@ -1,0 +1,6 @@
+{
+  "abi": [
+    { "type": "function", "name": "depositNative", "inputs": [{ "name": "amount", "type": "uint256" }] },
+    { "type": "event", "name": "RelayNativeDeposit", "inputs": [] }
+  ]
+}

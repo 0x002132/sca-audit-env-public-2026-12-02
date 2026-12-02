@@ -1,0 +1,6 @@
+finding_id	language	protocol	tags	title
+26	solidity	Boost | Alchemix	Front-Running,Slippage	30939 - [SC - Critical] Misuse of curve pool calls results for precisio...
+379	rust	Audit Comp | Quantus	Proxy / Upgrade	89136 bc critical missing deposit release calls in the high security whitelist permanently freeze reserved balances including an uninvolved third party s recovery deposit
+515	solidity	Audit Competition | ENS		91757 w a critical resolver role aggregation mis scopes removal and preserves global authority
+516	javascript	Audit Competition | ENS	Access Control	91768 w a critical remove user from all roles preserves global resolver authority
+530	solidity	Audit Competition | ENS	Access Control,Governance	92094 w a critical critical explorer role removal preserves global role set addr enabling post offboarding ens address diversion

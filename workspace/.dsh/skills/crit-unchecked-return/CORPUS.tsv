@@ -1,0 +1,11 @@
+finding_id	language	protocol	tags	title
+190	javascript	Attackathon | Movement Labs	Denial of Service	[BC-Critical] Blob sizes remain unchecked leading to chain halt
+375	rust	Audit Comp | Quantus	Integer Overflow	88628 bc critical balances transfer allow death debits the sender credits the recipient nothing and reports success
+386	typescript	Audit Competition | ENS	Cross Chain	89314 w a critical manager v1 to v2 migration silently keeps an attacker s resolver and grants the attacker role set resolver on the v2 registry for gifted secondary market names
+397	typescript	Audit Competition | ENS		89431 w a critical stale transaction success falsely completes later role revocations leaving resolver authority active
+452	typescript	Audit Competition | ENS		90647 w a critical v1 v2 migration silently grants a third party address permanent in practice role set resolver over the user s migrated name with the grantee never displayed and no way to re&#x20;
+457	typescript	Audit Competition | ENS		90702 w a critical v1 v2 migration silently grants a stale v1 controller role set resolver on the migrated name enabling resolution hijack of an acquired name
+470	typescript	Audit Competition | ENS	Hardcoded Address	90907 w a critical the migration flow silently grants a third party permanent role set resolver over the user s name and destroys the only revocation path in the same transaction
+492	solidity	Audit Competition | ENS	Governance	91337 w a critical v1 to v2 migration silently grants the v1 registry controller resolver authority over the buyer s name
+599	typescript	Audit Competition | ENS	Cross Chain,Proxy / Upgrade	92806 w a critical resolver role removal silently leaves role set data authority on chain
+651	javascript	Audit Competition | ENS	Governance	93135 w a critical unresolved record part role rows silently grant global resolver authority

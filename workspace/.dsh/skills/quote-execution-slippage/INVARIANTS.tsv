@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the committed amount	the counterparty who signed the earlier number	no fee or price re-derived from live state after commit may exceed the bound the commit carried	the payer pays a fee that did not exist when they committed
+the commit-settlement window	the config or market mover	every window must be bounded by a signed limit or named as unbounded in the row	an unpriced window hands the mover the counterparty margin

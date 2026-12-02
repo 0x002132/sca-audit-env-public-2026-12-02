@@ -1,0 +1,50 @@
+finding_id	language	protocol	tags	title
+86	unknown	Boost | Shardeum: Core	Denial of Service	33086 - [BC - Critical] Complete shutdown of the transaction processing...
+90	javascript	Boost | Shardeum: Core	Denial of Service	33278 - [BC - Critical] Improper input validation leads to DOS and tota...
+97	unknown	Boost | Shardeum: Core	Denial of Service	33655 - [BC - Critical] Complete shutdown of the transaction processing...
+112	unknown	Boost | Shardeum: Core	Denial of Service	34053 - [BC - Critical] Malicious HTTP responses allow systemic applica...
+130	unknown	Audit Comp | Shardeum: Ancillaries II	Denial of Service	[W\&A-Critical] Potential DoS of archiver-server during network restoration via get_account_da
+151	unknown	Audit Comp | Shardeum: Ancillaries III	Denial of Service,Initialization,Proxy / Upgrade	[W\&A-Critical] Improper serialization can create an out-of-memory (OOM) issue on the archive
+160	javascript	Audit Comp | Shardeum: Core III	Denial of Service	[BC-Critical] inducing large memory allocation via join endpoint
+163	javascript	Audit Comp | Shardeum: Ancillaries III	Denial of Service	39829 [W\&A-Critical] dos archiver via data subscription channel due to broken safestringfy
+177	javascript	Audit Comp | Shardeum: Core III	Denial of Service	[BC-Critical] Improper input validation in fixDeserializedWrappedEVMAccount leads to DOS and total network shutdown
+193	rust	Attackathon | Movement Labs	Denial of Service,Signature Verification	[BC-Critical] Attackers can drain the sequencer’s wallet and DoS network by submitting transactions from unfunded accounts
+210	rust	Attackathon | Movement Labs	Denial of Service,Signature Verification	42233 [BC-Critical] critical dos vulnerability in movement network s da layer due to zstd bomb blob exploit&#x20;
+214	solidity	Audit Comp | Yeet	Denial of Service	[SC-Critical] Vested `$YEET` are susceptible of being impossible to unstake
+226	unknown	Attackathon | Movement Labs	Denial of Service	[BC-Critical] [Critical] Network-Wide Denial of Service Through Unrecoverable Block Execution Failures
+229	rust	Attackathon | Movement Labs	Denial of Service	[BC-Critical] Validator can DoS the DA Layer by requesting a big range of blobs
+231	rust	Attackathon | Movement Labs	Denial of Service	[BC-Critical] dos vulnerability in da light node via unbounded height parameter
+233	javascript	Attackathon | Movement Labs	Denial of Service	[BC-Critical] Unchecked transaction size allows malicious users to DOS honest users transactions
+242	rust	Attackathon | Movement Labs	Denial of Service,Hardcoded Address,Signature Verification	[BC-Critical] DA Light Node Can Be DoSed Due to Lack of Batch Validation
+255	unknown	IOP | Zano Trade	Denial of Service	[W\&A-Critical] Dos is possible through the order creation api
+264	solidity	Attackathon | Plume Network	Denial of Service,Slippage	53011 sc critical uncleaned partial approval consumption in dex aggregator integration leads to permanent dos
+294	solidity	belong	Denial of Service	57298 sc critical state sync omission in staking transfers forces transferred slong holders into penalized emergency exits
+298	typescript	Audit Comp | Belong	Denial of Service	57399 sc critical erc4626 staking lockbook breaks share fungibility partial transfers can dos withdrawals
+309	solidity	Audit Comp | Belong	Denial of Service	57685 sc critical vulnerabilities in the design of the token s staking mechanism resulted in financial harm to users involved in transfer related operations&#x20;
+314	solidity	Audit Comp | Belong	Denial of Service	57813 sc critical transfer recipients will pay unwarranted emergency withdrawal penalties for share positions they legitimately own
+319	javascript	Audit Comp | Belong	Denial of Service	57942 sc critical transferred slong shares are permanently unredeemable due to missing stake entry creation
+339	solidity	Audit Comp | Alchemix V3	Denial of Service,Integer Overflow,Liquidation,Precision Loss	58413 sc critical attacker user can prevent earmark from updating the earnmarkweight causing the transmuter action to repay det gradually to fail for all users
+369	rust	Audit Comp | Base Azul	Denial of Service	75469 bc critical gossip payload decoder allocates unbounded snappy output
+372	rust	Audit Comp | Base Azul	Denial of Service	75554 bc critical unbounded snappy decompression in networkpayloadenvelope decode v1 v4 leads to per node memory exhaustion reachable from any unauthenticated p2p peer
+388	rust	Audit Comp | Quantus	Centralization	89347 bc critical high security accounts can be drained immediately via an unbounded tip on a whitelisted call
+415	javascript	Audit Competition | ENS	Denial of Service	89630 w a critical renewal payment is redirected to an attacker s look alike name
+422	rust	Audit Comp | Quantus	Governance	89832 bc critical unbounded transaction tips bypass high security containment and drain compromised accounts
+441	solidity	Audit Competition | ENS	Denial of Service,Hardcoded Address	90320 w a critical removed resolver user can still redirect ens names
+672	solidity	IOP | ThunderNFT	Denial of Service	IOP _ ThunderNFT 34636 - [Smart Contract - Critical] The amount is set to when creating the Executio
+679	unknown	IOP | ThunderNFT	Denial of Service	IOP _ ThunderNFT 34957 - [Smart Contract - Critical] executionResults always returns an amount of le
+54494	unknown	astera	Denial of Service	Astera Spearbit Security Review December 2024
+54525	unknown	etherex contracts	Denial of Service,Proxy / Upgrade	Etherex Contracts Spearbit Security Review August 2025
+54544	unknown	ondo	Denial of Service,Precision Loss,Slippage	Ondo Spearbit Security Review March 2025
+54549	unknown	velodrome	Denial of Service,Governance	Velodrome Spearbit Security Review
+54554	unknown	berachain beacon kit	Denial of Service,Race Condition	Berachain Beacon kit Spearbit Security Review November 2024
+54659	unknown	liquidcollective	Denial of Service,Oracle Manipulation	LiquidCollective Spearbit Security Review
+54708	unknown	eigenlayer	Denial of Service,Governance,Signature Verification	Eigenlayer Spearbit vCISO February 2025
+54709	unknown	berachain beacon kit	Denial of Service,Race Condition	Berachain Beacon kit Spearbit Security Review October 2024
+54710	unknown	omni halo	Denial of Service,Signature Verification	Omni Halo Spearbit Security Review August 2024
+54745	unknown	axiom contracts	Cross Chain,Denial of Service,Front-Running	Axiom contracts Spearbit Security Review October 2023
+54768	unknown	tezos	Denial of Service,Front-Running,Hardcoded Address,Integer Overflow	Tezos Spearbit Security Review June 2024
+54773	unknown	nouns	Denial of Service,Governance	Nouns Spearbit Security Review
+54774	unknown	astaria	Denial of Service,Liquidation,Proxy / Upgrade	Astaria Spearbit Security Review July
+71266	unknown	Cyfrin Casimir	Denial of Service	Attacker can cause a DOS during unstaking by intentionally reverting the transaction when receiving ETH
+71951	unknown	Cyfrin Remora Pledge		A single holder can grief the payouts of all holders forwarding their payouts to the same forwarder
+72488	unknown	Cyfrin Accountable	Denial of Service,First Depositor	`AccountableAsyncRedeemVault::fulfillCancelRedeemRequest` can de-sync request data causing permanent DOS for queue processing

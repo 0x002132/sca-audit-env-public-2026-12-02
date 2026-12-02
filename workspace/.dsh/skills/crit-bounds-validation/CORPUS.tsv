@@ -1,0 +1,30 @@
+finding_id	language	protocol	tags	title
+29	solidity	Boost | Alchemix	Governance	30999 - [SC - Critical] An edge-case mints times more FLUX than it should
+45	solidity	Boost | Alchemix	Governance	31222 - [SC - Critical] Unlimited Flux minting
+51	solidity	Boost | Alchemix	Governance,Precision Loss	31280 - [SC - Critical] Malicious user can mint unlimited flux tokens
+65	solidity	Boost | Alchemix	Governance	31461 - [SC - Critical] veALCX holder can mint Unlimited FLUX tokens
+75	unknown	Boost | Alchemix	Access Control,Governance	31512 - [SC - Critical] Infinite minting of FLUX through Merge
+79	solidity	Boost | Alchemix	Governance	31541 - [SC - Critical] FluxTokens unlimited mint and Exploitation of g...
+82	solidity	Boost | Alchemix	Governance	31579 - [SC - Critical] Infinite mint of FLUX using poke
+88	unknown	Boost | Shardeum: Core	Missing Check	33222 - [BC - Critical] An attacker can control which nodes can and can...
+91	javascript	Boost | Shardeum: Core	Denial of Service	33424 - [BC - Critical] Improper input validation in safeJsonParse lead...
+101	unknown	Boost | Shardeum: Core	Denial of Service	33766 - [BC - Critical] Improper input validation in TransactionConsenu...
+104	javascript	Boost | Shardeum: Core	Denial of Service	33925 - [BC - Critical] Improper input validation in fixDeserializedWra...
+127	unknown	Audit Comp | Shardeum: Core II	Signature Verification	[BC-Critical] validateTxnFields check for internal transactions can be bypassed
+148	unknown	Audit Comp | Shardeum: Core III		[BC-Critical] JoinRoute: Attacker reachable input serialization
+154	javascript	Audit Comp | Shardeum: Core III	Signature Verification,Slippage	[BC-Critical] malicious node can drain balance of other node s nominator evm address
+276	solidity	Audit Comp | Alchemix V3	Liquidation	56732 sc critical incorrect boundary condition in querygraph leads to systematic under earmarking and transmuter redemption fund loss
+287	solidity	Audit Comp | Belong	Missing Check	57008 sc critical emergencywithdraw function malfunction due to missing validation in removeanysharesfor
+357	rust	Audit Comp | Base Azul	Denial of Service	74391 bc critical missing snappy decoded length bounds in cl gossip enable batched pre validation cpu allocator churn
+373	rust	Audit Comp | Base Azul	Front-Running	75962 bc critical pre validation decompression bomb in gossipsub leads to deterministic oom 428 mib msg&#x20;
+390	typescript	Audit Competition | ENS	Missing Check	89363 w a critical ens v1 v2 migration grants resolver authority over the migrated name to an unverified never displayed third party
+419	solidity	Audit Competition | ENS		89761 w a critical removing a resolver user revokes only one displayed ens name allowing redirected incoming payments
+484	typescript	Audit Competition | ENS	Cross Chain	91181 w a critical normalization desync in the manager renewal route validates one name and renews another letting a link make a victim pay to extend an attacker s name
+554	typescript	Audit Competition | ENS	Centralization,Missing Check	92483 w a critical migrate to v2 hand your name s resolver to a third party the app never validated
+628	unknown	Audit Competition | ENS		93026 w a critical a name sent with the portal s default plan bricks every third party subname beneath it and the name s new holder can re mint those labels to an address of their choosing
+54483	unknown	optimisminterop	Denial of Service,Proxy / Upgrade	OptimismInterop Spearbit Security Review February 2025
+71357	unknown	Cyfrin Securitize Redemptions	Missing Check,Proxy / Upgrade	Missing validation on the `msg.sender` in `SecuritizeSwap::buy` function
+72205	unknown	Cyfrin Atum Tron Contracts	Signature Verification	Use TRON `isContract` to determine whether an address is a contract
+72803	unknown	Cyfrin Majority Protocol	Access Control	Attacker can drain all tokens from cancelled game since `SessionManager::refundCancelledGame` doesn't validate caller actually joined the game
+72929	unknown	Cyfrin Securitize Svm On Off Ramp	Access Control,Slippage	Investors can mint DsTokens out of thin air
+73466	unknown	Cyfrin Stbl Ess	Access Control,First Depositor	`STBL_Redemption_Core::iDeposit` mints LP shares 1:1 instead of at the current pool rate, diluting new LPs into existing ones whenever the pool is off-peg

@@ -1,0 +1,52 @@
+{
+  "generated": "solodit+immunefi merged corpus",
+  "db": "solodit.db",
+  "tree": "solodit",
+  "total": 54465,
+  "by_source": {
+    "immunefi": 3784,
+    "solodit": 50681
+  },
+  "by_severity": {
+    "CRITICAL": 682,
+    "HIGH": 8768,
+    "MEDIUM": 14289,
+    "LOW": 26541,
+    "GAS": 3398,
+    "INSIGHT": 787
+  },
+  "severity_order_on_disk": [
+    "CRITICAL",
+    "HIGH",
+    "MEDIUM",
+    "LOW",
+    "GAS",
+    "INSIGHT"
+  ],
+  "md_files": 54465,
+  "dedupe": {
+    "intra_source_dupes": 1288,
+    "cross_source_dupes": 0,
+    "duplicate_dedupe_key_groups": 0,
+    "fingerprint": "sha256(normalized_title + | + normalized_protocol)"
+  },
+  "facets": {
+    "impact": "full",
+    "source": "full",
+    "protocol": "full",
+    "author": "full",
+    "languages": 31992,
+    "vuln_tags": 14461,
+    "protocol_category": 172,
+    "protocol_category_note": "NOT available offline: never exported upstream (19-col xlsx) and solodit_content/protocol_categories.md has no protocol->category map. Needs the official Solodit API key."
+  },
+  "sources": {
+    "solodit": "github.com/Oblivionis214/solodit-crawler (MIT) + public tRPC endpoint",
+    "immunefi": "reports.immunefi.com GitBook llms.txt index (3786 reports, 0 failures)"
+  },
+  "known_limits": [
+    "351 immunefi titles truncated at source (llms.txt); body content intact",
+    "solodit top-up crawl stopped at +280 (hard rate limit on page 29); ~6k newest solodit findings not captured",
+    "languages derived from fenced code blocks - heuristic, 58% coverage"
+  ]
+}

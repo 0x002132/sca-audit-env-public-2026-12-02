@@ -1,0 +1,4 @@
+asset	actor	invariant	harm
+the measured delta	the reviewer who must verify the claim	every delta is stated in the smallest unit with its differential pair and the sign of the rounding	a rounded claim hides the party the math favours
+the parameter boundary	a counterparty who relies on the documented range	every numeric parameter is probed at 0, 1, max and max+1 before the surface is called covered	an unprobed edge is where the one-sided loss lives
+the assumption behind a small gap	the user whose funds the math moves	the small gap is reported as the broken assumption it signals, never as the dust itself	a dust claim is refused by the venue while the broken assumption is the real exposure

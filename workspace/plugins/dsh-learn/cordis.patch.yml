@@ -1,0 +1,9 @@
+# dsh-learn — a session develops itself: the lesson a run paid for is read at the next assembly.
+- insert:
+    - id: learn
+      name: 'dsh-learn'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT
+        max_chars: 1800
+        top_n: 7
+        auto_capture: true

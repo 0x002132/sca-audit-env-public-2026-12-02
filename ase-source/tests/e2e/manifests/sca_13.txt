@@ -1,0 +1,13 @@
+/root/SMART_CONTRACT_AUDIT/targets/1inch
+/root/SMART_CONTRACT_AUDIT/targets/ember
+/root/SMART_CONTRACT_AUDIT/targets/navi-fresh-20261021
+/root/SMART_CONTRACT_AUDIT/targets/relay-depository
+/root/SMART_CONTRACT_AUDIT/targets/relay-docs
+/root/SMART_CONTRACT_AUDIT/targets/relay-kit
+/root/SMART_CONTRACT_AUDIT/targets/relay-periphery
+/root/SMART_CONTRACT_AUDIT/targets/relay-protocol-oracle
+/root/SMART_CONTRACT_AUDIT/targets/relay-protocol-sdk
+/root/SMART_CONTRACT_AUDIT/targets/relay-settlement
+/root/SMART_CONTRACT_AUDIT/targets/solidity-utils
+/root/SMART_CONTRACT_AUDIT/targets/swap-vm
+/root/SMART_CONTRACT_AUDIT/targets/v4lend

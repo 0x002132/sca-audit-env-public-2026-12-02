@@ -1,0 +1,25 @@
+finding_id	language	protocol	tags	title
+15	javascript	Boost | Alchemix	Flash Loan,Front-Running,Oracle Manipulation,Slippage	30682 - [SC - Critical] Insufficient slippage control in RevenueHandler...
+24	solidity	Boost | Alchemix	Denial of Service,Front-Running,Governance	30919 - [SC - Critical] Front running of pokeTokens could lead to loss ...
+31	solidity	Boost | Alchemix	Front-Running	31076 - [SC - Critical] checkpointTotalSupply can checkpoint before a t...
+35	solidity	Boost | Alchemix	Front-Running,Governance	31085 - [SC - Critical] Malicious users can front-run the distribution ...
+52	solidity	Boost | Alchemix	Front-Running,Slippage	31309 - [SC - Critical] slippage protection is inaccurate
+67	solidity	Boost | Alchemix	Front-Running,Governance	31470 - [SC - Critical] Bribing protocols pay bribes but dont get emiss...
+87	unknown	Boost | Shardeum: Core	Front-Running	33151 - [BC - Critical] Front running initial account data distribution
+224	unknown	Attackathon | Movement Labs	Front-Running	[BC-Critical] total network shutdown
+228	rust	Attackathon | Movement Labs	Front-Running	[BC-Critical] attackers can front run transactions in celestia mempool to cause transactions of many users revert unexpectedly&#x20;
+301	solidity	Audit Comp | Belong	First Depositor,Front-Running	57482 sc critical front running a donation can inflate the share causing users to lose funds
+597	typescript	Audit Competition | ENS	Front-Running,Weird ERC20	92782 w a critical registration and renewal write an on chain node that no compliant client resolves
+54473	unknown	monad	Front-Running,Proxy / Upgrade	Monad Spearbit Security Review September 2025
+54500	unknown	berachain bex	Front-Running,Initialization,Missing Check,Proxy / Upgrade,Weird ERC20	Berachain Bex Spearbit Security Review September 2024
+54665	unknown	berachain pol	Front-Running,Slippage	Berachain Pol Spearbit Security Review October 2024
+54673	unknown	kyber hook uniswap foundation	Front-Running,Replay Attack,Signature Verification	Kyber Hook Uniswap Foundation Spearbit Security Review October 2025
+54675	unknown	report	Front-Running,Signature Verification	report cantinacode echo 1119
+54699	unknown	coinbase op enclave	Front-Running,Initialization,Proxy / Upgrade	Coinbase OP Enclave Spearbit Security Review December 2024
+54706	unknown	puffer	Front-Running,Integer Overflow	Puffer Spearbit Security Review February 2025
+54721	unknown	beets looped sonic	Slippage	Beets Looped Sonic Spearbit Security Review September 2025
+54723	unknown	huma	Slippage	Huma 2024 Spearbit Security Review
+71075	unknown	Cyfrin Beefy Finance	Front-Running,Initialization,Proxy / Upgrade	Attacker can drain protocol tokens by sandwich attacking owner call to `setPositionWidth` and `unpause` to force redeployment of Beefy's liquidity into an unfavorable range
+71270	unknown	Cyfrin Casimir	Denial of Service,Front-Running,Oracle Manipulation	Front-run withdrawValidator by submitting proofs can permanently DOS validator unstaking on EigenLayer
+71643	unknown	Cyfrin The Standard Auto Redemption	Liquidation,Slippage	Hypervisor collateral redemption can cause vaults to become undercollateralized due to slippage
+72373	unknown	Cyfrin Strata Tranches	Slippage	Withdrawers of `sUSDe` always incur a loss because parameters passed from `Tranche::_withdraw` to `CDO::withdraw` are inverted

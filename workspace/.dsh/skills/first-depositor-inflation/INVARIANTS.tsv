@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the share price	the first depositor or a donor	the share price cannot be moved by an actor who does not hold shares at the time of the move	the next depositor receives zero or rounded-down shares on a real deposit
+the zero-supply edge	any caller of the first deposit	every zero-supply state must have a documented remedy (virtual shares, dead shares, minimum) executed once	a vault that can return to zero supply can be re-inflated at will

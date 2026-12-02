@@ -1,0 +1,91 @@
+{
+  "program": "solutils",
+  "display_name": "solutils",
+  "source": "scaffolded from example-other-venue; fill every number from the venue's own page and cite it",
+  "currency": "USD",
+  "rounding": {
+    "nearest": 100,
+    "ties": "up",
+    "floor": 100,
+    "cap": 50000,
+    "floor_requires_external_path": true
+  },
+  "severity": {
+    "Critical": "loss of funds with no preconditions",
+    "High": "loss of funds with preconditions, or a lasting freeze",
+    "Medium": "temporary freeze or bounded loss",
+    "Low": "no loss of funds"
+  },
+  "likelihood": {
+    "Probable": "reachable by any account",
+    "Possible": "needs setup or a specific state",
+    "Rare": "needs a privileged role or several parties"
+  },
+  "matrix": {
+    "Critical": {
+      "Probable": 50000,
+      "Possible": 20000,
+      "Rare": 5000
+    },
+    "High": {
+      "Probable": 12000,
+      "Possible": 6000,
+      "Rare": 2000
+    },
+    "Medium": {
+      "Probable": 3000,
+      "Possible": 1500,
+      "Rare": 700
+    },
+    "Low": {
+      "Probable": 300,
+      "Possible": 200,
+      "Rare": 100
+    }
+  },
+  "modifiers": [
+    {
+      "key": "mod_unrecoverable",
+      "label": "unrecoverable",
+      "factor": 2.0,
+      "trigger": "cannot be reversed"
+    },
+    {
+      "key": "mod_bounded",
+      "label": "bounded pool",
+      "factor": 0.4,
+      "trigger": "capped to a sub-pool"
+    }
+  ],
+  "classification_rules": [
+    "loss beats lock",
+    "the venue's own tiers apply, not another venue's"
+  ],
+  "freeze_likelihood_drop": 1,
+  "not_eligible": [
+    {
+      "key": "privileged_only",
+      "rule": "the path needs a role the reporter cannot reach"
+    },
+    {
+      "key": "not_normal_operation",
+      "rule": "the bug does not fire in normal operation"
+    },
+    {
+      "key": "dos_no_fund_loss",
+      "rule": "denial of service without loss of funds"
+    }
+  ],
+  "poc_required": {
+    "Critical": true,
+    "High": true,
+    "Medium": false,
+    "Low": false
+  },
+  "out_of_scope_components": [
+    "none declared in this example"
+  ],
+  "edge_cases": [
+    "this file is an example; it is not a venue's terms"
+  ]
+}

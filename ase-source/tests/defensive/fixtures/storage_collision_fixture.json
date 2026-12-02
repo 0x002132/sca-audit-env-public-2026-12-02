@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "files_indexed": 8,
+    "total_lines": 950,
+    "languages": {"solidity": 8},
+    "symbols": 44,
+    "edges": 60,
+    "seams": 0
+  },
+  "stateflow": {
+    "state_vars": [{"name": "impl"}],
+    "writers": [
+      {"symbol": "Proxy.setImpl", "file": "src/Proxy.sol", "line": 20, "writes": ["impl"], "guards": ["onlyAdmin"], "sibling_group": "impl"},
+      {"symbol": "Proxy.initImpl", "file": "src/Proxy.sol", "line": 30, "writes": ["impl"], "guards": [], "sibling_group": "impl"}
+    ],
+    "pausers": [{"state": "paused", "file": "src/Proxy.sol", "line": 12}],
+    "transitions": [],
+    "unguarded_paths": []
+  },
+  "storage": {
+    "contracts": ["ProxyV1", "ProxyV2"],
+    "slots": [
+      {"contract": "ProxyV2", "name": "admin", "slot": 0, "offset": 0, "size": 20, "file": "src/ProxyV2.sol", "line": 10},
+      {"contract": "ProxyV2", "name": "reorderedCounter", "slot": 0, "offset": 0, "size": 32, "file": "src/ProxyV2.sol", "line": 11}
+    ],
+    "collisions": []
+  },
+  "seams": {
+    "seams": [
+      {"producer": "L1.send", "consumer": "L2.recv", "producer_params": ["uint256", "address"], "consumer_params": ["uint128", "address"], "file": "src/Bridge.sol", "line": 42}
+    ],
+    "mismatches": []
+  },
+  "recovery": {
+    "symbol": "Proxy",
+    "recovery_paths": [
+      {"symbol": "Proxy.unpause", "file": "src/Proxy.sol", "line": 50, "depends_on": ["paused"], "accessible": true}
+    ],
+    "independent_paths": []
+  }
+}

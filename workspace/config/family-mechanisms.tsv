@@ -1,0 +1,35 @@
+skill	mechanisms	why
+crit-access-control	M10	a state writer has no caller check, or checks a different role than the docs promise
+crit-accounting-desync	M14,M05	one path updates a cached total and another (transfer, sweep, liquidation) does not, so custody and accounting disagree
+crit-accounting-error	M03,M14	the formula mixes units (shares, assets, decimals) or reads the wrong side of a ratio
+crit-amm-invariant	M12,M01	the constant-product or concentrated-liquidity invariant is not re-checked after the state update
+crit-approval	M14,M09	the allowance is not decreased before the external call, so it can be spent twice
+crit-borrow-interest	M14,M21	interest is accrued on a stale index before the balance changes
+crit-bounds-validation	M11,M15	a zero amount, zero address or empty array passes and creates a permanent empty position
+crit-bridge-message	M10,M18	the handler trusts a caller that any relayer can be, without proving source chain and sender
+crit-bypass	M10	the check exists on one entry point and the same state is reachable from another
+crit-centralization	M23	a role can move user funds or change accounting without a timelock or a bound
+crit-collateral-health	M01,M22	the health factor is computed from a price or value the borrower can move
+crit-dos-griefing	M20	an attacker makes a shared path revert for everyone by adding one entry or one loop
+crit-fee-accounting	M06,M03	the fee is deducted from the amount that is then booked as received
+crit-flash-loan	M02	price, reserve or share value is read from a state an attacker can move with borrowed capital in one transaction
+crit-governance-vote	M23,M10	voting power is read at execution time instead of at the proposal snapshot
+crit-liquidation	M21,M22	the liquidation bonus or close factor lets a position end underwater while still reported healthy
+crit-lock-funds	M13	a state has no remover: list every function that can empty it and its exit code
+crit-merkle-claim	M18,M10	the leaf does not bind the claimant address or the amount
+crit-mint	M26	the mint amount is not bounded by a deposit or a cap
+crit-oracle-price	M01	the feed's updatedAt, round id, confidence or decimals are not checked before the price is used
+crit-order-matching	M14,M18	a partially filled order keeps its original nonce or signature validity
+crit-overflow-cast	M11	an arithmetic result is narrowed into a smaller integer without a range check
+crit-proxy-init	M24	the initializer can run twice, or on the implementation directly
+crit-reward-accounting	M14,M05	the reward-per-share accumulator is not updated before a balance change
+crit-rounding	M03	division happens before multiplication, or the share/asset conversion rounds in the caller's favour
+crit-share-inflation	M04	totalSupply == 0 lets the first depositor set the share price
+crit-signature-replay	M18,M19	the signed payload omits chain id, verifying contract, nonce or an expiry
+crit-slippage	M15,M16	the user-supplied minimum out or maximum in is accepted as the only bound, or defaults to zero
+crit-tag-cross-chain	M18,M25	the corpus labels the row Cross Chain; read the mechanism from the row itself before claiming it
+crit-theft	M10,M14	a path moves tokens or shares to an address that did not pay for them
+crit-timestamp	M16	the comparison is inclusive/exclusive the other way than the documented window
+crit-token-nonstandard	M06,M07	a transfer that returns false is treated as success, or a rebasing balance is cached
+crit-uncategorised		the corpus row has no tag and no mechanism word in its title; open the body before claiming a family
+crit-unchecked-return	M25	a low-level call's success flag is never read

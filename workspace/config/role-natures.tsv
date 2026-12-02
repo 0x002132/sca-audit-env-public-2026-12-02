@@ -1,0 +1,10 @@
+nature	trust	who	band_if_unprivileged	gate_action	note
+any-user	unprivileged	any address, no role, no stake in the trust set	yes	live	a permissionless caller: the only nature that can pay without an inducement
+user-unprivileged	unprivileged	a specific user acting on their own value	third-party-only	live-if-third-party	the victim must be someone else, or the harm is self-inflicted consent
+owner-privilege	privileged	the contract owner (onlyOwner / onlyAllocatorOwner)	no	note-only	a centralization note, never a converted row
+admin-trust-role	privileged	holder of a named role (OPERATOR_ROLE, ORACLE_ROLE, RESOLVER_ROLE, ADMIN_ROLE)	no	note-only	venue: privileged functions are at most medium; the role must be obtainable permissionlessly to pay
+off-chain-signer	privileged	a service whose signature gates the call (ERC-1271, EIP-712 service key)	no	note-only	a signed payload is the consent of the signing party; a defect in the payload BINDING still pays
+self-only	privileged	address(this) or the contract calling itself	no	note-only	mutually exclusive with any external attacker unless a callback re-enters
+named-caller	privileged	a specific deployed contract address	no	note-only	resolve whether that contract is reachable by any-user before closing
+internal	unknown	reachable only through a mapped caller	inherit	inherit	resolve the caller one hop from the map; the entry's nature decides
+unknown	unknown	the classifier could not decide from declaration or body	no	resolve	settle with the caller or the deployment, never by assertion

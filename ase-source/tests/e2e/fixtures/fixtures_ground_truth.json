@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0",
+  "fixtures": {
+    "go_bridge": {
+      "path": "go_bridge",
+      "languages": ["go", "solidity"],
+      "expected_files_min": 2,
+      "symbols": [
+        "NewRelayerService",
+        "DepositAndRelay",
+        "ProcessWithdraw",
+        "PauseBridge",
+        "UnpauseBridge",
+        "EmergencyWithdraw",
+        "submitToSolidityBridge",
+        "dispatchRelease",
+        "requireNotPaused",
+        "requireAdmin",
+        "validateRecipient",
+        "GoBridgeVault",
+        "bridgeDeposit",
+        "releaseWithProof",
+        "pause",
+        "emergencyWithdraw"
+      ],
+      "call_edges": [
+        ["DepositAndRelay", "requireNotPaused"],
+        ["DepositAndRelay", "validateRecipient"],
+        ["DepositAndRelay", "submitToSolidityBridge"],
+        ["ProcessWithdraw", "requireNotPaused"],
+        ["ProcessWithdraw", "validateRecipient"],
+        ["ProcessWithdraw", "dispatchRelease"],
+        ["EmergencyWithdraw", "requireAdmin"],
+        ["EmergencyWithdraw", "validateRecipient"],
+        ["PauseBridge", "requireAdmin"],
+        ["UnpauseBridge", "requireAdmin"]
+      ],
+      "guards": {
+        "DepositAndRelay": ["requireNotPaused", "Paused"],
+        "ProcessWithdraw": ["requireNotPaused", "VerifyProof"],
+        "EmergencyWithdraw": ["requireAdmin", "Admin"],
+        "bridgeDeposit": ["onlyAdmin", "whenNotPaused"],
+        "emergencyWithdraw": ["onlyAdmin"]
+      },
+      "state_vars": {
+        "go": ["TotalLocked", "PendingNonce", "Paused", "Admin", "Balances"],
+        "solidity": ["admin", "paused", "totalLocked", "processedNonce", "lockedBalances"]
+      },
+      "storage_structs": ["VaultState", "BridgeMessage", "RelayerService", "GoBridgeVault"],
+      "recovery_paths": ["EmergencyWithdraw", "PauseBridge", "UnpauseBridge", "emergencyWithdraw", "pause"],
+      "seams": [
+        {
+          "source_lang": "go",
+          "target_lang": "solidity",
+          "producer": "submitToSolidityBridge",
+          "consumer": "bridgeDeposit"
+        },
+        {
+          "source_lang": "go",
+          "target_lang": "solidity",
+          "producer": "dispatchRelease",
+          "consumer": "releaseWithProof"
+        }
+      ],
+      "claims": {
+        "positive": {
+          "schema_version": "1.0",
+          "claim_id": "CLM-GO-POS-001",
+          "title": "ProcessWithdraw reuses PendingNonce without replay advancement unlike DepositAndRelay",
+          "target_repo": "go_bridge",
+          "language": "go",
+          "claim_type": "missing_guard",
+          "expected_verdict": "PASS",
+          "target": {
+            "symbol": "go_bridge::RelayerService::ProcessWithdraw",
+            "contract": "RelayerService",
+            "file_hint": "bridge_relayer.go",
+            "state_vars": ["PendingNonce", "Balances", "TotalLocked"]
+          },
+          "control": {
+            "sibling_symbol": "go_bridge::RelayerService::DepositAndRelay",
+            "expected_guards": ["requireNonceIncrement"],
+            "rationale": "DepositAndRelay advances PendingNonce++ and GoBridgeVault.bridgeDeposit enforces nonce > processedNonce, whereas ProcessWithdraw reuses PendingNonce without advancement."
+          },
+          "participants": {
+            "attacker_nature": "any-user",
+            "victim_nature": "protocol-asset",
+            "trust_role": "none"
+          },
+          "links": {
+            "upstream_guard_preserved": true,
+            "downstream_consumers": ["go_bridge::GoBridgeVault::releaseWithProof"],
+            "victim_ne_mover": true
+          },
+          "abstract_model": {
+            "timeout_ms": 2000,
+            "variables": {
+              "nonce_used": "Bool",
+              "nonce_advanced": "Bool",
+              "replay_ok": "Bool"
+            },
+            "preconditions": ["nonce_used == True"],
+            "target_transition": ["nonce_advanced == False", "replay_ok == (not nonce_advanced)"],
+            "control_transition": ["nonce_advanced == True", "replay_ok == (not nonce_advanced)"],
+            "invariant": "not replay_ok"
+          }
+        },
+        "negative": {
+          "schema_version": "1.0",
+          "claim_id": "CLM-GO-NEG-001",
+          "title": "False claim: EmergencyWithdraw lacks admin guard and is blocked when Paused",
+          "target_repo": "go_bridge",
+          "language": "go",
+          "claim_type": "missing_guard",
+          "expected_verdict": "FALSIFIED",
+          "target": {
+            "symbol": "go_bridge::RelayerService::EmergencyWithdraw",
+            "contract": "RelayerService",
+            "file_hint": "bridge_relayer.go",
+            "state_vars": ["TotalLocked", "Paused"]
+          },
+          "control": {
+            "sibling_symbol": "go_bridge::RelayerService::PauseBridge",
+            "expected_guards": ["requireAdmin"],
+            "rationale": "EmergencyWithdraw enforces requireAdmin and does not depend on Paused."
+          },
+          "participants": {
+            "attacker_nature": "any-user",
+            "victim_nature": "protocol-asset",
+            "trust_role": "none"
+          },
+          "links": {
+            "upstream_guard_preserved": true,
+            "downstream_consumers": ["TotalLocked"],
+            "victim_ne_mover": true
+          }
+        }
+      }
+    },
+    "vyper_vault": {
+      "path": "vyper_vault",
+      "languages": ["vyper", "typescript"],
+      "expected_files_min": 2,
+      "symbols": [
+        "_preview_shares",
+        "_burn_shares",
+        "deposit",
+        "withdraw",
+        "set_paused",
+        "emergency_withdraw",
+        "VyperVaultClient",
+        "depositAssets",
+        "withdrawShares",
+        "triggerEmergencyWithdraw"
+      ],
+      "call_edges": [
+        ["deposit", "_preview_shares"],
+        ["withdraw", "_burn_shares"]
+      ],
+      "guards": {
+        "deposit": ["nonreentrant", "paused"],
+        "withdraw": ["nonreentrant", "paused"],
+        "set_paused": ["owner"],
+        "emergency_withdraw": ["owner"]
+      },
+      "state_vars": ["owner", "paused", "total_assets", "total_shares", "balances", "allowances"],
+      "storage_fields": [
+        {"name": "owner", "type": "address"},
+        {"name": "paused", "type": "bool"},
+        {"name": "total_assets", "type": "uint256"},
+        {"name": "total_shares", "type": "uint256"},
+        {"name": "balances", "type": "HashMap"},
+        {"name": "allowances", "type": "HashMap"}
+      ],
+      "recovery_paths": ["emergency_withdraw", "set_paused"],
+      "seams": [
+        {
+          "source_lang": "typescript",
+          "target_lang": "vyper",
+          "producer": "depositAssets",
+          "consumer": "deposit"
+        },
+        {
+          "source_lang": "typescript",
+          "target_lang": "vyper",
+          "producer": "triggerEmergencyWithdraw",
+          "consumer": "emergency_withdraw"
+        }
+      ],
+      "claims": {
+        "positive": {
+          "schema_version": "1.0",
+          "claim_id": "CLM-VY-POS-001",
+          "title": "withdraw omits non-zero assets check allowing zero-asset share burn after total_assets drain",
+          "target_repo": "vyper_vault",
+          "language": "vyper",
+          "claim_type": "missing_guard",
+          "expected_verdict": "PASS",
+          "target": {
+            "symbol": "vyper_vault::vault::withdraw",
+            "contract": "vault",
+            "file_hint": "vault.vy",
+            "state_vars": ["total_assets", "total_shares", "balances"]
+          },
+          "control": {
+            "sibling_symbol": "vyper_vault::vault::deposit",
+            "expected_guards": ["assert_assets_positive"],
+            "rationale": "deposit asserts assets > 0, whereas withdraw computes (shares * total_assets) // total_shares without asserting assets > 0."
+          },
+          "participants": {
+            "attacker_nature": "any-user",
+            "victim_nature": "protocol-user",
+            "trust_role": "none"
+          },
+          "links": {
+            "upstream_guard_preserved": true,
+            "downstream_consumers": ["vyper_vault::vault::_burn_shares", "vyper_vault::vault::balances"],
+            "victim_ne_mover": true
+          },
+          "abstract_model": {
+            "timeout_ms": 2000,
+            "variables": {
+              "shares": "Int",
+              "total_assets": "Int",
+              "total_shares": "Int",
+              "assets_out": "Int"
+            },
+            "preconditions": [
+              "shares > 0",
+              "total_shares > 0",
+              "total_assets >= 0",
+              "assets_out == (shares * total_assets) / total_shares"
+            ],
+            "target_transition": ["assets_out >= 0"],
+            "control_transition": ["assets_out > 0"],
+            "invariant": "assets_out > 0"
+          }
+        },
+        "negative": {
+          "schema_version": "1.0",
+          "claim_id": "CLM-VY-NEG-001",
+          "title": "False claim: emergency_withdraw allows unprivileged drain without owner guard",
+          "target_repo": "vyper_vault",
+          "language": "vyper",
+          "claim_type": "missing_guard",
+          "expected_verdict": "FALSIFIED",
+          "target": {
+            "symbol": "vyper_vault::vault::emergency_withdraw",
+            "contract": "vault",
+            "file_hint": "vault.vy",
+            "state_vars": ["total_assets", "owner"]
+          },
+          "control": {
+            "sibling_symbol": "vyper_vault::vault::set_paused",
+            "expected_guards": ["only owner"],
+            "rationale": "emergency_withdraw asserts msg.sender == self.owner."
+          },
+          "participants": {
+            "attacker_nature": "any-user",
+            "victim_nature": "protocol-asset",
+            "trust_role": "none"
+          },
+          "links": {
+            "upstream_guard_preserved": true,
+            "downstream_consumers": ["vyper_vault::vault::total_assets"],
+            "victim_ne_mover": true
+          }
+        }
+      }
+    },
+    "cross_vm_pairs": {
+      "pair1_solidity_ts": {
+        "path": "cross_vm_pairs/pair1_solidity_ts",
+        "languages": ["solidity", "typescript", "json"],
+        "seam_tokens": ["createEscrow", "settleEscrow", "EscrowCreated"],
+        "symbols": ["EscrowHub", "createEscrow", "settleEscrow", "EscrowSdkClient", "buildCreateEscrowCall"]
+      },
+      "pair2_near_aurora": {
+        "path": "cross_vm_pairs/pair2_near_aurora",
+        "languages": ["rust", "solidity"],
+        "seam_tokens": ["receive_from_near", "receiveFromNear", "ft_on_transfer"],
+        "symbols": ["NearBridgeRouter", "ft_on_transfer", "AuroraReceiver", "receiveFromNear"]
+      },
+      "pair3_solana_ts_evm": {
+        "path": "cross_vm_pairs/pair3_solana_ts_evm",
+        "languages": ["rust", "typescript", "solidity"],
+        "seam_tokens": ["deposit_spl", "submitSolanaProof", "BridgeDepositEvent"],
+        "symbols": ["deposit_spl", "SolanaEvmRelayer", "relayDepositSpl", "EvmSpoke", "submitSolanaProof"]
+      },
+      "pair4_move_ts": {
+        "path": "cross_vm_pairs/pair4_move_ts",
+        "languages": ["move", "typescript"],
+        "seam_tokens": ["deposit_coin", "emergency_pause", "sui_pool"],
+        "symbols": ["PoolCap", "deposit_coin", "emergency_pause", "SuiPoolClient", "buildDepositCoinTx"]
+      },
+      "pair5_cairo_bridge": {
+        "path": "cross_vm_pairs/pair5_cairo_bridge",
+        "languages": ["cairo", "solidity"],
+        "seam_tokens": ["initiate_l1_withdraw", "finalize_l2_deposit", "sendMessageToL2", "consumeMessageFromL2"],
+        "symbols": ["StarknetBridge", "initiate_l1_withdraw", "finalize_l2_deposit", "L1StarknetBridge", "finalizeL1Withdraw"]
+      },
+      "pair6_func_ts": {
+        "path": "cross_vm_pairs/pair6_func_ts",
+        "languages": ["func", "typescript"],
+        "seam_tokens": ["0x1a2b3c4d", "0x2b3c4d5e", "op::deposit", "TonVaultWrapper"],
+        "symbols": ["load_data", "save_data", "recv_internal", "TonVaultWrapper", "sendDeposit"]
+      },
+      "pair7_go_solidity": {
+        "path": "cross_vm_pairs/pair7_go_solidity",
+        "languages": ["go", "solidity"],
+        "seam_tokens": ["submitBatch", "SubmitBatchToSolidity"],
+        "symbols": ["GoSettlementRelayer", "SubmitBatchToSolidity", "SpokeSettlement", "submitBatch"]
+      },
+      "pair8_vyper_ts": {
+        "path": "cross_vm_pairs/pair8_vyper_ts",
+        "languages": ["vyper", "typescript"],
+        "seam_tokens": ["allocate_funds", "reclaim_treasury", "TreasuryAllocated"],
+        "symbols": ["allocate_funds", "reclaim_treasury", "TreasuryAdapter", "allocateFunds"]
+      }
+    },
+    "edge_cases": {
+      "deep_chain": {
+        "file": "edge_cases/deep_chain.sol",
+        "entry": "entryHop00",
+        "hops": [
+          "entryHop00", "hop01", "hop02", "hop03", "hop04", "hop05", "hop06", "hop07",
+          "hop08", "hop09", "hop10", "hop11", "hop12", "hop13", "hop14", "hop15",
+          "hop16", "hop17", "hop18", "hop19", "hop20", "hop21", "hop22", "hop23", "terminalSink"
+        ],
+        "min_depth_required": 25
+      },
+      "wide_fanout": {
+        "file": "edge_cases/wide_fanout.sol",
+        "hub": "fanoutHub",
+        "callees": [
+          "branch01", "branch02", "branch03", "branch04", "branch05", "branch06", "branch07",
+          "branch08", "branch09", "branch10", "branch11", "branch12", "branch13", "branch14"
+        ]
+      },
+      "large_file": {
+        "file": "edge_cases/large_file.ts",
+        "min_lines": 5000,
+        "symbols": ["LargeStateRegistry", "createLargeRegistry", "recoverLargeState", "processLargeBatch", "largeHandler000", "largeHandler599"]
+      },
+      "leading_space": {
+        "dir": "edge_cases/leading_space",
+        "files": [" .catalog-info.yaml", " .edge.sol"],
+        "symbols": ["LeadingSpaceEdge", "recordLeadingEdge"],
+        "storage_vars": ["edgeCount", "guardian"]
+      }
+    }
+  }
+}

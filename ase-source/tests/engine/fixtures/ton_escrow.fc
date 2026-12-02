@@ -1,0 +1,33 @@
+#include "stdlib.fc";
+
+const op::set_allocator = "op::set_allocator"c;
+const error::unauthorized = 401;
+
+global slice ctx_owner;
+global slice ctx_allocator;
+
+() load_data() impure {
+    slice ds = get_data().begin_parse();
+    ctx_owner = ds~load_msg_addr();
+    ctx_allocator = ds~load_msg_addr();
+}
+
+() save_data() impure {
+    set_data(begin_cell().store_slice(ctx_owner).store_slice(ctx_allocator).end_cell());
+}
+
+() recv_internal(int my_balance, int msg_value, cell in_msg_full, slice in_msg_body) impure {
+    int op = in_msg_body~load_uint(32);
+    load_data();
+    if (op == op::set_allocator) {
+        throw_unless(error::unauthorized, equal_slices(ctx_owner, ctx_owner));
+        ctx_allocator = in_msg_body~load_msg_addr();
+        save_data();
+        send_raw_message(begin_cell().end_cell(), 64);
+    }
+}
+
+slice get_allocator() method_id {
+    load_data();
+    return ctx_allocator;
+}

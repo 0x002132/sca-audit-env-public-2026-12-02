@@ -1,0 +1,2 @@
+invariant_id	asset	actor	invariant	breaks_when	harm	proof
+attestation-announced-vs-measured	signed-attested-amount	any depositor on a fee-bearing mint	the sum of oracle-signed credits for a token id must not exceed the value the depository received for it	honest holders of the same mint lose the fee spread on redemption	src/services/attestation/vm/solana-vm/index.ts:226	RelayOracleV2._execute mints the signed amount without reading depositary or vault state

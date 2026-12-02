@@ -1,0 +1,24 @@
+finding_id	language	protocol	tags	title
+5	solidity	Boost | ZeroLend	Cross Chain,Governance,Precision Loss,Reentrancy	29103 - [SC - Critical] Omnichain Stakers can permanently lose access t...
+159	unknown	Audit Comp | Shardeum: Core III	Cross Chain,Race Condition	[BC-Critical] Filling the queue with "setCertTime" stop the network from processing new transactions
+211	unknown	Attackathon | Movement Labs	Front-Running	[BC-Critical] Blocks from Celestia are not executed in order which breaks sequencer logic and application priorities
+223	unknown	Attackathon | Movement Labs	Front-Running	[BC-Critical] Attacker can send digests directly to Celestia to reorder block execution
+256	solidity	Attackathon | Plume Network	Cross Chain,Proxy / Upgrade	49854 sc critical dex aggregator partial fill token loss
+259	solidity	Attackathon | Plume Network	Proxy / Upgrade,Slippage	51352 sc critical user will lose the unspent amount when executing partial swaps via 1inch
+261	solidity	Attackathon | Plume Network	Cross Chain,Proxy / Upgrade	52178 sc critical user will lose the unspent amount when executing partial swaps via okxrouter
+262	solidity	Attackathon | Plume Network	Denial of Service,Proxy / Upgrade	52923 sc critical partial fill traps source token residual inside the wrapper and leaves unsafe residual allowance
+263	solidity	Attackathon | Plume Network	Proxy / Upgrade	52980 sc critical partial fills strand source tokens in the wrapper and leave dangerous residual allowances
+291	javascript	Audit Comp | Alchemix V3	Precision Loss,Wrong Math	57093 sc critical potential locked funds due to partial redeem shortfall and miss calculation lead to user loss their myt token forever&#x20;
+398	typescript	Audit Competition | ENS	Weird ERC20	89433 w a critical transfer flow never resets the transaction manager so a stale step actor from an abandoned attempt is matched by id to the next attempt and the steps before it are skipped whi&#x20;
+667	rust	IOP | ThunderNFT	Hardcoded Address	IOP _ ThunderNFT 34534 - [Smart Contract - Critical] Maker will always only get token even if specif
+668	rust	IOP | ThunderNFT	Denial of Service	IOP _ ThunderNFT 34560 - [Smart Contract - Critical] Updating sell-maker-orders does not provide ref
+674	rust	IOP | ThunderNFT		IOP _ ThunderNFT 34800 - [Smart Contract - Critical] Improper input validation in order update funct
+676	rust	IOP | ThunderNFT	Proxy / Upgrade	IOP _ ThunderNFT 34934 - [Smart Contract - Critical] thunder_exchangeupdate_order can be abused to s
+677	rust	IOP | ThunderNFT	Hardcoded Address	IOP _ ThunderNFT 34949 - [Smart Contract - Critical] Missing proper validation when updating order
+678	unknown	IOP | ThunderNFT		IOP _ ThunderNFT 34955 - [Smart Contract - Critical] Nfts of type may be stolen by updating an order
+681	rust	IOP | ThunderNFT	Access Control	IOP _ ThunderNFT 34980 - [Smart Contract - Critical] Order side manipulation can lead to theft of NF
+71297	unknown	Cyfrin Zaros		Attacker can perform a risk-free trade to mint free USDz tokens by opening then quickly closing positions for markets using negative `makerFee`
+71448	unknown	Cyfrin Stake Link		Implicit assumption of sequentially filling of vaults in `CommunityVCS::getDepositChange` causes direct losses to stakers
+72203	unknown	Cyfrin Atum Tron Contracts	Cross Chain,Event / Logging	`Fulfillment::requestHash` should reference `depositId` generated inside `Escrow::deposit`
+72489	unknown	Cyfrin Accountable	First Depositor,Precision Loss	Partial redemptions can be used to steal assets
+72737	unknown	Cyfrin Statusl2	Initialization,Proxy / Upgrade	Any staker can fully avoid slashing by triggering OOG reverts

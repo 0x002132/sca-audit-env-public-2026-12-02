@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# dsh-url — print the URL that opens the running DeepSeek Harness web host.
+#
+# `dsh web` prints its launch URL once, at startup, and the token in it is
+# per-launch: a restart invalidates the old one.  This finds the newest launch
+# line, whether dsh was booted by the systemd unit or by bin/dsh-audit.
+set -euo pipefail
+
+unit="${DSH_WEB_UNIT:-dsh-web}"
+port="${DSH_WEB_PORT:-3090}"
+
+url=""
+if systemctl is-active --quiet "$unit" 2>/dev/null; then
+  url="$(journalctl -u "$unit" -o cat --no-pager 2>/dev/null | grep -oE "http://127\.0\.0\.1:[0-9]+/\?token=[A-Za-z0-9_-]+" | tail -1)"
+fi
+if [[ -z "$url" ]]; then
+  url="$(grep -ohE "http://127\.0\.0\.1:[0-9]+/\?token=[A-Za-z0-9_-]+" "${DSH_HOME:-$HOME/.dsh}"/*.log 2>/dev/null | tail -1)"
+fi
+
+if [[ -z "$url" ]]; then
+  echo "dsh-url: no launch line found; is the web host running?  systemctl start $unit" >&2
+  exit 1
+fi
+
+if [[ "$port" != "$(sed -E 's#.*:([0-9]+)/\?.*#\1#' <<<"$url")" ]]; then
+  echo "dsh-url: newest launch line is on another port; using it verbatim" >&2
+fi
+
+if ! curl -fsS -m 3 -o /dev/null "http://127.0.0.1:${port}/" 2>/dev/null; then
+  if ! curl -fsS -m 3 -o /dev/null "$url" 2>/dev/null; then
+    echo "dsh-url: the host answers nothing on that port; it has exited" >&2
+    exit 1
+  fi
+fi
+
+echo "$url"
+if [[ "${1:-}" == "--open" ]]; then
+  if command -v explorer.exe >/dev/null 2>&1; then
+    explorer.exe "$url" >/dev/null 2>&1 || true
+  elif command -v xdg-open >/dev/null 2>&1; then
+    xdg-open "$url" >/dev/null 2>&1 || true
+  fi
+fi

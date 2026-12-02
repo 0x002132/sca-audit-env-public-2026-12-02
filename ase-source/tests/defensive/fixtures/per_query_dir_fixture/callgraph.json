@@ -1,0 +1,11 @@
+{
+  "symbol": "omni_bridge::remove_role_holder",
+  "entrypoints": [
+    {"symbol": "omni_bridge::revoke_role", "file": "aptos/sources/omni_bridge.move", "line": 282, "visibility": "public entry", "guards": ["ROLE_ADMIN"]}
+  ],
+  "callers": [{"symbol": "omni_bridge::revoke_role", "file": "aptos/sources/omni_bridge.move", "line": 282}],
+  "callees": [],
+  "nodes": ["omni_bridge::revoke_role", "omni_bridge::remove_role_holder"],
+  "edges": [["omni_bridge::revoke_role", "omni_bridge::remove_role_holder"]],
+  "unresolved_edges": 0
+}

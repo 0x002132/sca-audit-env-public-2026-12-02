@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the keyed slot	the caller who can name or overwrite the slot key	no two concurrent fulfillments may share one identifier slot	the second fulfillment silently takes or erases the first one's accounting
+the fulfillment ordering	the first fulfiller whose entry is overwritten	the key must bind the caller's own request identity, not a shared counter	any caller can occupy another caller's slot

@@ -1,0 +1,8 @@
+surface	path	state_before	ts
+loop-tools	/root/plugins/dsh-audit-tools	outside the workspace (H1 open)	2026-11-16T17:48:46Z
+profile-link	/root/.dsh/profiles/web/package.json dsh-audit-tools	link:/root/plugins/dsh-audit-tools	2026-11-16T17:48:46Z
+close_guard	plugins/dsh-skip-guard/index.js	delegates to scripts/close_guard.py (loaded copy still stale)	2026-11-16T17:48:46Z
+mcp-server	plugins/toolchain/mcp_server.mjs	delegates to scripts (loaded copy still stale)	2026-11-16T17:48:46Z
+loop-tools	plugins/dsh-audit-tools	vendored in workspace, selftest 9/9 tools registered and executed	2026-11-16T17:52:07Z
+profile-link	/root/.dsh/profiles/web/package.json dsh-audit-tools	link:/root/SMART_CONTRACT_AUDIT/plugins/dsh-audit-tools	2026-11-16T17:52:07Z
+skill-contract	skills with area added by the H3 pass	reverted on 14 route/knowledge skills; contract lint 52 problems -> 0	2026-11-16T17:52:07Z

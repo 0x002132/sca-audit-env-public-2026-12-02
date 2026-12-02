@@ -1,0 +1,7 @@
+finding_id	language	protocol	tags	title
+20	solidity	Boost | Alchemix	Governance	30825 - [SC - Critical] Users can get unlimited amounts of Flux tokens
+62	unknown	Boost | Alchemix	Governance	31444 - [SC - Critical] Manipulation of ve voting mechanism unlimited b...
+102	unknown	Boost | Shardeum: Core		33872 - [BC - Critical] Infinite loop in shardeum
+150	unknown	Audit Comp | Shardeum: Core III		[BC-Critical] Trusting heavily on "appData" enables infinite SHM duplication through double-spend exploit
+245	unknown	IOP | CircuitDAO	Liquidation	[SC-Critical] attackers can exploit lack of validation in byc coin issuance process to issue arbitrary amount of byc coin
+662	javascript	Boost | Folks Finance	Liquidation,Precision Loss	Boost _ Folks Finance 33816 - [Smart Contract - Critical] Attacker can get unlimited loan for some m

@@ -1,0 +1,27 @@
+id	name	areas	mechanisms	corpus_rows	critical	high	pays	pays_pct	critical_pct
+F01	unvalidated collection length indexed later	vault,staking,dex,lending,games,payments	M11,M13	176	34	15	49	27.8	19.3
+F02	finalization loop has no per-item escape	vault,staking,dex,lending	M13,M20	126	28	17	45	35.7	22.2
+F03	share price read from a live balance	vault,lending,staking	M04,M05	213	23	61	84	39.4	10.8
+F04	rounding taken in the caller direction	vault,lending,dex	M03	257	57	52	109	42.4	22.2
+F05	stale or unvalidated oracle answer	lending,perps,oracle,dex	M01	320	21	29	50	15.6	6.6
+F06	oracle price used inside one transaction	dex,oracle,lending	M01,M02	187	7	75	82	43.9	3.7
+F07	transfer return ignored	lending,vault,dex,payments	M06,M25	808	65	78	143	17.7	8.0
+F08	reentrancy against a half-updated state	vault,lending,dex	M09,M14	865	34	186	220	25.4	3.9
+F09	signature without nonce or chain binding	bridge,governance,payments,vault	M18,M19	156	18	27	45	28.8	11.5
+F10	missing or misdirected access control	vault,lending,dex,governance,payments	M10,M23	277	11	11	22	7.9	4.0
+F11	unbounded loop over a user-controlled set	vault,staking,dex,payments	M20	61	7	3	10	16.4	11.5
+F12	fee-on-transfer or rebasing token accounting	vault,dex,lending,staking	M06,M07	1874	151	420	571	30.5	8.1
+F13	third-party code executed inside another actor's transaction	vault,hook,dex,lending,bridge	M09,M14	55	9	7	16	29.1	16.4
+F14	plan and execution disagree at a boundary	dex,vault,lending	M03,M15	23	7	3	10	43.5	30.4
+F15	value read before the call's own side effects	vault,lending,hook	M14,M21	3	1	0	1	33.3	33.3
+F16	value or NFT held by an intermediary mid-action	vault,hook,dex	M10,M13	9	4	1	5	55.6	44.4
+F17	repeated execution without a per-transaction record	hook,dex,vault	M14,M17	120	39	11	50	41.7	32.5
+F18	throttle window straddled by repeated small touches	staking,hook,dex	M14,M16	35	13	2	15	42.9	37.1
+F19	a guard validates the trigger but not the price the action's own follow-up swap settles at	dex,perps,vault,oracle,hook	M15,M17,M14	1	1	0	1	100.0	100.0
+F20	a single-slot mutex keyed by the current id is overwritten and cleared by a nested call on another id	vault,lending,dex,staking,accounting	M09,M14	34	2	0	2	5.9	5.9
+F21	protective state removed before the action's success is known	hook,vault,lending	M14,M15,M13	2	1	0	1	50.0	50.0
+F22	action input sized from a whole balance an outsider can enlarge	hook,vault,dex	M14,M15	5	3	0	3	60.0	60.0
+F23	two quantities in different units compared or combined	vault,dex,lending,staking,oracle	M05,M12,M23,M20	8	1	0	1	12.5	12.5
+F24	a serialization boundary where encode and decode disagree	vault,dex,bridge,periphery,hook	M16,M18,M19,M25	10	0	1	1	10.0	0.0
+F25	one state written at one offset and read at another	vault,dex,lending,staking,proxy	M02,M04,M14,M26	8	1	1	2	25.0	12.5
+F26	one shared key or lock reached by two unrelated actors	vault,dex,lending,bridge,periphery	M03,M10,M12,M24	36	8	2	10	27.8	22.2

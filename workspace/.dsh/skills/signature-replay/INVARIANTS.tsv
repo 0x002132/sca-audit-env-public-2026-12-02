@@ -1,0 +1,4 @@
+asset	actor	invariant	harm
+the signed authorisation	the signer whose key produced the bytes	every digest the contract accepts must bind the chain id, the verifying contract and the action parameters the contract later executes	a signature authorises a second action the signer never saw
+the verifying contract field	any account that can submit an order carrying a substituted identifier	the domain must bind address(this) and cannot take the verifying contract from order, product, market or caller-supplied data	two deployments that share the substituted value accept one signature on both
+the replay key	an account that submits a signature twice	a signature must never authorise state twice and cannot be accepted after its nonce or deadline has been consumed	the same authorisation moves value twice

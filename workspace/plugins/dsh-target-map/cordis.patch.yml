@@ -1,0 +1,20 @@
+# dsh-target-map bundle patch.
+#
+#   target_map    census -> groups -> cross-group relations -> parser coverage -> map gate
+#   role_map      every function classified unprivileged / privileged / unknown
+#   lane_plan     disjoint lanes ordered by asset exposure, one owner each
+#   relation      A->B direction from the call-flow index (no hedged relation)
+#   privilege_closure  can an untrusted address obtain the capability a guard demands
+#   atlas         one bounded protocol atlas from the run's own mapping artefacts
+#   slice         one bounded execution slice for a coordinate (<=120 source lines)
+#   slice_packet  the Audit Context Packet: entry, chain, outside state, boxes (JSON)
+#
+# The order is the point: a target is grouped before it is read, and every file is
+# accounted for before any hypothesis. A file whose language no parser covers is printed
+# as a gap, never dropped silently. A packet is a packet, not a finding.
+- insert:
+    - id: target-map
+      name: 'dsh-target-map'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT
+        python: /usr/bin/python3

@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the queued position	a claimant whose request is reimbursed at a later fee	every queued claim must be reimbursed at the fee that its own signature priced, not at a later rewritten fee	the position absorbs a fee drift it never signed and ends underwater
+the composition bound	the protocol's fee accounting	N bounded leaks on one position must not compose past the position's collateral	dust-per-step becomes unbounded bad debt at scale (the N=3 law: 32.9e18 absorbed, 35e6 bad debt)

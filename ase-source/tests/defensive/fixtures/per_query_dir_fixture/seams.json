@@ -1,0 +1,6 @@
+{
+  "seams": [
+    {"producer": "OmniBridge::fin_transfer", "consumer": "omni_bridge::fin_transfer", "producer_params": ["u64", "vector<u8>"], "consumer_params": ["u64", "vector<u8>"]}
+  ],
+  "mismatches": []
+}

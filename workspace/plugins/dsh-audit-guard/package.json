@@ -1,0 +1,17 @@
+{
+  "name": "dsh-audit-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Keep a CRITICAL/HIGH claim honest and keep the environment reproducible: severity_guard refuses a precondition-only harm, skill_factory composes the per-target skill plan, env_prune reports or prunes regenerable junk with no archive.",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "keywords": ["dsh", "dsh-plugin", "audit", "severity"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+finding_id	language	protocol	tags	title
+131	unknown	IOP | Swaylend	Liquidation	[SC-Critical] Loss of yield to the protocol due to incorrect interest rate applied
+248	solidity	IOP | Term Structure Institutional	Liquidation	[SC-Critical] malicious borrower can take theft of other borrower collateral
+304	solidity	Audit Comp | Alchemix V3		57590 sc critical double counted transmuter cover in redeem allows overstated redemptions and potential over withdraw over borrow
+315	solidity	Audit Comp | Alchemix V3	Liquidation	57852 sc critical old borrowers steal from new borrowers after redemptions are claimed
+316	unknown	Audit Comp | Alchemix V3		57916 sc critical repay removes earmark meant to be reducing debt while collateral is still reduced
+324	solidity	Audit Comp | Alchemix V3	Precision Loss	58127 sc critical users can invoke the poke function whenever the lastearmarkdebtblock is exactly one block behind the current block number which lead to affecting users earmarked debt
+350	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Integer Overflow,Liquidation,Proxy / Upgrade	58683 sc critical there is an issue in earmarked debt eeduction in the repay can causes a permanent fund freeze
+656	unknown	Boost | Folks Finance	Precision Loss	Boost _ Folks Finance 33311 - [Smart Contract - Critical] Infinite Interest rate bug
+657	solidity	Boost | Folks Finance	Liquidation	Boost _ Folks Finance 33533 - [Smart Contract - Critical] depositDatainterestRate is not correct
+660	solidity	Boost | Folks Finance		Boost _ Folks Finance 33695 - [Smart Contract - Critical] Attacker can borrow more than the collater
+71427	unknown	Cyfrin The Standard Smart Vault	Access Control,Proxy / Upgrade	USDs stability can be compromised as collateral can be stolen by removing Hypervisor tokens directly from a vault without repaying USDs debt

@@ -1,0 +1,124 @@
+{
+  "stats": {
+    "files_indexed": 42,
+    "total_lines": 6800,
+    "languages": {"move": 42},
+    "symbols": 310,
+    "edges": 740,
+    "seams": 0
+  },
+  "slices": {
+    "logic::execute_withdraw": {
+      "symbol": "logic::execute_withdraw",
+      "file": "lending_core/sources/logic.move",
+      "line": 70,
+      "end_line": 116,
+      "language": "move",
+      "visibility": "public(friend)",
+      "definition": "public(friend) fun execute_withdraw(...) { ... storage::increase_treasury_balance(storage, asset, token_amount - actual_amount); ... }",
+      "callers": [
+        {"symbol": "lending::base_withdraw", "file": "lending_core/sources/lending.move", "line": 246},
+        {"symbol": "lending::base_withdraw_v2", "file": "lending_core/sources/lending.move", "line": 280}
+      ],
+      "callees": [
+        {"symbol": "storage::increase_treasury_balance", "file": "lending_core/sources/logic.move", "line": 105}
+      ],
+      "state_reads": ["storage.reserves", "storage.treasury_balance"],
+      "state_writes": ["storage.treasury_balance"],
+      "guards": ["dust_bound_lte_1000"],
+      "value_flows": [{"from": "pool.balance", "to": "user", "var": "actual_amount"}],
+      "unresolved_edges": 0,
+      "lines_used": 47,
+      "truncated": false
+    },
+    "lending::base_liquidation_call": {
+      "symbol": "lending::base_liquidation_call",
+      "file": "lending_core/sources/lending.move",
+      "line": 561,
+      "end_line": 610,
+      "language": "move",
+      "visibility": "public",
+      "definition": "public entry fun base_liquidation_call(...) { ... pool::deposit_treasury(collateral_pool, treasury_amount); ... }",
+      "callers": [],
+      "callees": [
+        {"symbol": "logic::execute_liquidate", "file": "lending_core/sources/lending.move", "line": 587},
+        {"symbol": "pool::deposit_treasury", "file": "lending_core/sources/lending.move", "line": 599}
+      ],
+      "state_reads": ["storage.treasury_balance", "Pool.treasury_balance"],
+      "state_writes": ["storage.treasury_balance", "Pool.treasury_balance"],
+      "guards": ["deposit_treasury"],
+      "unresolved_edges": 0,
+      "lines_used": 50,
+      "truncated": false
+    }
+  },
+  "callgraph": {
+    "symbol": "logic::execute_withdraw",
+    "entrypoints": [
+      {"symbol": "lending::base_withdraw", "file": "lending_core/sources/lending.move", "line": 232, "visibility": "public", "guards": []},
+      {"symbol": "lending::base_withdraw_v2", "file": "lending_core/sources/lending.move", "line": 266, "visibility": "public", "guards": []}
+    ],
+    "callers": [
+      {"symbol": "lending::base_withdraw", "file": "lending_core/sources/lending.move", "line": 246}
+    ],
+    "callees": [
+      {"symbol": "storage::increase_treasury_balance", "file": "lending_core/sources/logic.move", "line": 105}
+    ],
+    "nodes": ["lending::base_withdraw", "logic::execute_withdraw", "storage::increase_treasury_balance"],
+    "edges": [["lending::base_withdraw", "logic::execute_withdraw"]],
+    "unresolved_edges": 0
+  },
+  "stateflow": {
+    "state_vars": [
+      {"name": "storage.treasury_balance", "coupled_with": ["Pool.treasury_balance"]},
+      {"name": "Pool.treasury_balance", "coupled_with": ["storage.treasury_balance"]}
+    ],
+    "writers": [
+      {
+        "symbol": "logic::execute_withdraw",
+        "file": "lending_core/sources/logic.move",
+        "line": 105,
+        "writes": ["storage.treasury_balance"],
+        "missing_coupled_writes": ["Pool.treasury_balance"],
+        "bounded": true,
+        "sibling_group": "treasury_balance",
+        "guards": ["dust_bound_lte_1000"]
+      },
+      {
+        "symbol": "lending::base_liquidation_call",
+        "file": "lending_core/sources/lending.move",
+        "line": 599,
+        "writes": ["storage.treasury_balance", "Pool.treasury_balance"],
+        "sibling_group": "treasury_balance",
+        "guards": ["deposit_treasury"]
+      }
+    ],
+    "transitions": [],
+    "unguarded_paths": [],
+    "readers": [
+      {"symbol": "pool::withdraw_treasury", "file": "lending_core/sources/pool.move", "line": 258},
+      {"symbol": "pool::withdraw_reserve_balance_v2", "file": "lending_core/sources/pool.move", "line": 278}
+    ]
+  },
+  "storage": {
+    "contracts": ["lending_core::pool"],
+    "slots": [
+      {"contract": "Pool", "name": "balance", "type": "Balance<CoinType>"},
+      {"contract": "Pool", "name": "treasury_balance", "type": "Balance<CoinType>"}
+    ],
+    "collisions": []
+  },
+  "seams": {
+    "seams": [],
+    "mismatches": []
+  },
+  "recovery": {
+    "symbol": "logic::execute_withdraw",
+    "recovery_paths": [
+      {"symbol": "pool::withdraw_reserve_balance_v2", "file": "lending_core/sources/pool.move", "line": 278, "independent": true}
+    ],
+    "independent_paths": [
+      {"symbol": "pool::withdraw_reserve_balance_v2", "file": "lending_core/sources/pool.move", "line": 278}
+    ]
+  }
+}

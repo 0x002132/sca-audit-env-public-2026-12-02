@@ -1,0 +1,11 @@
+{
+  "state_vars": [{"name": "roles"}, {"name": "pause_flags"}],
+  "writers": [
+    {"symbol": "omni_bridge::set_pause_flags", "file": "aptos/sources/omni_bridge.move", "line": 299, "writes": ["pause_flags"], "guards": ["ROLE_ADMIN"]},
+    {"symbol": "omni_bridge::pause_all", "file": "aptos/sources/omni_bridge.move", "line": 313, "writes": ["pause_flags"], "guards": ["ROLE_PAUSER"]}
+  ],
+  "pausers": [{"state": "pause_flags", "file": "aptos/sources/omni_bridge.move", "line": 313}],
+  "transitions": [],
+  "unguarded_paths": [],
+  "readers": [{"symbol": "omni_bridge::fin_transfer", "file": "aptos/sources/omni_bridge.move", "line": 441}]
+}

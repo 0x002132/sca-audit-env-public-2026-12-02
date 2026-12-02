@@ -1,0 +1,50 @@
+{
+  "name": "smart-contract-audit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone OpenCode V2 smart-contract audit project (logic-first, fail-closed)",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "opencode:audit": "OPENCODE_ENABLE_EXA=1 opencode",
+    "harness": "bash bin/dsh-audit",
+    "opencode-bridge": "bash bin/dsh-opencode-bridge",
+    "patch-dsh-compaction": "python3 scripts/patch_dsh_compaction.py",
+    "sync-opencode-models": "bash bin/dsh-opencode-models",
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && npm run studio:typecheck && npm run studio:build && node --test \"dist/smartcontract-audit/tests/\"*.test.js && npm run smoke:tui && npm run smoke:fork",
+    "doctor": "node dist/smartcontract-audit/cli.js doctor",
+    "smoke:tui": "node_modules/.bin/bun .opencode/plugins/smartcontract-audit/tests/tui-render-smoke.tsx",
+    "studio:typecheck": "tsc -p studio/tsconfig.json",
+    "studio:build": "vite build --config studio/vite.config.ts",
+    "prebuild": "node -e \"const fs=require('fs');const p='.opencode/package.json';if(fs.existsSync(p)){const j=JSON.parse(fs.readFileSync(p,'utf8'));if(j.type!=='module'){j.type='module';fs.writeFileSync(p,JSON.stringify(j,null,2)+'\\n');console.log('healed .opencode/package.json -> ESM')}}\"",
+    "smoke:fork": "node_modules/.bin/bun .opencode/plugins/smartcontract-audit/tests/fork-smoke.ts"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "@opencode-ai/plugin": "1.18.34",
+    "@opencode/client": "^2.0.22",
+    "@xyflow/react": "^12.12.0",
+    "cytoscape": "^3.34.3",
+    "monaco-editor": "^0.57.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "solid-js": "^1.9.12",
+    "viem": "^2.48.11",
+    "zod": "4.1.8"
+  },
+  "devDependencies": {
+    "@google/gemini-cli": "^0.63.0",
+    "@opentui/core": "^0.5.14",
+    "@opentui/keymap": "^0.5.14",
+    "@opentui/solid": "^0.5.14",
+    "@types/cytoscape": "^3.31.0",
+    "@types/node": "22.20.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "bun": "^1.4.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.2"
+  }
+}

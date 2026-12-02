@@ -1,0 +1,17 @@
+{
+  "name": "dsh-blind-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Enforce the blindness repair instead of documenting it: refuse a run that wrote hypotheses before TARGET-TYPE.md and a map existed, and report a sandbox that contains the judge.",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "keywords": ["dsh", "dsh-plugin", "audit", "blindness"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

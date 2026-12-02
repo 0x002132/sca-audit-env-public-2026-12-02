@@ -1,0 +1,26 @@
+[
+  {
+    "type": "function",
+    "name": "createEscrow",
+    "inputs": [{"name": "amount", "type": "uint256"}],
+    "outputs": [{"name": "escrowId", "type": "uint256"}]
+  },
+  {
+    "type": "function",
+    "name": "settleEscrow",
+    "inputs": [
+      {"name": "escrowId", "type": "uint256"},
+      {"name": "recipient", "type": "address"}
+    ],
+    "outputs": []
+  },
+  {
+    "type": "event",
+    "name": "EscrowCreated",
+    "inputs": [
+      {"name": "escrowId", "type": "uint256", "indexed": true},
+      {"name": "depositor", "type": "address", "indexed": true},
+      {"name": "amount", "type": "uint256", "indexed": false}
+    ]
+  }
+]

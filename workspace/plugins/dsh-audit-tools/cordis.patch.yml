@@ -1,0 +1,14 @@
+# dsh-audit-tools bundle patch.
+#
+# One row mounts the Host half: the nine audit tools register into the global
+# tool layer, where every agent already inherits the dsh team / session /
+# ralph / terminal / skill / mcp tools.
+#
+# `config.root` is the audit workspace the tools read and write. dsh boots from
+# its own directory, so this is configured rather than inferred; the
+# DSH_AUDIT_ROOT environment variable overrides it per process.
+- insert:
+    - id: audit-tools
+      name: 'dsh-audit-tools'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

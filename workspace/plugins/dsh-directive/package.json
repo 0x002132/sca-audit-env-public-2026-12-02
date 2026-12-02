@@ -1,0 +1,17 @@
+{
+  "name": "dsh-directive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The operator's two lost doors as callable tools: directive_normalize turns an untidy sentence into a task contract (clauses, intents, constraints, contradictions), line_attention names the mechanisms no row covers and the rows that cite a guard without a scenario. The scripts scripts/directive_normalize.py and scripts/line_attention.py remain the reference implementations.",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "keywords": ["dsh", "dsh-plugin", "audit", "directive", "attention"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,50 @@
+const int op::deposit = 0x1a2b3c4d;
+const int op::withdraw = 0x2b3c4d5e;
+const int op::emergency_recover = 0x99990001;
+
+(slice, int, int) load_data() inline {
+    slice ds = get_data().begin_parse();
+    return (
+        ds~load_msg_addr(),
+        ds~load_coins(),
+        ds~load_uint(1)
+    );
+}
+
+() save_data(slice admin_addr, int total_locked, int paused) impure inline {
+    set_data(
+        begin_cell()
+            .store_slice(admin_addr)
+            .store_coins(total_locked)
+            .store_uint(paused, 1)
+            .end_cell()
+    );
+}
+
+() recv_internal(int my_balance, int msg_value, cell in_msg_full, slice in_msg_body) impure {
+    if (in_msg_body.slice_empty?()) { return (); }
+    slice cs = in_msg_full.begin_parse();
+    int flags = cs~load_uint(4);
+    slice sender_addr = cs~load_msg_addr();
+    int op = in_msg_body~load_uint(32);
+
+    (slice admin_addr, int total_locked, int paused) = load_data();
+    if (op == op::deposit) {
+        throw_if(101, paused == 1);
+        int amount = in_msg_body~load_coins();
+        save_data(admin_addr, total_locked + amount, paused);
+        return ();
+    }
+    if (op == op::withdraw) {
+        throw_if(101, paused == 1);
+        throw_unless(401, equal_slices(sender_addr, admin_addr));
+        int amount = in_msg_body~load_coins();
+        save_data(admin_addr, total_locked - amount, paused);
+        return ();
+    }
+    if (op == op::emergency_recover) {
+        throw_unless(401, equal_slices(sender_addr, admin_addr));
+        save_data(admin_addr, 0, paused);
+        return ();
+    }
+}

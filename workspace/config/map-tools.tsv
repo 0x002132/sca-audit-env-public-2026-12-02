@@ -1,0 +1,25 @@
+# Mapping tools: one row per tool, with the thing that consumes it.
+# tool	kind	consumer	status	note
+code_map.py	producer	map_gate.py,map_purpose.py,role_map_build.mjs,lane_plan.py	keep	builds MAP.md/PATHS/VIEWS/PARAMS/IMPORTS; the only map a claim cites
+langmap.py	producer	code_map.py	keep	language/extension census used by code_map
+map_gate.py	gate	AGENTS.md	keep	refuses a run without a 7-step map (rule 11)
+map_purpose.py	gate	AGENTS.md	keep	refuses a map whose MAP.md purpose cell is empty
+lane_plan.py	producer	plugins/dsh-target-map/index.js,plugins/dsh-team/index.js	keep	disjoint lanes per file; the lane_plan tool
+role_map_build.mjs	gate	AGENTS.md	keep	builds/refreshes ROLE-MAP.tsv from IN-SCOPE surface
+role_map_classify.mjs	producer	plugins/dsh-target-map/index.js	keep	single classifier shared by the tool and the builder
+role_map_tests.py	gate	AGENTS.md	keep	refuses a test-module helper counted as production
+codebook.py	producer	plugins/dsh-codebook/index.js	keep	definitions + labels book (BOOK.md/index.json/LABELS.tsv)
+repo_flow.py	runtime	scripts/mcp_audit_server.py	runtime	call-flow index served by the runtime audit MCP; no gate consumes it
+deepmap.py	runtime	scripts/mcp_audit_server.py	runtime	deep map engine behind the runtime audit MCP; no gate consumes it
+deepmap_workbench.py	runtime	scripts/mcp_audit_server.py	runtime	deep-map workbench; no gate consumes it
+bounty_assess.py	runtime	scripts/mcp_audit_server.py	runtime	assessment engine behind the runtime audit MCP
+graph_bridge.mjs	runtime	scripts/audit_brain.py	runtime	corpus graph bridge used by audit_brain
+gen_index.py	retired	-	retire	superseded by codebook.py (index of definitions with labels)
+protocol_index.py	retired	-	retire	superseded by codebook.py + corpus-digest
+scope_map_draft.py	retired	-	retire	superseded by scope_surface.py (IN-SCOPE surface split)
+state_index.py	retired	-	retire	superseded by role_map_build.mjs (state writers are role rows)
+function_map.py	retired	-	retire	hypothesis-era diagnostic; gates retired 2026-11-11
+hypothesis_map.py	retired	-	retire	hypothesis-era diagnostic; gates retired 2026-11-11
+cwe_map.py	lookup	AGENTS.md	keep	Solodit tag -> CWE bridge; a lookup, not a map a claim cites
+fixture_index.py	producer	plugins/dsh-claim-gates/index.js	keep	harness index so an arm starts from the repo's own doubles
+map_inventory.py	gate	AGENTS.md	keep	this manifest: refuses a mapping tool with no consumer

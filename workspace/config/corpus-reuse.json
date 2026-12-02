@@ -1,0 +1,44 @@
+{
+  "all_hits": {
+    "code_fence": 33863,
+    "details": 24197,
+    "impact_heading": 15604,
+    "output_heading": 660,
+    "poc_heading": 16301,
+    "recommend": 23976,
+    "rootcause": 2454
+  },
+  "crit_high": 11645,
+  "crit_high_hits": {
+    "code_fence": 5797,
+    "details": 5157,
+    "impact_heading": 4454,
+    "output_heading": 302,
+    "poc_heading": 5096,
+    "recommend": 4623,
+    "rootcause": 1016
+  },
+  "crit_high_share": {
+    "code_fence": 0.4978,
+    "details": 0.4429,
+    "impact_heading": 0.3825,
+    "output_heading": 0.0259,
+    "poc_heading": 0.4376,
+    "recommend": 0.397,
+    "rootcause": 0.0872
+  },
+  "measured_at": "2026-11-21",
+  "reuse_policy": {
+    "not_reusable": [
+      "an executed output as evidence for this target (only 302 of 11,645 rows carry one)",
+      "the corpus row's conclusion: it is prior art, never proof about the target"
+    ],
+    "reusable": [
+      "PoC test shape",
+      "root-cause reasoning",
+      "impact class",
+      "assertion shape"
+    ]
+  },
+  "rows": 73863
+}

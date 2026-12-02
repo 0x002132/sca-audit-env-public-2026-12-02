@@ -1,0 +1,5 @@
+{
+  "contracts": ["omni_bridge"],
+  "slots": [{"contract": "BridgeState", "name": "roles", "type": "SimpleMap<u8, vector<address>>"}],
+  "collisions": []
+}

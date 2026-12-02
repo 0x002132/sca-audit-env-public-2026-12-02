@@ -1,0 +1,7 @@
+clause	intents	note
+kenapa pas audit sering ngelewatin	hunt,coverage	
+mekanisme line laine yang di lirik	coverage	
+line yang jarang dilirik	coverage	
+jarang di nilai analisa	coverage	
+arah tes	process,verify	
+kan kalimat yang dapat kamu mengerti, gw mau ada plugin yang nerjemahin kalimat gw yang menurutmu kurang teratur	tooling	

@@ -1,0 +1,6 @@
+# dsh-technique — the environment measures which technique pays, from its own ledgers.
+- insert:
+    - id: technique
+      name: 'dsh-technique'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

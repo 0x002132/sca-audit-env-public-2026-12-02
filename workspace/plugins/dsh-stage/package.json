@@ -1,0 +1,17 @@
+{
+  "name": "dsh-stage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ten stage tools over the eighty audit tools: one name per flow branch, each dispatching by action= to the implementation it replaces, so the catalog stays short and every call still runs the same code.",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/cordis": "link:../dsh-team/node_modules/@deepseek-ai/cordis",
+    "@deepseek-ai/dsh-tools": "link:../dsh-team/node_modules/@deepseek-ai/dsh-tools",
+    "@deepseek-ai/schemastery": "link:../dsh-team/node_modules/@deepseek-ai/schemastery"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "stats": {
+    "files_indexed": 15,
+    "total_lines": 2100,
+    "languages": {"solidity": 15},
+    "symbols": 90,
+    "edges": 140,
+    "seams": 0
+  },
+  "slice": {
+    "symbol": "DynamicProxy.execute",
+    "file": "contracts/DynamicProxy.sol",
+    "line": 44,
+    "language": "solidity",
+    "visibility": "external",
+    "definition": "function execute(address target, bytes calldata data) external { target.delegatecall(data); }",
+    "callers": [],
+    "callees": [],
+    "state_reads": [],
+    "state_writes": [],
+    "guards": [],
+    "unresolved_edges": 2,
+    "truncated": true
+  },
+  "callgraph": {
+    "symbol": "DynamicProxy.execute",
+    "entrypoints": [],
+    "callers": [],
+    "callees": [],
+    "nodes": ["DynamicProxy.execute"],
+    "edges": [],
+    "unresolved_edges": 2
+  },
+  "stateflow": {
+    "state_vars": [],
+    "writers": [],
+    "transitions": [],
+    "unguarded_paths": []
+  },
+  "storage": {
+    "slots": [],
+    "collisions": []
+  },
+  "seams": {
+    "seams": [],
+    "mismatches": []
+  },
+  "recovery": {
+    "symbol": "DynamicProxy.execute",
+    "recovery_paths": [],
+    "independent_paths": []
+  }
+}

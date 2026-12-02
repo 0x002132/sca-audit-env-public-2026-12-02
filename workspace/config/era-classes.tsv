@@ -1,0 +1,71 @@
+kind	name	window	n	share	drift_pp	status	source	measured_at	note
+class	Access Control	2020-21	19	0.1098	4.4	closing	defillama-hacks	2026-11-22	19 of 173 recorded hacks in 2020-21; drift vs 2020-21 +4.4pp; momentum vs 2024-25 -4.9pp
+class	Access Control	2022-23	69	0.1806	4.4	closing	defillama-hacks	2026-11-22	69 of 382 recorded hacks in 2022-23; drift vs 2020-21 +4.4pp; momentum vs 2024-25 -4.9pp
+class	Access Control	2024-25	74	0.2027	4.4	closing	defillama-hacks	2026-11-22	74 of 365 recorded hacks in 2024-25; drift vs 2020-21 +4.4pp; momentum vs 2024-25 -4.9pp
+class	Access Control	2026	56	0.1534	4.4	closing	defillama-hacks	2026-11-22	56 of 365 recorded hacks in 2026; drift vs 2020-21 +4.4pp; momentum vs 2024-25 -4.9pp
+class	Protocol Logic	2020-21	26	0.1503	1.4	stable	defillama-hacks	2026-11-22	26 of 173 recorded hacks in 2020-21; drift vs 2020-21 +1.4pp; momentum vs 2024-25 +0.8pp
+class	Protocol Logic	2022-23	41	0.1073	1.4	stable	defillama-hacks	2026-11-22	41 of 382 recorded hacks in 2022-23; drift vs 2020-21 +1.4pp; momentum vs 2024-25 +0.8pp
+class	Protocol Logic	2024-25	57	0.1562	1.4	stable	defillama-hacks	2026-11-22	57 of 365 recorded hacks in 2024-25; drift vs 2020-21 +1.4pp; momentum vs 2024-25 +0.8pp
+class	Protocol Logic	2026	60	0.1644	1.4	stable	defillama-hacks	2026-11-22	60 of 365 recorded hacks in 2026; drift vs 2020-21 +1.4pp; momentum vs 2024-25 +0.8pp
+class	Token & Share Accounting	2020-21	25	0.1445	2.3	rising	defillama-hacks	2026-11-22	25 of 173 recorded hacks in 2020-21; drift vs 2020-21 +2.3pp; momentum vs 2024-25 +4.1pp
+class	Token & Share Accounting	2022-23	34	0.089	2.3	rising	defillama-hacks	2026-11-22	34 of 382 recorded hacks in 2022-23; drift vs 2020-21 +2.3pp; momentum vs 2024-25 +4.1pp
+class	Token & Share Accounting	2024-25	46	0.126	2.3	rising	defillama-hacks	2026-11-22	46 of 365 recorded hacks in 2024-25; drift vs 2020-21 +2.3pp; momentum vs 2024-25 +4.1pp
+class	Token & Share Accounting	2026	61	0.1671	2.3	rising	defillama-hacks	2026-11-22	61 of 365 recorded hacks in 2026; drift vs 2020-21 +2.3pp; momentum vs 2024-25 +4.1pp
+class	Key Compromise	2020-21	21	0.1214	-0.6	stable	defillama-hacks	2026-11-22	21 of 173 recorded hacks in 2020-21; drift vs 2020-21 -0.6pp; momentum vs 2024-25 -0.5pp
+class	Key Compromise	2022-23	33	0.0864	-0.6	stable	defillama-hacks	2026-11-22	33 of 382 recorded hacks in 2022-23; drift vs 2020-21 -0.6pp; momentum vs 2024-25 -0.5pp
+class	Key Compromise	2024-25	44	0.1205	-0.6	stable	defillama-hacks	2026-11-22	44 of 365 recorded hacks in 2024-25; drift vs 2020-21 -0.6pp; momentum vs 2024-25 -0.5pp
+class	Key Compromise	2026	42	0.1151	-0.6	stable	defillama-hacks	2026-11-22	42 of 365 recorded hacks in 2026; drift vs 2020-21 -0.6pp; momentum vs 2024-25 -0.5pp
+class	Oracle Manipulation	2020-21	25	0.1445	-2.9	stable	defillama-hacks	2026-11-22	25 of 173 recorded hacks in 2020-21; drift vs 2020-21 -2.9pp; momentum vs 2024-25 +0.3pp
+class	Oracle Manipulation	2022-23	53	0.1387	-2.9	stable	defillama-hacks	2026-11-22	53 of 382 recorded hacks in 2022-23; drift vs 2020-21 -2.9pp; momentum vs 2024-25 +0.3pp
+class	Oracle Manipulation	2024-25	41	0.1123	-2.9	stable	defillama-hacks	2026-11-22	41 of 365 recorded hacks in 2024-25; drift vs 2020-21 -2.9pp; momentum vs 2024-25 +0.3pp
+class	Oracle Manipulation	2026	42	0.1151	-2.9	stable	defillama-hacks	2026-11-22	42 of 365 recorded hacks in 2026; drift vs 2020-21 -2.9pp; momentum vs 2024-25 +0.3pp
+class	Frontend & Infrastructure	2020-21	12	0.0694	-0.6	stable	defillama-hacks	2026-11-22	12 of 173 recorded hacks in 2020-21; drift vs 2020-21 -0.6pp; momentum vs 2024-25 +0.8pp
+class	Frontend & Infrastructure	2022-23	38	0.0995	-0.6	stable	defillama-hacks	2026-11-22	38 of 382 recorded hacks in 2022-23; drift vs 2020-21 -0.6pp; momentum vs 2024-25 +0.8pp
+class	Frontend & Infrastructure	2024-25	20	0.0548	-0.6	stable	defillama-hacks	2026-11-22	20 of 365 recorded hacks in 2024-25; drift vs 2020-21 -0.6pp; momentum vs 2024-25 +0.8pp
+class	Frontend & Infrastructure	2026	23	0.063	-0.6	stable	defillama-hacks	2026-11-22	23 of 365 recorded hacks in 2026; drift vs 2020-21 -0.6pp; momentum vs 2024-25 +0.8pp
+class	Input Validation	2020-21	6	0.0347	2.6	stable	defillama-hacks	2026-11-22	6 of 173 recorded hacks in 2020-21; drift vs 2020-21 +2.6pp; momentum vs 2024-25 +1.1pp
+class	Input Validation	2022-23	26	0.0681	2.6	stable	defillama-hacks	2026-11-22	26 of 382 recorded hacks in 2022-23; drift vs 2020-21 +2.6pp; momentum vs 2024-25 +1.1pp
+class	Input Validation	2024-25	18	0.0493	2.6	stable	defillama-hacks	2026-11-22	18 of 365 recorded hacks in 2024-25; drift vs 2020-21 +2.6pp; momentum vs 2024-25 +1.1pp
+class	Input Validation	2026	22	0.0603	2.6	stable	defillama-hacks	2026-11-22	22 of 365 recorded hacks in 2026; drift vs 2020-21 +2.6pp; momentum vs 2024-25 +1.1pp
+class	Reentrancy	2020-21	14	0.0809	-7.5	closing	defillama-hacks	2026-11-22	14 of 173 recorded hacks in 2020-21; drift vs 2020-21 -7.5pp; momentum vs 2024-25 -4.1pp
+class	Reentrancy	2022-23	28	0.0733	-7.5	closing	defillama-hacks	2026-11-22	28 of 382 recorded hacks in 2022-23; drift vs 2020-21 -7.5pp; momentum vs 2024-25 -4.1pp
+class	Reentrancy	2024-25	17	0.0466	-7.5	closing	defillama-hacks	2026-11-22	17 of 365 recorded hacks in 2024-25; drift vs 2020-21 -7.5pp; momentum vs 2024-25 -4.1pp
+class	Reentrancy	2026	2	0.0055	-7.5	closing	defillama-hacks	2026-11-22	2 of 365 recorded hacks in 2026; drift vs 2020-21 -7.5pp; momentum vs 2024-25 -4.1pp
+class	Social Engineering	2020-21	7	0.0405	-2.7	closing	defillama-hacks	2026-11-22	7 of 173 recorded hacks in 2020-21; drift vs 2020-21 -2.7pp; momentum vs 2024-25 -6.0pp
+class	Social Engineering	2022-23	22	0.0576	-2.7	closing	defillama-hacks	2026-11-22	22 of 382 recorded hacks in 2022-23; drift vs 2020-21 -2.7pp; momentum vs 2024-25 -6.0pp
+class	Social Engineering	2024-25	27	0.074	-2.7	closing	defillama-hacks	2026-11-22	27 of 365 recorded hacks in 2024-25; drift vs 2020-21 -2.7pp; momentum vs 2024-25 -6.0pp
+class	Social Engineering	2026	5	0.0137	-2.7	closing	defillama-hacks	2026-11-22	5 of 365 recorded hacks in 2026; drift vs 2020-21 -2.7pp; momentum vs 2024-25 -6.0pp
+class	Bridge & Cross-Chain	2020-21	8	0.0462	5.5	rising	defillama-hacks	2026-11-22	8 of 173 recorded hacks in 2020-21; drift vs 2020-21 +5.5pp; momentum vs 2024-25 +9.0pp
+class	Bridge & Cross-Chain	2022-23	6	0.0157	5.5	rising	defillama-hacks	2026-11-22	6 of 382 recorded hacks in 2022-23; drift vs 2020-21 +5.5pp; momentum vs 2024-25 +9.0pp
+class	Bridge & Cross-Chain	2024-25	4	0.011	5.5	rising	defillama-hacks	2026-11-22	4 of 365 recorded hacks in 2024-25; drift vs 2020-21 +5.5pp; momentum vs 2024-25 +9.0pp
+class	Bridge & Cross-Chain	2026	37	0.1014	5.5	rising	defillama-hacks	2026-11-22	37 of 365 recorded hacks in 2026; drift vs 2020-21 +5.5pp; momentum vs 2024-25 +9.0pp
+class	Rugpull	2020-21	8	0.0462	-4.4	closing	defillama-hacks	2026-11-22	8 of 173 recorded hacks in 2020-21; drift vs 2020-21 -4.4pp; momentum vs 2024-25 -3.3pp
+class	Rugpull	2022-23	18	0.0471	-4.4	closing	defillama-hacks	2026-11-22	18 of 382 recorded hacks in 2022-23; drift vs 2020-21 -4.4pp; momentum vs 2024-25 -3.3pp
+class	Rugpull	2024-25	13	0.0356	-4.4	closing	defillama-hacks	2026-11-22	13 of 365 recorded hacks in 2024-25; drift vs 2020-21 -4.4pp; momentum vs 2024-25 -3.3pp
+class	Rugpull	2026	1	0.0027	-4.4	closing	defillama-hacks	2026-11-22	1 of 365 recorded hacks in 2026; drift vs 2020-21 -4.4pp; momentum vs 2024-25 -3.3pp
+class	Governance	2020-21	1	0.0058	2.4	rising	defillama-hacks	2026-11-22	1 of 173 recorded hacks in 2020-21; drift vs 2020-21 +2.4pp; momentum vs 2024-25 +2.5pp
+class	Governance	2022-23	9	0.0236	2.4	rising	defillama-hacks	2026-11-22	9 of 382 recorded hacks in 2022-23; drift vs 2020-21 +2.4pp; momentum vs 2024-25 +2.5pp
+class	Governance	2024-25	2	0.0055	2.4	rising	defillama-hacks	2026-11-22	2 of 365 recorded hacks in 2024-25; drift vs 2020-21 +2.4pp; momentum vs 2024-25 +2.5pp
+class	Governance	2026	11	0.0301	2.4	rising	defillama-hacks	2026-11-22	11 of 365 recorded hacks in 2026; drift vs 2020-21 +2.4pp; momentum vs 2024-25 +2.5pp
+class	Market Manipulation	2020-21	1	0.0058	-0.0	stable	defillama-hacks	2026-11-22	1 of 173 recorded hacks in 2020-21; drift vs 2020-21 -0.0pp; momentum vs 2024-25 +0.0pp
+class	Market Manipulation	2022-23	5	0.0131	-0.0	stable	defillama-hacks	2026-11-22	5 of 382 recorded hacks in 2022-23; drift vs 2020-21 -0.0pp; momentum vs 2024-25 +0.0pp
+class	Market Manipulation	2024-25	2	0.0055	-0.0	stable	defillama-hacks	2026-11-22	2 of 365 recorded hacks in 2024-25; drift vs 2020-21 -0.0pp; momentum vs 2024-25 +0.0pp
+class	Market Manipulation	2026	2	0.0055	-0.0	stable	defillama-hacks	2026-11-22	2 of 365 recorded hacks in 2026; drift vs 2020-21 -0.0pp; momentum vs 2024-25 +0.0pp
+technique	Spot Price Manipulation	2026	32	0.0877		current	defillama-hacks	2026-11-22	32 of 365 recorded hacks in 2026
+technique	Improper Access Control	2026	31	0.0849		current	defillama-hacks	2026-11-22	31 of 365 recorded hacks in 2026
+technique	Incorrect Share Accounting	2026	23	0.063		current	defillama-hacks	2026-11-22	23 of 365 recorded hacks in 2026
+technique	Unknown	2026	23	0.063		current	defillama-hacks	2026-11-22	23 of 365 recorded hacks in 2026
+technique	Private Key Compromised	2026	21	0.0575		current	defillama-hacks	2026-11-22	21 of 365 recorded hacks in 2026
+technique	Withdrawal Logic Flaw	2026	14	0.0384		current	defillama-hacks	2026-11-22	14 of 365 recorded hacks in 2026
+technique	Arithmetic Error	2026	14	0.0384		current	defillama-hacks	2026-11-22	14 of 365 recorded hacks in 2026
+technique	Missing Input Validation	2026	13	0.0356		current	defillama-hacks	2026-11-22	13 of 365 recorded hacks in 2026
+technique	Swap Logic Flaw	2026	12	0.0329		current	defillama-hacks	2026-11-22	12 of 365 recorded hacks in 2026
+technique	Bridge Logic Flaw	2026	11	0.0301		current	defillama-hacks	2026-11-22	11 of 365 recorded hacks in 2026
+technique	Malicious Proposal	2026	10	0.0274		current	defillama-hacks	2026-11-22	10 of 365 recorded hacks in 2026
+audit_rate	lending	2022-2026	11	3.73		21.9% crit+high	decurity-public-audits	2026-11-22	11 engagements, 187 findings, 41 critical+high, 3.73 per engagement
+audit_rate	staking	2022-2026	7	2.57		19.4% crit+high	decurity-public-audits	2026-11-22	7 engagements, 93 findings, 18 critical+high, 2.57 per engagement
+audit_rate	vault	2022-2026	1	2.0		7.4% crit+high	decurity-public-audits	2026-11-22	1 engagements, 27 findings, 2 critical+high, 2.00 per engagement
+audit_rate	bridge	2022-2026	22	1.27		22.2% crit+high	decurity-public-audits	2026-11-22	22 engagements, 126 findings, 28 critical+high, 1.27 per engagement
+audit_rate	nft	2022-2026	2	1.0		6.1% crit+high	decurity-public-audits	2026-11-22	2 engagements, 33 findings, 2 critical+high, 1.00 per engagement
+audit_rate	governance	2022-2026	2	0.5		7.7% crit+high	decurity-public-audits	2026-11-22	2 engagements, 13 findings, 1 critical+high, 0.50 per engagement
+audit_rate	dex	2022-2026	36	0.47		6.5% crit+high	decurity-public-audits	2026-11-22	36 engagements, 261 findings, 17 critical+high, 0.47 per engagement

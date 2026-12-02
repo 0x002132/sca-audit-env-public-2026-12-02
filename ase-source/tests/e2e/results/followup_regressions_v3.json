@@ -1,0 +1,131 @@
+{
+  "tiers": [
+    "followup"
+  ],
+  "mode": "live",
+  "ase_bin": "/root/.gemini/antigravity/scratch/all-seeing-eyes/bin/ase",
+  "defensive_dir": "/root/.gemini/antigravity/scratch/all-seeing-eyes/defensive",
+  "total_run": 7,
+  "passed": 7,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "wall_ms": 4392.899,
+  "success": true,
+  "tier4_metrics": [],
+  "followup_metrics": {
+    "fix1_callgraph": {
+      "symbol": "withdraw",
+      "elapsed_ms": 23.239,
+      "peak_rss_kb": 3344,
+      "root_symbols": 13,
+      "callers": 157,
+      "callees": 100
+    },
+    "fix1_stats_l0": {
+      "snapshot_present": true,
+      "latencies_ms": [
+        22.172,
+        23.308,
+        22.506,
+        22.35,
+        22.389
+      ],
+      "min_ms": 22.172,
+      "median_ms": 22.389,
+      "files_count": 1324,
+      "symbols_count": 16480
+    },
+    "fix2_slice_fixture": {
+      "symbol": "fanoutHub",
+      "payload_bytes": 9889,
+      "omitted_items": 0,
+      "state_flows_count": 1,
+      "elapsed_ms": 22.452
+    },
+    "fix2_slice_real_withdraw": {
+      "symbol": "withdraw",
+      "definition_fqn": "relay-settlement::IRelayFundingPool::withdraw",
+      "payload_bytes": 40022,
+      "omitted_items": 188,
+      "state_flows_count": 0,
+      "callers_count": 12,
+      "callees_count": 12,
+      "elapsed_ms": 22.15
+    },
+    "fix3_seams_scoping": {
+      "total_seams": 2138,
+      "by_kind": {
+        "anchor_idl_ts": 12,
+        "cairo_bridge": 7,
+        "evm_abi_ts": 1752,
+        "evm_event_ts": 283,
+        "move_bcs_bridge": 7,
+        "near_ext_contract": 42,
+        "sql_orm_backend": 35
+      },
+      "payload_bytes": 2002342,
+      "unscoped_cross_repo_bare_count": 0,
+      "elapsed_ms": 44.016
+    },
+    "fix4_yarn_skip": {
+      "fixture_files_indexed": 1,
+      "fixture_yarn_rows": 0,
+      "relay_settlement_files_indexed": 851,
+      "relay_settlement_yarn_rows": 0
+    },
+    "fix4_incremental": {
+      "v4lend_cold_ms": 472,
+      "v4lend_0change_ms": 2,
+      "v4lend_files_skipped": 148,
+      "v4lend_slots_before": 1677,
+      "v4lend_slots_after": 1677,
+      "inheritance_slots_before": 6,
+      "inheritance_slots_after_modify_relink": 6
+    }
+  },
+  "tests": [
+    {
+      "id": "tier_followup.Followup1IndexedCallgraphAndStatsTests.test_followup1_callgraph_indexed_bfs_fast_on_large_db",
+      "status": "PASS",
+      "elapsed_ms": 2346.742,
+      "detail": ""
+    },
+    {
+      "id": "tier_followup.Followup1IndexedCallgraphAndStatsTests.test_followup1_l0_stats_materialized_snapshot_fast",
+      "status": "PASS",
+      "elapsed_ms": 114.918,
+      "detail": ""
+    },
+    {
+      "id": "tier_followup.Followup2SliceBudgetAndStateflowsTests.test_followup2_slice_budget_fixture_high_fanout",
+      "status": "PASS",
+      "elapsed_ms": 109.283,
+      "detail": ""
+    },
+    {
+      "id": "tier_followup.Followup2SliceBudgetAndStateflowsTests.test_followup2_slice_budget_real_target_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 22.612,
+      "detail": ""
+    },
+    {
+      "id": "tier_followup.Followup3SeamsScopingTests.test_followup3_seams_no_cross_repo_bare_name_explosion",
+      "status": "PASS",
+      "elapsed_ms": 54.025,
+      "detail": ""
+    },
+    {
+      "id": "tier_followup.Followup4IncrementalIdempotencyAndYarnTests.test_followup4_yarn_directory_skipped_fixture_and_relay_settlement",
+      "status": "PASS",
+      "elapsed_ms": 1178.727,
+      "detail": ""
+    },
+    {
+      "id": "tier_followup.Followup4IncrementalIdempotencyAndYarnTests.test_followup4_zero_change_fast_exit_and_storage_idempotency",
+      "status": "PASS",
+      "elapsed_ms": 562.771,
+      "detail": ""
+    }
+  ]
+}

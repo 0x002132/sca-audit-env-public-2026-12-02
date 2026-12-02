@@ -1,0 +1,5 @@
+finding_id	language	protocol	tags	title
+450	solidity	Audit Competition | ENS	Cross Chain	90638 w a critical renew gate reads one name renew calldata spends on another
+468	typescript	Audit Competition | ENS		90896 w a critical apps portal remove user confirms removal from all roles the approved transaction revokes one name scope
+591	typescript	Audit Competition | ENS	Cross Chain	92761 w a critical inconsistent ens normalization makes manager submit an attacker owned label in a victim approved renewal
+72204	unknown	Cyfrin Atum Tron Contracts	Signature Verification	Smart contract wallets using Approved Hashes are limited to one active deposit at a time

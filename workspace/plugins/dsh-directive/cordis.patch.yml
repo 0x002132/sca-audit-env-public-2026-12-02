@@ -1,0 +1,15 @@
+# dsh-directive bundle patch.
+#
+#   directive_normalize  the operator's sentence as a task contract: clauses, intents,
+#                        constraints and contradictions, with the claim/check/result skeleton
+#   line_attention       mechanisms with no coverage row, rows that cite a guard with no
+#                        scenario, and mapped functions no row names
+#
+# The scripts scripts/directive_normalize.py and scripts/line_attention.py remain the
+# reference implementations; these tools are the callable door.
+- insert:
+    - id: directive
+      name: 'dsh-directive'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT
+        python: /usr/bin/python3

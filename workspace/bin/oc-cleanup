@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Bersihkan server `opencode serve` yatim di WSL.
+
+Yang DIPERTAHANKAN (tidak pernah dimatikan):
+  1. proses yang listen di port sidecar app desktop saat ini
+     (dibaca dari log terbaru ai.opencode.desktop),
+  2. proses yang punya >= 1 koneksi ESTABLISHED,
+  3. proses yang umurnya < --min-age detik (default 900),
+  4. proses agent-autoloop beserta induk dan anak-anaknya,
+  5. proses `serve --service` (service latar bersama).
+
+Sisanya (server lama tanpa klien) di-SIGTERM, lalu SIGKILL bila masih hidup.
+
+Pakai:
+  oc-cleanup              # dry-run, hanya menampilkan
+  oc-cleanup --apply      # benar-benar mematikan
+  oc-cleanup --apply --min-age 600
+"""
+
+import glob
+import os
+import re
+import sys
+import time
+
+APPLY = "--apply" in sys.argv
+MIN_AGE = 900
+if "--min-age" in sys.argv:
+    MIN_AGE = int(sys.argv[sys.argv.index("--min-age") + 1])
+
+LOG_GLOB = (
+    "/mnt/c/Users/immun/AppData/Roaming/ai.opencode.desktop/logs/*/main.log"
+)
+PORT_RE = re.compile(r"server listening on https?://[0-9.]+:(\d+)")
+TICK = os.sysconf("SC_CLK_TCK")
+
+
+def app_port():
+    """Port sidecar dari folder log app paling baru."""
+    try:
+        files = sorted(glob.glob(LOG_GLOB), key=os.path.getmtime, reverse=True)
+    except OSError:
+        return None
+    for path in files[:5]:
+        try:
+            text = open(path, "r", errors="replace").read()
+        except OSError:
+            continue
+        found = PORT_RE.findall(text)
+        if found:
+            return int(found[-1])
+    return None
+
+
+def net_entries(path):
+    """(port, state, inode) dari /proc/net/tcp{,6}."""
+    entries = []
+    try:
+        lines = open(path).read().splitlines()[1:]
+    except OSError:
+        return entries
+    for line in lines:
+        parts = line.split()
+        if len(parts) < 10:
+            continue
+        try:
+            port = int(parts[1].rsplit(":", 1)[1], 16)
+        except (IndexError, ValueError):
+            continue
+        entries.append((port, parts[3], parts[9]))
+    return entries
+
+
+def socket_pids():
+    """inode socket -> kumpulan pid pemiliknya."""
+    owners = {}
+    for fd in glob.glob("/proc/[0-9]*/fd/*"):
+        try:
+            target = os.readlink(fd)
+        except OSError:
+            continue
+        if target.startswith("socket:["):
+            pid = int(fd.split("/")[2])
+            owners.setdefault(target[8:-1], set()).add(pid)
+    return owners
+
+
+def read_text(path):
+    try:
+        return open(path, "rb").read().replace(b"\0", b" ").decode(errors="replace")
+    except OSError:
+        return ""
+
+
+def stat_fields(pid):
+    """(ppid, age_detik) dari /proc/<pid>/stat."""
+    try:
+        raw = open("/proc/%d/stat" % pid).read()
+        tail = raw.rsplit(")", 1)[1].split()
+        ppid = int(tail[1])
+        started = float(tail[19]) / TICK
+        uptime = float(open("/proc/uptime").read().split()[0])
+        return ppid, max(0.0, uptime - started)
+    except (OSError, IndexError, ValueError):
+        return 0, 0.0
+
+
+def ancestor_chain(start):
+    chain, pid = [], start
+    while pid and pid not in chain:
+        chain.append(pid)
+        pid = stat_fields(pid)[0]
+    return chain
+
+
+def main():
+    port = app_port()
+    listening = {}
+    for path in ("/proc/net/tcp", "/proc/net/tcp6"):
+        for lport, state, inode in net_entries(path):
+            if state == "0A":
+                listening.setdefault(inode, set()).add(lport)
+    established = {
+        inode
+        for path in ("/proc/net/tcp", "/proc/net/tcp6")
+        for _, state, inode in net_entries(path)
+        if state == "01"
+    }
+    owners = socket_pids()
+
+    servers = []
+    for proc in glob.glob("/proc/[0-9]*"):
+        pid = int(proc.split("/")[-1])
+        cmd = read_text(proc + "/cmdline").strip()
+        if "/.opencode/bin/opencode" not in cmd or " serve" not in cmd:
+            continue
+        ppid, age = stat_fields(pid)
+        ports = set()
+        live = False
+        for inode in glob.glob(proc + "/fd/*"):
+            try:
+                target = os.readlink(inode)
+            except OSError:
+                continue
+            if target.startswith("socket:["):
+                key = target[8:-1]
+                ports |= listening.get(key, set())
+                live = live or key in established
+        servers.append(
+            {
+                "pid": pid,
+                "ppid": ppid,
+                "cmd": cmd[:110],
+                "ports": sorted(ports),
+                "live": live,
+                "age": age,
+            }
+        )
+
+    protected = set()
+    for srv in servers:
+        if "serve --service" in srv["cmd"]:
+            protected.add(srv["pid"])
+    agents = [
+        srv["pid"] for srv in servers if "agent-autoloop" in srv["cmd"]
+    ]
+    for proc in glob.glob("/proc/[0-9]*"):
+        pid = int(proc.split("/")[-1])
+        cmd = read_text(proc + "/cmdline")
+        if "agent-autoloop" in cmd:
+            agents.append(pid)
+    for agent in agents:
+        protected.update(ancestor_chain(agent))
+
+    print("Port sidecar app desktop : %s" % port)
+    print("Server ditemukan         : %d" % len(servers))
+    print("")
+    print("%-8s %-6s %-6s %-8s %s" % ("PID", "UMUR", "PORT", "AKTIF", "KEPUTUSAN"))
+    kill = []
+    for srv in sorted(servers, key=lambda s: s["pid"]):
+        keep = []
+        if srv["pid"] in protected:
+            keep.append("proses agent")
+        if srv["ports"] and port in srv["ports"]:
+            keep.append("sidecar app")
+        if srv["live"]:
+            keep.append("ada koneksi")
+        if srv["age"] < MIN_AGE:
+            keep.append("masih muda")
+        decision = "SIMPAN (%s)" % ", ".join(keep) if keep else "MATIKAN"
+        if not keep:
+            kill.append(srv["pid"])
+        print(
+            "%-8d %-6s %-6s %-8s %s"
+            % (
+                srv["pid"],
+                "%dm" % (srv["age"] // 60),
+                ",".join(str(p) for p in srv["ports"]) or "-",
+                "ya" if srv["live"] else "tidak",
+                decision,
+            )
+        )
+
+    if not APPLY:
+        print("\nDRY-RUN. Tambahkan --apply untuk mengeksekusi.")
+        return 0
+    if not kill:
+        print("\nTidak ada yang perlu dimatikan.")
+        return 0
+
+    print("\nMengirim SIGTERM ke: %s" % " ".join(str(p) for p in kill))
+    for pid in kill:
+        try:
+            os.kill(pid, 15)
+        except OSError:
+            pass
+    time.sleep(3)
+    for pid in kill:
+        if os.path.exists("/proc/%d" % pid):
+            try:
+                os.kill(pid, 9)
+                print("SIGKILL %d" % pid)
+            except OSError:
+                pass
+    print("Selesai. Server tersisa: %d" % len(
+        [s for s in servers if s["pid"] not in kill and os.path.exists("/proc/%d" % s["pid"])]
+    ))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

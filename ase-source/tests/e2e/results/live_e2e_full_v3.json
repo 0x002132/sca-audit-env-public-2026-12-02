@@ -1,0 +1,1238 @@
+{
+  "tiers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "defensive"
+  ],
+  "mode": "live",
+  "ase_bin": "/root/.gemini/antigravity/scratch/all-seeing-eyes/bin/ase",
+  "defensive_dir": "/root/.gemini/antigravity/scratch/all-seeing-eyes/defensive",
+  "total_run": 132,
+  "passed": 132,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "wall_ms": 22748.001,
+  "success": true,
+  "tier4_metrics": [
+    {
+      "repo": "aurora-controller-factory",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-controller-factory",
+      "files": 16,
+      "total_lines": 2244,
+      "languages": {
+        "rust": 16
+      },
+      "symbols": 89,
+      "edges": 781,
+      "seams": 0,
+      "cold_ms": 14,
+      "runner_wall_ms": 23.282,
+      "peak_rss_kb": 14816,
+      "status": "PASS"
+    },
+    {
+      "repo": "aurora-engine-develop",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-engine-develop",
+      "files": 239,
+      "total_lines": 54935,
+      "languages": {
+        "javascript": 4,
+        "rust": 208,
+        "shell": 5,
+        "solidity": 22
+      },
+      "symbols": 3846,
+      "edges": 15997,
+      "seams": 44,
+      "cold_ms": 327,
+      "runner_wall_ms": 344.788,
+      "peak_rss_kb": 49052,
+      "status": "PASS"
+    },
+    {
+      "repo": "aurora-engine-master",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-engine-master",
+      "files": 239,
+      "total_lines": 54935,
+      "languages": {
+        "javascript": 4,
+        "rust": 208,
+        "shell": 5,
+        "solidity": 22
+      },
+      "symbols": 3846,
+      "edges": 15995,
+      "seams": 44,
+      "cold_ms": 265,
+      "runner_wall_ms": 277.61,
+      "peak_rss_kb": 53508,
+      "status": "PASS"
+    },
+    {
+      "repo": "aurora-eth-connector",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-eth-connector",
+      "files": 11,
+      "total_lines": 2680,
+      "languages": {
+        "rust": 11
+      },
+      "symbols": 214,
+      "edges": 865,
+      "seams": 0,
+      "cold_ms": 14,
+      "runner_wall_ms": 22.287,
+      "peak_rss_kb": 15348,
+      "status": "PASS"
+    },
+    {
+      "repo": "aurora-forwarder-contracts",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-forwarder-contracts",
+      "files": 25,
+      "total_lines": 2895,
+      "languages": {
+        "rust": 25
+      },
+      "symbols": 312,
+      "edges": 1031,
+      "seams": 0,
+      "cold_ms": 22,
+      "runner_wall_ms": 43.519,
+      "peak_rss_kb": 16248,
+      "status": "PASS"
+    },
+    {
+      "repo": "btc-light-client-contract",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/btc-light-client-contract",
+      "files": 29,
+      "total_lines": 9155,
+      "languages": {
+        "python": 1,
+        "rust": 27,
+        "shell": 1
+      },
+      "symbols": 452,
+      "edges": 2338,
+      "seams": 0,
+      "cold_ms": 40,
+      "runner_wall_ms": 64.816,
+      "peak_rss_kb": 17860,
+      "status": "PASS"
+    },
+    {
+      "repo": "near-plugins",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/near-plugins",
+      "files": 35,
+      "total_lines": 8865,
+      "languages": {
+        "rust": 35
+      },
+      "symbols": 469,
+      "edges": 2791,
+      "seams": 0,
+      "cold_ms": 43,
+      "runner_wall_ms": 64.525,
+      "peak_rss_kb": 17764,
+      "status": "PASS"
+    },
+    {
+      "repo": "omni-bridge",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/omni-bridge",
+      "files": 179,
+      "total_lines": 43664,
+      "languages": {
+        "cairo": 7,
+        "json_abi": 1,
+        "move": 7,
+        "python": 3,
+        "rust": 131,
+        "shell": 2,
+        "solidity": 18,
+        "typescript": 10
+      },
+      "symbols": 2454,
+      "edges": 11877,
+      "seams": 148,
+      "cold_ms": 172,
+      "runner_wall_ms": 191.411,
+      "peak_rss_kb": 35764,
+      "status": "PASS"
+    },
+    {
+      "repo": "sputnikvm",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/sputnikvm",
+      "files": 71,
+      "total_lines": 20483,
+      "languages": {
+        "rust": 71
+      },
+      "symbols": 1220,
+      "edges": 3217,
+      "seams": 0,
+      "cold_ms": 76,
+      "runner_wall_ms": 86.584,
+      "peak_rss_kb": 19124,
+      "status": "PASS"
+    },
+    {
+      "repo": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch",
+      "files": 508,
+      "total_lines": 141638,
+      "languages": {
+        "javascript": 71,
+        "json_abi": 162,
+        "python": 1,
+        "rust": 52,
+        "solidity": 203,
+        "typescript": 19
+      },
+      "symbols": 6794,
+      "edges": 28165,
+      "seams": 566,
+      "cold_ms": 793,
+      "runner_wall_ms": 803.868,
+      "peak_rss_kb": 68756,
+      "status": "PASS"
+    },
+    {
+      "repo": "ember",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/ember",
+      "files": 146,
+      "total_lines": 51655,
+      "languages": {
+        "javascript": 1,
+        "shell": 3,
+        "solidity": 41,
+        "typescript": 101
+      },
+      "symbols": 1350,
+      "edges": 12399,
+      "seams": 777,
+      "cold_ms": 488,
+      "runner_wall_ms": 507.007,
+      "peak_rss_kb": 37340,
+      "status": "PASS"
+    },
+    {
+      "repo": "navi-fresh-20261021",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/navi-fresh-20261021",
+      "files": 133,
+      "total_lines": 42543,
+      "languages": {
+        "move": 114,
+        "shell": 2,
+        "typescript": 17
+      },
+      "symbols": 2419,
+      "edges": 13223,
+      "seams": 21,
+      "cold_ms": 216,
+      "runner_wall_ms": 237.595,
+      "peak_rss_kb": 38792,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-depository",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-depository",
+      "files": 27,
+      "total_lines": 9995,
+      "languages": {
+        "func": 2,
+        "javascript": 2,
+        "move": 1,
+        "rust": 2,
+        "shell": 2,
+        "solidity": 9,
+        "typescript": 9
+      },
+      "symbols": 280,
+      "edges": 1165,
+      "seams": 17,
+      "cold_ms": 46,
+      "runner_wall_ms": 66.588,
+      "peak_rss_kb": 18616,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-docs",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-docs",
+      "files": 6,
+      "total_lines": 1625,
+      "languages": {
+        "javascript": 6
+      },
+      "symbols": 28,
+      "edges": 167,
+      "seams": 0,
+      "cold_ms": 23,
+      "runner_wall_ms": 44.951,
+      "peak_rss_kb": 13548,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-kit",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-kit",
+      "files": 344,
+      "total_lines": 56384,
+      "languages": {
+        "javascript": 10,
+        "typescript": 334
+      },
+      "symbols": 25,
+      "edges": 42,
+      "seams": 0,
+      "cold_ms": 279,
+      "runner_wall_ms": 303.478,
+      "peak_rss_kb": 23780,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-periphery",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-periphery",
+      "files": 44,
+      "total_lines": 7095,
+      "languages": {
+        "shell": 6,
+        "solidity": 38
+      },
+      "symbols": 559,
+      "edges": 1910,
+      "seams": 0,
+      "cold_ms": 46,
+      "runner_wall_ms": 65.697,
+      "peak_rss_kb": 18340,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-protocol-oracle",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-protocol-oracle",
+      "files": 114,
+      "total_lines": 43046,
+      "languages": {
+        "javascript": 2,
+        "shell": 2,
+        "typescript": 110
+      },
+      "symbols": 460,
+      "edges": 2810,
+      "seams": 0,
+      "cold_ms": 272,
+      "runner_wall_ms": 284.64,
+      "peak_rss_kb": 25176,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-protocol-sdk",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-protocol-sdk",
+      "files": 18,
+      "total_lines": 3539,
+      "languages": {
+        "typescript": 18
+      },
+      "symbols": 34,
+      "edges": 378,
+      "seams": 0,
+      "cold_ms": 31,
+      "runner_wall_ms": 45.598,
+      "peak_rss_kb": 14412,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-settlement",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-settlement",
+      "files": 851,
+      "total_lines": 184234,
+      "languages": {
+        "javascript": 15,
+        "json_abi": 81,
+        "rust": 13,
+        "shell": 10,
+        "solidity": 306,
+        "sql": 5,
+        "typescript": 421
+      },
+      "symbols": 8886,
+      "edges": 45862,
+      "seams": 1319,
+      "cold_ms": 1125,
+      "runner_wall_ms": 1144.388,
+      "peak_rss_kb": 104348,
+      "status": "PASS"
+    },
+    {
+      "repo": "solidity-utils",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/solidity-utils",
+      "files": 125,
+      "total_lines": 13110,
+      "languages": {
+        "javascript": 3,
+        "solidity": 76,
+        "typescript": 46
+      },
+      "symbols": 885,
+      "edges": 2461,
+      "seams": 381,
+      "cold_ms": 97,
+      "runner_wall_ms": 106.131,
+      "peak_rss_kb": 18048,
+      "status": "PASS"
+    },
+    {
+      "repo": "swap-vm",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/swap-vm",
+      "files": 163,
+      "total_lines": 34399,
+      "languages": {
+        "solidity": 163
+      },
+      "symbols": 2293,
+      "edges": 14511,
+      "seams": 0,
+      "cold_ms": 298,
+      "runner_wall_ms": 319.619,
+      "peak_rss_kb": 41640,
+      "status": "PASS"
+    },
+    {
+      "repo": "v4lend",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/v4lend",
+      "files": 148,
+      "total_lines": 60784,
+      "languages": {
+        "shell": 4,
+        "solidity": 144
+      },
+      "symbols": 3790,
+      "edges": 28919,
+      "seams": 0,
+      "cold_ms": 540,
+      "runner_wall_ms": 560.953,
+      "peak_rss_kb": 63804,
+      "status": "PASS"
+    },
+    {
+      "repo": "__combined_22_targets__",
+      "path": "/tmp/t4_combined__71ha8i8/all_22_roots.txt",
+      "files": 3471,
+      "total_lines": 849903,
+      "languages": {
+        "cairo": 7,
+        "func": 2,
+        "javascript": 118,
+        "json_abi": 244,
+        "move": 122,
+        "python": 5,
+        "rust": 799,
+        "shell": 42,
+        "solidity": 1042,
+        "sql": 5,
+        "typescript": 1085
+      },
+      "symbols": 40705,
+      "edges": 206904,
+      "seams": 3264,
+      "cold_ms": 4497,
+      "runner_wall_ms": 4526.653,
+      "peak_rss_kb": 356792,
+      "status": "PASS"
+    }
+  ],
+  "followup_metrics": {},
+  "tests": [
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_both_vyper_deposit",
+      "status": "PASS",
+      "elapsed_ms": 46.346,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_callees_go_deposit",
+      "status": "PASS",
+      "elapsed_ms": 45.843,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_callers_go_submit_bridge",
+      "status": "PASS",
+      "elapsed_ms": 22.67,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_depth_multihop_vyper",
+      "status": "PASS",
+      "elapsed_ms": 22.511,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_solidity_release_with_proof",
+      "status": "PASS",
+      "elapsed_ms": 45.592,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_check_invariants_go_vyper_fixture",
+      "status": "PASS",
+      "elapsed_ms": 110.112,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_verify_claim_negative_control_falsified",
+      "status": "PASS",
+      "elapsed_ms": 127.5,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_verify_claim_positive_control_pass",
+      "status": "PASS",
+      "elapsed_ms": 149.434,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_zero_weaponized_payloads_check_invariants",
+      "status": "PASS",
+      "elapsed_ms": 107.871,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_zero_weaponized_payloads_verify_claim",
+      "status": "PASS",
+      "elapsed_ms": 151.92,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_cross_vm_pairs_cold",
+      "status": "PASS",
+      "elapsed_ms": 22.679,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_go_bridge_cold",
+      "status": "PASS",
+      "elapsed_ms": 23.43,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_vyper_vault_cold",
+      "status": "PASS",
+      "elapsed_ms": 22.547,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_with_roots_file_manifest",
+      "status": "PASS",
+      "elapsed_ms": 22.699,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_with_workers_and_incremental_noop",
+      "status": "PASS",
+      "elapsed_ms": 46.213,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_global_enumeration",
+      "status": "PASS",
+      "elapsed_ms": 22.579,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_go_emergency_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 22.75,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_solidity_emergency_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 22.89,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_symbol_scoped_pause_vs_drain",
+      "status": "PASS",
+      "elapsed_ms": 22.519,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_vyper_emergency_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 22.881,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_go_to_solidity",
+      "status": "PASS",
+      "elapsed_ms": 23.318,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_near_to_aurora",
+      "status": "PASS",
+      "elapsed_ms": 45.142,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_nonempty_fields_structure",
+      "status": "PASS",
+      "elapsed_ms": 45.89,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_solidity_to_ts",
+      "status": "PASS",
+      "elapsed_ms": 45.038,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_vyper_to_ts",
+      "status": "PASS",
+      "elapsed_ms": 23.023,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_budget_lines_and_depth",
+      "status": "PASS",
+      "elapsed_ms": 22.701,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_go_process_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 22.552,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_solidity_bridge_deposit",
+      "status": "PASS",
+      "elapsed_ms": 22.53,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_vyper_deposit_guards_and_state",
+      "status": "PASS",
+      "elapsed_ms": 22.938,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_vyper_emergency_withdraw_recovery",
+      "status": "PASS",
+      "elapsed_ms": 25.198,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_by_repo_filter",
+      "status": "PASS",
+      "elapsed_ms": 22.933,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_go_paused_lifecycle",
+      "status": "PASS",
+      "elapsed_ms": 22.597,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_go_total_locked",
+      "status": "PASS",
+      "elapsed_ms": 22.504,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_vyper_balances_writers",
+      "status": "PASS",
+      "elapsed_ms": 22.749,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_vyper_total_assets",
+      "status": "PASS",
+      "elapsed_ms": 23.097,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_db_metrics_and_completeness",
+      "status": "PASS",
+      "elapsed_ms": 22.423,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_go_bridge_counts",
+      "status": "PASS",
+      "elapsed_ms": 22.448,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_matches_index_summary",
+      "status": "PASS",
+      "elapsed_ms": 45.302,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_polyglot_language_breakdown",
+      "status": "PASS",
+      "elapsed_ms": 22.458,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_vyper_vault_counts",
+      "status": "PASS",
+      "elapsed_ms": 22.512,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_all_contracts_summary",
+      "status": "PASS",
+      "elapsed_ms": 23.513,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_cairo_storage_struct",
+      "status": "PASS",
+      "elapsed_ms": 44.912,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_go_vault_state_struct",
+      "status": "PASS",
+      "elapsed_ms": 22.403,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_solidity_bridge_vault_slots",
+      "status": "PASS",
+      "elapsed_ms": 22.964,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_vyper_vault_hashmap_and_fields",
+      "status": "PASS",
+      "elapsed_ms": 22.62,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_deep_chain_over_20_hops",
+      "status": "PASS",
+      "elapsed_ms": 46.689,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_depth_one_boundary",
+      "status": "PASS",
+      "elapsed_ms": 22.618,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_empty_db_query",
+      "status": "PASS",
+      "elapsed_ms": 46.337,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_missing_symbol_graceful",
+      "status": "PASS",
+      "elapsed_ms": 23.425,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_wide_fanout_over_8_callees",
+      "status": "PASS",
+      "elapsed_ms": 47.068,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_adversarial_special_chars_in_claim_description",
+      "status": "PASS",
+      "elapsed_ms": 171.502,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_empty_db_handling",
+      "status": "PASS",
+      "elapsed_ms": 131.079,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_malformed_claim_json_error",
+      "status": "PASS",
+      "elapsed_ms": 108.585,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_missing_claim_spec_error",
+      "status": "PASS",
+      "elapsed_ms": 85.705,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_missing_symbol_inconclusive_or_falsified",
+      "status": "PASS",
+      "elapsed_ms": 128.684,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_empty_directory",
+      "status": "PASS",
+      "elapsed_ms": 23.267,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_incremental_add_modify_delete",
+      "status": "PASS",
+      "elapsed_ms": 71.016,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_large_single_file_over_5000_lines",
+      "status": "PASS",
+      "elapsed_ms": 109.595,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_leading_space_filenames",
+      "status": "PASS",
+      "elapsed_ms": 48.065,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_malformed_syntax_does_not_crash",
+      "status": "PASS",
+      "elapsed_ms": 24.799,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_contract_with_zero_recovery_paths",
+      "status": "PASS",
+      "elapsed_ms": 22.564,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 46.37,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_independence_flag_for_emergency_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 22.746,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_large_file_recovery_function",
+      "status": "PASS",
+      "elapsed_ms": 108.876,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_missing_symbol",
+      "status": "PASS",
+      "elapsed_ms": 22.773,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 46.919,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_incremental_seam_update",
+      "status": "PASS",
+      "elapsed_ms": 70.427,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_large_corpus_seams_completeness",
+      "status": "PASS",
+      "elapsed_ms": 22.947,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_malformed_neighbor_preserves_valid_seams",
+      "status": "PASS",
+      "elapsed_ms": 48.031,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_single_language_isolated_no_false_crash",
+      "status": "PASS",
+      "elapsed_ms": 25.104,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_deep_hop_chain_depth_25",
+      "status": "PASS",
+      "elapsed_ms": 25.149,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_large_file_handler_budget_lines",
+      "status": "PASS",
+      "elapsed_ms": 24.489,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_min_budget_lines_1",
+      "status": "PASS",
+      "elapsed_ms": 23.553,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_missing_symbol_graceful",
+      "status": "PASS",
+      "elapsed_ms": 23.753,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_tight_budget_lines_10",
+      "status": "PASS",
+      "elapsed_ms": 22.856,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 46.602,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_malformed_file_neighbor_isolation",
+      "status": "PASS",
+      "elapsed_ms": 46.677,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_missing_state_var",
+      "status": "PASS",
+      "elapsed_ms": 24.699,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_nonexistent_repo_filter",
+      "status": "PASS",
+      "elapsed_ms": 24.004,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_wide_fanout_accumulator",
+      "status": "PASS",
+      "elapsed_ms": 22.753,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 46.617,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_incremental_deleted_file_removed_from_counts",
+      "status": "PASS",
+      "elapsed_ms": 98.89,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_leading_space_file_counted",
+      "status": "PASS",
+      "elapsed_ms": 50.375,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_missing_db_path_nonzero_exit",
+      "status": "PASS",
+      "elapsed_ms": 22.568,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_single_large_file_line_count_over_5000",
+      "status": "PASS",
+      "elapsed_ms": 24.789,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 46.155,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_go_map_and_struct_fields",
+      "status": "PASS",
+      "elapsed_ms": 22.669,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_leading_space_solidity_file",
+      "status": "PASS",
+      "elapsed_ms": 22.501,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_missing_contract_name",
+      "status": "PASS",
+      "elapsed_ms": 22.445,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_vyper_nested_hashmap_layout",
+      "status": "PASS",
+      "elapsed_ms": 22.916,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair1_solidity_ts",
+      "status": "PASS",
+      "elapsed_ms": 45.605,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair2_near_aurora_solidity",
+      "status": "PASS",
+      "elapsed_ms": 45.465,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair3_solana_ts_evm",
+      "status": "PASS",
+      "elapsed_ms": 45.455,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair4_move_ts",
+      "status": "PASS",
+      "elapsed_ms": 46.748,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair5_cairo_bridge",
+      "status": "PASS",
+      "elapsed_ms": 47.517,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair6_func_ts",
+      "status": "PASS",
+      "elapsed_ms": 47.921,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair7_go_solidity",
+      "status": "PASS",
+      "elapsed_ms": 46.508,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair8_vyper_ts",
+      "status": "PASS",
+      "elapsed_ms": 44.892,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3QueryCompositionTests.test_compose_all_8_pairs_combined_index_no_cross_contamination",
+      "status": "PASS",
+      "elapsed_ms": 47.044,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3QueryCompositionTests.test_compose_seams_to_callgraph_to_slice",
+      "status": "PASS",
+      "elapsed_ms": 90.398,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3QueryCompositionTests.test_compose_stateflow_to_recovery_independence",
+      "status": "PASS",
+      "elapsed_ms": 46.113,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3QueryCompositionTests.test_compose_storage_to_stateflow_parity",
+      "status": "PASS",
+      "elapsed_ms": 45.935,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_01_aurora_controller_factory",
+      "status": "PASS",
+      "elapsed_ms": 70.347,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_02_aurora_engine_develop",
+      "status": "PASS",
+      "elapsed_ms": 415.776,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_03_aurora_engine_master",
+      "status": "PASS",
+      "elapsed_ms": 346.524,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_04_aurora_eth_connector",
+      "status": "PASS",
+      "elapsed_ms": 46.033,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_05_aurora_forwarder_contracts",
+      "status": "PASS",
+      "elapsed_ms": 66.517,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_06_btc_light_client_contract",
+      "status": "PASS",
+      "elapsed_ms": 87.997,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_07_near_plugins",
+      "status": "PASS",
+      "elapsed_ms": 87.836,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_08_omni_bridge",
+      "status": "PASS",
+      "elapsed_ms": 287.402,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_09_sputnikvm",
+      "status": "PASS",
+      "elapsed_ms": 110.382,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_10_1inch",
+      "status": "PASS",
+      "elapsed_ms": 881.046,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_11_ember",
+      "status": "PASS",
+      "elapsed_ms": 606.437,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_12_navi_fresh_20261021",
+      "status": "PASS",
+      "elapsed_ms": 309.318,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_13_relay_depository",
+      "status": "PASS",
+      "elapsed_ms": 160.934,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_14_relay_docs",
+      "status": "PASS",
+      "elapsed_ms": 71.232,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_15_relay_kit",
+      "status": "PASS",
+      "elapsed_ms": 326.805,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_16_relay_periphery",
+      "status": "PASS",
+      "elapsed_ms": 111.695,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_17_relay_protocol_oracle",
+      "status": "PASS",
+      "elapsed_ms": 309.892,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_18_relay_protocol_sdk",
+      "status": "PASS",
+      "elapsed_ms": 70.55,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_19_relay_settlement",
+      "status": "PASS",
+      "elapsed_ms": 1290.311,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_20_solidity_utils",
+      "status": "PASS",
+      "elapsed_ms": 153.323,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_21_swap_vm",
+      "status": "PASS",
+      "elapsed_ms": 368.68,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_22_v4lend",
+      "status": "PASS",
+      "elapsed_ms": 633.286,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_23_combined_all_22_targets_multi_repo_db",
+      "status": "PASS",
+      "elapsed_ms": 4557.553,
+      "detail": ""
+    },
+    {
+      "id": "test_defensive_e2e.DefensiveVerificationE2ETests.test_def_e2e_check_invariants_on_cross_vm_pairs",
+      "status": "PASS",
+      "elapsed_ms": 134.303,
+      "detail": ""
+    },
+    {
+      "id": "test_defensive_e2e.DefensiveVerificationE2ETests.test_def_e2e_discovered_defensive_claim_specs",
+      "status": "PASS",
+      "elapsed_ms": 4768.229,
+      "detail": ""
+    },
+    {
+      "id": "test_defensive_e2e.DefensiveVerificationE2ETests.test_def_e2e_go_bridge_positive_and_negative_controls",
+      "status": "PASS",
+      "elapsed_ms": 300.902,
+      "detail": ""
+    },
+    {
+      "id": "test_defensive_e2e.DefensiveVerificationE2ETests.test_def_e2e_real_target_ember_invariants_and_claims",
+      "status": "PASS",
+      "elapsed_ms": 226.978,
+      "detail": ""
+    },
+    {
+      "id": "test_defensive_e2e.DefensiveVerificationE2ETests.test_def_e2e_real_target_omni_bridge_invariants_and_claims",
+      "status": "PASS",
+      "elapsed_ms": 357.546,
+      "detail": ""
+    },
+    {
+      "id": "test_defensive_e2e.DefensiveVerificationE2ETests.test_def_e2e_solc_smtchecker_z3_bmc_positive_and_negative",
+      "status": "PASS",
+      "elapsed_ms": 769.095,
+      "detail": ""
+    },
+    {
+      "id": "test_defensive_e2e.DefensiveVerificationE2ETests.test_def_e2e_vyper_vault_positive_and_negative_controls",
+      "status": "PASS",
+      "elapsed_ms": 256.33,
+      "detail": ""
+    }
+  ]
+}

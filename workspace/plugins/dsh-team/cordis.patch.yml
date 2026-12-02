@@ -1,0 +1,20 @@
+# dsh-team bundle patch.
+#
+#   team_register  an arm declares lane + files it owns; two arms may not own one file
+#   team_board     the shared blackboard: append a cursor/thought/discovery/directive, read the tail
+#   team_inbox     a Lead directive queued for one arm, read without a message turn
+#   team_status    one line per arm: lane, covered/total, last cursor, unread directives
+#   team_dispatch  derive the next unit for an idle arm from COVERAGE + IN-SCOPE + the board
+#
+# The filesystem is the bus: every tool writes under <run>/TEAM/ or <run>/BOARD.jsonl, so a
+# reader sees the state without waiting for a turn and nothing depends on a live process.
+#
+# Live injection: with config.run set, an agent/pre-step handler appends the board tail and the
+# unread directives as a trailing message, so an arm sees a peer's discovery one step later with
+# no message turn; the cached prefix is untouched because only the tail changes.
+- insert:
+    - id: team
+      name: 'dsh-team'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT
+        run: ''

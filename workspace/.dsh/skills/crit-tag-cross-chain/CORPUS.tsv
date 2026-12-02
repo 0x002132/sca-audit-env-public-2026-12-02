@@ -1,0 +1,24 @@
+finding_id	language	protocol	tags	title
+181	rust	Attackathon | Movement Labs	Cross Chain,Race Condition	[BC-Critical] Unintended Chain Split in Movement Full Node
+401	solidity	Audit Competition | ENS	Cross Chain	89460 w a critical every ens registration overwrites the previous one s transaction history
+434	unknown	Audit Competition | ENS	Cross Chain	90163 w a critical manager renewal route proves renewability from the normalized name but renews the raw label so a user pays to extend an attacker s registration
+447	typescript	Audit Competition | ENS	Cross Chain	90544 w a critical post confirmation unicode normalization substitutes an attacker owned primary name causing manager to render an attacker controlled optimism recipient&#x20;
+451	solidity	Audit Competition | ENS	Cross Chain	90639 w a critical transfer authorises the raw label moves the normalized label s token
+458	typescript	Audit Competition | ENS	Cross Chain	90725 w a critical encoded labelhash confusion in portal deletion unregisters a different victim owned subname and enables registrar takeover
+465	solidity	Audit Competition | ENS	Cross Chain	90874 w a critical portal authorizes a literal bracket label decoy but changes the resolver of the embedded hash ens name
+509	solidity	Audit Competition | ENS	Cross Chain	91688 w a critical manager authorizes a canonical name victim to write to an attacker owned raw name resolver
+526	typescript	Audit Competition | ENS	Cross Chain	92028 w a critical manager renew signs a transaction for a look alike name while the ui shows the victim s real name
+564	typescript	Audit Competition | ENS	Cross Chain	92565 w a critical the explorer s extend flow renders the raw indexer name on every surface but signs the ensip 15 normalized label so a renewal reached from the address names table pays to exte&#x20;
+565	typescript	Audit Competition | ENS	Cross Chain	92568 w a critical profile editing authorizes the normalized name but encodes the raw route param so a crafted url makes the victim sign a record write to an attacker s node on an attacker s res&#x20;
+566	typescript	Audit Competition | ENS	Cross Chain	92570 w a critical set primary name writes its forward legs against the raw name and signs the reverse leg against the normalized name so one click points the victim s reverse record at a name t&#x20;
+567	typescript	Audit Competition | ENS	Cross Chain	92572 w a critical ensv2 registration applies no ensip 15 normalization at any step so a crafted url prices displays and registers a label the user cannot see and that ens does not consider par&#x20;
+572	solidity	Audit Competition | ENS	Cross Chain	92591 w a critical manager reads the profile with ensip 15 and writes the renewal with tolowercase so a crafted link makes the victim s own profile suppress the third party renewal warning and&#x20;
+600	javascript	Audit Competition | ENS	Cross Chain	92817 w a critical missing label validation in the portal s change resolver flow leads to resolver hijack of a different real ens name
+605	typescript	Audit Competition | ENS	Cross Chain	92850 w a critical two conflicting ens name derivations on the manager s renewal page cause the victim to pay to extend an attacker s registration instead of the name shown on screen
+619	typescript	Audit Competition | ENS	Cross Chain	92963 w a critical cross name profile state makes a description only save set an attacker address on another ens name
+637	javascript	Audit Competition | ENS	Cross Chain	93084 w a critical renewal flow signs a paid transaction against a different ens name than the one it resolves gates and displays
+646	javascript	Audit Competition | ENS	Cross Chain	93118 w a critical missing ensip 15 normalization on the register and renew write paths lets an attacker redirect a victim s renewal payment to a name the attacker owns
+647	javascript	Audit Competition | ENS	Cross Chain	93119 w a critical transfer flow authorizes one ens name and signs transactions for a different one
+659	solidity	Boost | Folks Finance	Cross Chain	Boost _ Folks Finance 33684 - [Smart Contract - Critical] Lack of available liquidity check when sen
+661	javascript	Boost | Folks Finance	Cross Chain	Boost _ Folks Finance 33780 - [Smart Contract - Critical] Zero deposits can be used to artificially
+70998	unknown	Cyfrin Mode Earnm	Cross Chain	Polygon chain reorgs will change mystery box tiers which can be gamed by validators

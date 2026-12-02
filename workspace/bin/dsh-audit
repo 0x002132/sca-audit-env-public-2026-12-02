@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# dsh-audit — boot DeepSeek Harness from the smart-contract audit root.
+#
+# The harness profile ($DSH_HOME/profiles/web) carries the sca-audit MCP
+# server, so the model can map a target, judge a finding and publish the map
+# to Whiteboard from inside dsh. Starting here makes this repository the
+# invoking workspace root.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+DSH_HOME="${DSH_HOME:-$HOME/.dsh}"
+cd "$ROOT"
+
+# Compaction is left at the dsh default (compaction-basic auto=true,
+# tool-result-pruner enabled).  The nested preset rows cannot be addressed from
+# cordis.patch.yml, so they were previously rewritten in place by
+# scripts/patch_dsh_compaction.py; that script is no longer invoked, and the
+# installed presets were restored from presets/*.patch.yml.bak-compaction.
+# To return to manual-only compaction, run that script again (or re-add the call
+# below) and restart dsh-web.
+
+exec dsh web "$@"

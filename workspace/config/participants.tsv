@@ -1,0 +1,10 @@
+# participants.tsv — the three who must be in the room before a claim is a claim
+# Operator 2026-11-25: an audit names (1) the attacker, a user with no role, (2) the other users,
+# doing what the flow documents, and (3) the protocol's own trusted roles, which are honest. A claim
+# whose harm needs (1) to hold a role, (2) to misbehave, or (3) to deviate is not a finding.
+# Read by judge() (plugins/dsh-audit-guard/index.js) against config/role-natures.tsv, and by
+# actor_census (plugins/dsh-blind-guard/index.js). A nature not in role-natures.tsv is a refusal.
+participant	required	nature_rule	may_not_be	controls	harm_test	measured_example
+U1	yes	any-user,user-unprivileged	owner-privilege,admin-trust-role,off-chain-signer,self-only,named-caller,internal	the transactions it sends and the funds it owns	the value or authority delta lands on a party that did not send the attacker's transaction	relay docs: "No admin withdrawal" — a depository has no owner exit, so an owner-shaped attacker is not the threat
+U2	yes	any-user,user-unprivileged	owner-privilege,admin-trust-role,off-chain-signer,self-only,named-caller,internal	the documented flow it is using (deposit, fill, refund, withdraw) and its own funds	U2 loses value or authority while behaving exactly as the program documents	relay docs: "solvers fill orders using their own capital" — a solver filling as documented is U2, not P
+P	no	owner-privilege,admin-trust-role,off-chain-signer,named-caller	any-user,user-unprivileged,self-only,internal	the signed, attested or sequenced state it is trusted for	P behaves as documented and the harm still lands; if P must deviate the row is a centralization note, never a claim	relay docs: "The Oracle is the main trust-bearing component" — an oracle-signer deviation is P, so the claim must survive it

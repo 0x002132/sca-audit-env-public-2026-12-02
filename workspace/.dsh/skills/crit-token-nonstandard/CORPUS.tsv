@@ -1,0 +1,7 @@
+finding_id	language	protocol	tags	title
+257	solidity	Attackathon | Plume Network	Proxy / Upgrade	49863 sc critical dex aggregator erc20 token theft
+573	typescript	Audit Competition | ENS	Weird ERC20	92593 w a critical explorer s extend flow charges the user to renew a stranger s ens name instead of the one shown
+70999	unknown	Cyfrin Mode Earnm	Weird ERC20	Transferring mystery boxes bricks token redemption
+71293	unknown	Cyfrin Zaros	Access Control	Attacker can burn `USDToken` from any user
+71375	unknown	Cyfrin Securitize Vault V1	Liquidation,Proxy / Upgrade,Weird ERC20	Unsafe ERC20 Operations should not be used
+72202	unknown	Cyfrin Atum Tron Contracts	Denial of Service,Unchecked Return Value	`USDT` tokens on TRON used as deposits will be permanently stuck in `Escrow` contract as `Escrow::release, refund` revert due to critical bug inside USDT's `transfer` function

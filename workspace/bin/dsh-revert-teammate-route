@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Revert the Agent Teams per-teammate LLM route patch (spawn_teammate llmProvider/model).
+set -euo pipefail
+D=/usr/local/lib/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai
+for f in dsh-experimental-tool-agent-team dsh-experimental-agent-team; do
+  src="$D/$f/lib/index.js"; bak="$src.orig-teamroute"
+  if [ -f "$bak" ]; then cp "$bak" "$src"; echo "reverted $f"; else echo "no backup for $f, skipped"; fi
+done
+echo "restart the Web UI for the revert to take effect"

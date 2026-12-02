@@ -1,0 +1,28 @@
+id	area	mechanism	status	basis
+M01	economic	Oracle price manipulation		
+M02	economic	Flash-loan capital		
+M03	economic	Rounding direction		
+M04	economic	First depositor / share inflation		
+M05	economic	Share price vs custody		
+M06	economic	Fee-on-transfer token		
+M07	economic	Rebasing token		
+M08	economic	Decimals mismatch		
+M09	technical	Reentrancy		
+M10	technical	Access control		
+M11	technical	Overflow / underflow		
+M12	logic	Invariant violation		
+M13	logic	Frozen funds		
+M14	logic	State update ordering		
+M15	logic	Slippage bound		
+M16	logic	Deadline		
+M17	logic	MEV / sandwich		
+M18	auth	Signature replay		
+M19	auth	Nonce / chain id		
+M20	dos	Unbounded loop		
+M21	liquidation	Stale liquidation incentive		
+M22	liquidation	Bad debt accounting		
+M23	centralization	Admin / rug vector		
+M24	centralization	Upgrade and pause asymmetry		
+M25	integration	External dependency failure		
+M26	authority	Mint / authority scope		
+M27	authority	precondition-vs-lock		

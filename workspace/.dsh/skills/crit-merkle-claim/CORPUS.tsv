@@ -1,0 +1,84 @@
+finding_id	language	protocol	tags	title
+16	solidity	Boost | Alchemix	Governance	30683 - [SC - Critical] User can increase their unclaimed Flux token wi...
+17	solidity	Boost | Alchemix	Governance	30788 - [SC - Critical] User can increase their unclaimed Flux token wi...
+18	unknown	Boost | Alchemix	Governance	30800 - [SC - Critical] Stealing FLUX by claiming then merging position...
+27	solidity	Boost | Alchemix	Governance	30972 - [SC - Critical] Theft of unclaimed yield of the revenue in the ...
+32	solidity	Boost | Alchemix	Governance	31077 - [SC - Critical] RevenueHandler counts unclaimed tokens as new r...
+47	solidity	Boost | Alchemix	Access Control,Governance,Initialization,Proxy / Upgrade	31242 - [SC - Critical] RevenueHandlercheckpoint allows users to claim ...
+50	solidity	Boost | Alchemix	Governance	31263 - [SC - Critical] RevenueHandlercheckpoint counts unclaimed rewar...
+61	solidity	Boost | Alchemix	Governance	31418 - [SC - Critical] the killed gauge collect claim amount
+77	solidity	Boost | Alchemix	Governance	31526 - [SC - Critical] A user is able to claim more bribes than they h...
+275	solidity	Audit Comp | Alchemix V3	Precision Loss	56702 sc critical claimredemption would not return all alasset that is not get converted to myt in some case
+327	solidity	Audit Comp | Alchemix V3	Denial of Service,Liquidation,Precision Loss	58163 sc critical total loss of user funds in claim redemption&#x20;
+385	typescript	Audit Competition | ENS	Access Control	89293 w a critical explorer resolver remove user confirms a full revocation and signs a single resource one leaving the target holding root role set addr&#x20;
+391	solidity	Audit Competition | ENS	Access Control,Cross Chain	89387 w a critical remove user from all roles leaves root resolver authority active enabling ens address redirection
+404	typescript	Audit Competition | ENS	Access Control	89483 w a critical empty resolvednames falls back to root scope so editing one role row signs grantrootroles over every name on the resolver
+409	typescript	Audit Competition | ENS	Access Control	89563 w a critical ens explorer resolver remove user save silently leaves the root all names grant intact so a removed manager keeps write access to every name
+425	javascript	Audit Competition | ENS	Cross Chain	89917 w a critical the app acts on a different ens name than the one it displays and just verified you own an unsolicited airdrop turns get rid of this junk into irreversible loss of a valuab&#x20;
+427	solidity	Audit Competition | ENS	Cross Chain	89952 w a critical an omitted non root role mapping makes edit user roles encode a root scoped grant
+429	typescript	Audit Competition | ENS		89990 w a critical resolver roles page revokes a single name while claiming removal of all roles removed users keep live record write authority on other names and root
+439	typescript	Audit Competition | ENS		90245 w a critical explorer remove user confirms removal from all roles but only revokes the name scope root roles keep resolver wide addr write
+440	typescript	Audit Competition | ENS		90255 w a critical apps portal resolver roles ui remove user revokes only the name scope while confirming removal from all roles the root grant stays active
+443	typescript	Audit Competition | ENS	Access Control,Cross Chain	90363 w a critical editing a fine grained resolver role silently grants root wide authority
+449	unknown	Audit Competition | ENS		90637 w a critical removing a resolver user leaves every root scoped role in place
+454	typescript	Audit Competition | ENS	Access Control	90688 w a critical incomplete role revocation resolver remove user leaves a co manager s global root role in place so a removed user can still set any name s address record and redirect funds
+463	typescript	Audit Competition | ENS	Proxy / Upgrade	90843 w a critical portal turns an unresolved name scoped resolver role into root granting resolver wide control over unrelated names
+467	typescript	Audit Competition | ENS		90894 w a critical apps portal resolver roles ui remove user revokes only the name scope while confirming removal from all roles the root grant stays active
+476	javascript	Audit Competition | ENS	Cross Chain	91062 w a critical scope collapse in the resolver roles editor causes role writes to target the resolver root resource granting authority over every name it serves and making remove user repor&#x20;
+479	typescript	Audit Competition | ENS	Cross Chain	91095 w a critical portal remove user from all roles sends a one name revoke and leaves root resolver authority usable
+499	typescript	Audit Competition | ENS	Cross Chain	91566 w a critical explorer remove user from all roles revokes one name resource and leaves root address authority live
+512	javascript	Audit Competition | ENS	Cross Chain	91722 w a critical choosing a primary name claims the ensip 15 normalized twin of the displayed row handing the victim s on chain identity to whoever owns that twin
+520	typescript	Audit Competition | ENS	Event / Logging	91855 w a critical portal treats an unresolved resolver role scope as root enabling cross name resolution hijacking
+536	typescript	Audit Competition | ENS	Hardcoded Address	92174 w a critical registration and migration grant resolver global not name scoped root roles that detach the resolver never revokes so a name s seller keeps redirecting the buyer s addr 6&#x20;
+552	typescript	Audit Competition | ENS	Governance	92474 w a critical improper resource binding in portal remove user leaves root resolver authority untouched
+563	typescript	Audit Competition | ENS	Cross Chain	92564 w a critical apps portal remove user revokes only the root grant it promised to clear entirely
+575	typescript	Audit Competition | ENS	Access Control	92605 w a critical merged resolver role removal revokes one scope while leaving root record write authority
+577	typescript	Audit Competition | ENS	Access Control,Cross Chain	92622 w a critical an unmappable name scoped resolver role becomes a resolver wide root grant signed by the victim
+584	javascript	Audit Competition | ENS	Access Control	92714 w a critical resolver remove user silently no ops root scoped roles enables persistent ens name resolution hijack
+589	typescript	Audit Competition | ENS	Access Control	92752 w a critical removing a resolver user revokes only one resource and leaves root or other name authority active
+590	typescript	Audit Competition | ENS	Access Control	92753 w a critical incomplete revocation in the resolver user removal flow retains resolver root authority leading to theft of user funds via payment address redirection
+602	unknown	Audit Competition | ENS	Access Control,Cross Chain	92820 w a critical explorer remove user save on a resolver operator revokes a single scope while the row aggregates root and name scopes so root level roles survive a remove this user fr&#x20;
+604	typescript	Audit Competition | ENS	Cross Chain	92842 w a critical a name scoped role grant gives a limited registrar root resolver authority
+618	typescript	Audit Competition | ENS	Access Control,Cross Chain	92955 w a critical scope substitution in the resolver role editor converts an unresolvable name scoped role into a resolver root grant giving unintended global authority over every name on the r&#x20;
+634	typescript	Audit Competition | ENS	Access Control	93073 w a critical explorer remove user on a resolver role holder with root plus named roles only revokes one named scope leaving the root role active
+636	typescript	Audit Competition | ENS	Access Control	93081 w a critical resolver roles sidebar coerces an un invertible resource hash to the empty string which the save path reads as root so an operator scoping a grant to one name silently grants&#x20;
+643	typescript	Audit Competition | ENS	Governance	93112 w a critical unresolved resolver role resource becomes a root grant
+650	javascript	Audit Competition | ENS	Access Control,Cross Chain	93129 w a critical stale role state tied to the row position in the resolver roles sheet quietly adds root role set addr to a grant so ens names resolve to an attacker controlled address
+54569	unknown	HackenProof	Denial of Service	HackenProof — MAJORDD-57
+54573	unknown	HackenProof		HackenProof — VIRS-35
+54576	unknown	HackenProof	Weird ERC20	HackenProof — DEE-68
+54578	unknown	HackenProof	Fee Manipulation	HackenProof — MAJORDD-25
+54579	unknown	HackenProof	Denial of Service,Integer Overflow	HackenProof — MAJORDD-27
+54580	unknown	HackenProof	Denial of Service,Integer Overflow	HackenProof — MAJORDD-28
+54581	unknown	HackenProof		HackenProof — MAJORDD-29
+54582	unknown	HackenProof	Liquidation	HackenProof — STROBEDD-5
+54583	unknown	HackenProof		HackenProof — CODWADDA-10
+54585	unknown	HackenProof	Cross Chain,Integer Overflow,Slippage,Weird ERC20	HackenProof — OVLRSCDD-35
+54589	unknown	HackenProof		HackenProof — MAJORDD-10
+54590	unknown	HackenProof	Denial of Service,Oracle Manipulation	HackenProof — MAJORDD-13
+54591	unknown	HackenProof		HackenProof — MAJORDD-14
+54592	unknown	HackenProof		HackenProof — MAJORDD-7
+54595	unknown	HackenProof	Denial of Service	HackenProof — HESTYDDA-50
+54596	unknown	HackenProof	Front-Running	HackenProof — HESTYDDA-52
+54597	unknown	HackenProof	Denial of Service,Liquidation	HackenProof — KBITDDA-50
+54605	unknown	HackenProof	Denial of Service,Integer Overflow	HackenProof — VCHN2DDD-33
+54606	unknown	HackenProof	Precision Loss	HackenProof — HESTYDDA-30
+54607	unknown	HackenProof	Access Control,Cross Chain,Weird ERC20	HackenProof — OVLRSCDD-220
+54608	unknown	HackenProof		HackenProof — DEXLYNCA-6
+54609	unknown	HackenProof	Cross Chain,Integer Overflow	HackenProof — OVLRSCDD-72
+54611	unknown	HackenProof	Cross Chain,Integer Overflow	HackenProof — OVLRSCDD-24
+54614	unknown	HackenProof	Cross Chain	HackenProof — ZIGCHDD-70
+54619	unknown	HackenProof	Access Control,Cross Chain,Integer Overflow,Proxy / Upgrade,Slippage	HackenProof — OVLRSCDD-133
+54620	unknown	HackenProof	Denial of Service,Integer Overflow	HackenProof — VCHN2DDD-27
+54621	unknown	HackenProof		HackenProof — VCHN2DDD-28
+54628	unknown	HackenProof	Cross Chain,Integer Overflow,Slippage,Weird ERC20	HackenProof — OVLRSCDD-159
+54629	unknown	HackenProof	Cross Chain,Integer Overflow,Slippage	HackenProof — OVLRSCDD-19
+54635	unknown	HackenProof	Fee Manipulation	HackenProof — HESTYDDA-54
+54636	unknown	HackenProof	Denial of Service,Proxy / Upgrade	HackenProof — MAJORDD-66
+54637	unknown	HackenProof	Cross Chain,Initialization,Integer Overflow,Proxy / Upgrade,Slippage	HackenProof — OVLRSCDD-116
+54640	unknown	HackenProof	Cross Chain,Denial of Service,Integer Overflow	HackenProof — OVLRSCDD-100
+54643	unknown	HackenProof	Denial of Service,Integer Overflow	HackenProof — VCHN2DDD-26
+54646	unknown	HackenProof	Cross Chain,Integer Overflow	HackenProof — OVLRSCDD-227
+71267	unknown	Cyfrin Casimir		Function `claimEffectiveBalance()` may consistently revert, making it impossible to complete queue withdrawals
+71535	unknown	Cyfrin One World Project	Governance	`MembershipERC1155` profit tokens can be drained due to missing `lastProfit` synchronization when minting and claiming profit
+72738	unknown	Cyfrin Statusl2	Front-Running,Proxy / Upgrade	User can double claim airdrop

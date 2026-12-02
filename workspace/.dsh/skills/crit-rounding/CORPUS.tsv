@@ -1,0 +1,23 @@
+finding_id	language	protocol	tags	title
+99	unknown	Boost | Shardeum: Core	Precision Loss	33745 - [BC - Critical] A math quirk in Javascript allows anyone to tak...
+260	solidity	Attackathon | Plume Network	Denial of Service,Precision Loss,Weird ERC20	51847 sc critical dos via dust leftover in erc 20 approvals
+289	solidity	Audit Comp | Alchemix V3	Precision Loss	57053 sc critical integer division precision loss in normalizedebttokenstounderlying leads to permanent collateral locking
+308	solidity	Audit Comp | Alchemix V3	Precision Loss	57662 sc critical portion of users alasset amount that staked in transmuter can be lost forever when amount cumulativeearmarked&#x20;
+325	solidity	Audit Comp | Alchemix V3	Precision Loss,Type Casting	58131 sc critical rounding errors in debt to collateral conversions allow attackers to drain protocol assets
+336	solidity	Audit Comp | Alchemix V3	Fee Manipulation,Precision Loss	58323 sc critical the alchemist burn function experiences precision loss resulting in the avoidance of protocol fees
+338	solidity	Audit Comp | Alchemix V3	Denial of Service,Fee Manipulation,Integer Overflow,Liquidation,Precision Loss	58399 sc critical precision loss in baddebtratio calculation causes overpayment and dos
+498	typescript	Audit Competition | ENS	Cross Chain,Precision Loss	91524 w a critical base58 case folding substitutes the solana copy target
+593	unknown	Audit Competition | ENS	Precision Loss	92764 w a critical encoded label recipient names select an attacker owned literal label but query the honest hash only node redirecting portal name transfers
+644	typescript	Audit Competition | ENS	Precision Loss,Type Casting	93115 w a critical manager renew route the victim pays to renew an attacker s name and their own lapses
+54696	unknown	pendle	Precision Loss	Pendle Spearbit Security Review August 2025
+54707	unknown	pendle	Precision Loss	Pendle Spearbit Security Review July 2024
+54756	unknown	timeless	Precision Loss	Timeless Spearbit Security Review
+54777	unknown	balancer	Precision Loss	Balancer Spearbit Security Review September 2024
+70952	unknown	Cyfrin Dexe	Governance,Precision Loss	`TokenSaleProposal::buy` implicitly assumes that buy token has 18 decimals resulting in a potential total loss scenario for Dao Pool
+71295	unknown	Cyfrin Zaros	Precision Loss	`TradingAccount::withdrawMarginUsd` transfers an incorrectly larger amount of margin collateral for tokens with less than 18 decimals
+71356	unknown	Cyfrin Securitize Redemptions	Precision Loss	Wrong decimals in the calculation of liquidity amount during redemption
+71630	unknown	Cyfrin Securitize Redeem Swap Vault Nav	Liquidation,Precision Loss,Proxy / Upgrade	SecuritizeVault's share token is in wrong decimals
+71950	unknown	Cyfrin Remora Pledge	Denial of Service,Integer Overflow,Precision Loss	Distribution of payouts will revert due to overflow when payment is made using a stablecoin with high decimals
+72006	unknown	Cyfrin Suzaku Core	Denial of Service,Precision Loss	Dust limit attack on `forceUpdateNodes` allows DoS of rebalancing and potential vault insolvency
+72208	unknown	Cyfrin Atum Solana	Denial of Service,Precision Loss	Sending dust to `escrow_ata` causes DoS over `release` and `refund` locking the funds
+73170	unknown	Cyfrin Linea Mixed Upgrade	Access Control,Cross Chain,Initialization,Proxy / Upgrade,Storage Collision	After the upgrade permissionless attacker can fully drain the L1 `TokenBridge` of `ERC20` tokens currently valued around $29M USD

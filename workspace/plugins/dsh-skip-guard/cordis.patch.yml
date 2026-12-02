@@ -1,0 +1,11 @@
+# dsh-skip-guard bundle patch.
+#
+# One tool: skip_guard. It answers "what did this round not look at" from the run's
+# own files (IN-SCOPE.txt + COVERAGE.tsv), which is the question a coverage
+# percentage hides: a file with no row, a surface whose claim has no executed
+# evidence, a harm that is a precondition, and a converted row with no control.
+- insert:
+    - id: skip-guard
+      name: 'dsh-skip-guard'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

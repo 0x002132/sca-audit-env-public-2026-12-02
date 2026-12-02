@@ -1,0 +1,23 @@
+id	reason_class	verdict	reason	example
+VR-01	maker-side-composition	Informative	the divergence is treated as a maker-side composition concern... no third-party caller can cause it; a maker who ships the wrong program is only harming their own order	aqua opcode tables
+VR-02	maker-side-configuration	Out of scope	handled as a maker-side configuration requirement rather than a protocol-level bug... only a maker who deviates from the documented pattern is harmed, and only that same maker	ERC721Proxy ignored amount
+VR-03	duplicate-known-issue	Duplicate	this is a known issue... only the first submission is eligible for a reward	ember queue freeze
+VR-04	not-reliable-dos	Informative	does not constitute a reliable denial-of-service or result in permanent fund loss within expected operational bounds	ember queue freeze original
+VR-05	not-applicable-fee-model	Not applicable	platform fee collection creating a disconnect between totalAssets() and the depositor-backed asset base... determined to be not applicable as a vulnerability in this program	ember platform fee
+VR-06	fee-works-as-designed	Informative	the fees do accumulate as designed and the missing extraction path is treated as a defense-in-depth / operational-completeness gap... recoverable by a future upgrade	nado slow-mode fees
+VR-07	operator-misconfiguration	Informative	the affected configuration is an operator misconfiguration or a low-value griefing setup... impact is limited to the pool own deposit capacity rather than loss of already-deposited funds	1inch pool deposit capacity
+VR-08	design-commits-no-coverage	Informative	the design does not commit to per-tx-type dispatch coverage guarantees at the on-chain layer	nado V2 silent consumption
+VR-09	duplicate-anything	Duplicate	duplicate reports are not eligible for payout; only the original reporter receives the reward	all four
+VR-10	victim-is-the-signer	not eligible	the only victim is the party that signed the parameter or invoked the function; consent gate	T-11 T-13 swapvm-T-15
+VR-11	dos-without-fund-loss	not eligible	DoS with no fund loss and no path to fund loss	T-01 T-08 T-09
+VR-12	needs-unusual-precondition	not eligible	does not fire in normal operation / needs a minted token or an unmeasured configuration	T-12 T-14 T-16 T-17
+VR-13	design-intent	park-design-intent	the documented composition is the safe one and the harm requires deviating from it	swapvm T-15
+VR-14	refuted-by-control	refuted	the control removes the harm (the vendor ships the fix or the code refuses the state)	T-10 MX-M13-02 AQ2-05
+VR-15	harm-is-dust	not eligible	the loss is below one base unit per action and the cost to capture it exceeds it	relay M08 fee floor
+VR-16	bridge-and-oracle-configuration	not applicable	no live chain or live fee-bearing currency carries the state in question	T-05 T-06
+VR-17	third-party-delta-not-established	not eligible	the credited party is the caller itself or the sender, so no third-party value moves	T-02 T-03 LOP-06/08
+VR-18	operator-owned-value	not eligible	the loss is protocol-owned revenue or an operator capability, mapped S1/admin-only	T-04 relay admin rows
+VR-19	instance-premise-unproven	not eligible	the claim composes two states that do not coexist in the deployed architecture (a second same-chain deployment, a parallel instance, or a state that never exists at once); the claim must show both live	NADOSC-1588 EIP-712 replay across deployments
+VR-20	trusted-offchain-enforcement	Out of scope	the missing on-chain check is performed by a trusted off-chain component (sequencer, keeper, signing service, ops) that the program keeps outside the in-scope surface; an absent on-chain check is then by design	NADOSC-1271, NADOSC-1343
+VR-21	dedup-by-root-cause	Duplicate	the same root cause re-filed under a different function, token or target; wrapper novelty does not create a new family	NADOSC-1581 a/b, EMBEREVM-420/205/206
+VR-22	trusted-token-authority	Out of scope	the clawback or freeze power comes from a token-level mint/freeze/transfer authority the issuer configures, not from the protocol; the protocol is a victim of that authority, not its source, unless the protocol itself grants it to an untrusted party

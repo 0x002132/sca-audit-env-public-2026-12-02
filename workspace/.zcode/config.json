@@ -1,0 +1,44 @@
+{
+  "hooks": {
+    "enabled": true,
+    "events": {
+      "SessionStart": [
+        {
+          "hooks": [
+            {
+              "type": "process",
+              "command": "node",
+              "args": ["/root/.zcode/sca-audit/hook-session-start.mjs"],
+              "timeoutMs": 15000
+            }
+          ]
+        }
+      ],
+      "PreToolUse": [
+        {
+          "matcher": "Bash|Write|Edit|ApplyPatch|Grep|Glob",
+          "hooks": [
+            {
+              "type": "process",
+              "command": "node",
+              "args": ["/root/.zcode/sca-audit/hook-pre-tool.mjs"],
+              "timeoutMs": 10000
+            }
+          ]
+        }
+      ],
+      "Stop": [
+        {
+          "hooks": [
+            {
+              "type": "process",
+              "command": "node",
+              "args": ["/root/.zcode/sca-audit/hook-stop.mjs"],
+              "timeoutMs": 15000
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

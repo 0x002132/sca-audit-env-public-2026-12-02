@@ -1,0 +1,12 @@
+finding_id	language	protocol	tags	title
+297	solidity	Audit Comp | Belong		57398 sc critical incorrect platform subsidy processing in long payments causing venue payout failures
+393	javascript	Audit Competition | ENS		89398 w a critical missing address record validation in resolveaddressorname causes irreversible ens name transfers to the wrong recipient
+481	solidity	Audit Competition | ENS		91098 w a critical renew page shows the correct name but signs a different one invisible unicode causes wrong recipient renewal
+529	solidity	Audit Competition | ENS	Access Control	92064 w a critical incorrect eac resource scoping in the resolver role editor leads to an unintended global set addr grant
+546	javascript	Audit Competition | ENS	Cross Chain	92411 w a critical incorrect labelhash resolution in portal leads to deletion of other unintended ens subnames and resolving hijacking of unintended&#x20;
+612	typescript	Audit Competition | ENS		92902 w a critical portal treats an empty eth record as a v1 controller resolution and transfers to the wrong recipient
+626	solidity	Audit Competition | ENS		93016 w a critical manager and explorer transact the normalized twin of the displayed ens name so a renewal pays to extend an attacker s registration and a transfer moves the wrong name and th&#x20;
+671	rust	IOP | ThunderNFT	Hardcoded Address	IOP _ ThunderNFT 34630 - [Smart Contract - Critical] Incorrect Token Sale Amount
+680	rust	IOP | ThunderNFT	Hardcoded Address	IOP _ ThunderNFT 34958 - [Smart Contract - Critical] Incorrect Setting of Amount in ExecutionResult
+71257	unknown	Cyfrin Tunnl	Fee Manipulation,Wrong Math	Math error in creator payment calculation
+72207	unknown	Cyfrin Atum Tron Contracts	Denial of Service,Signature Verification	Incorrect description of `depositId` generation in `IEscrow`

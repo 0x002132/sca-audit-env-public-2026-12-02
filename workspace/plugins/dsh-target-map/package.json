@@ -1,0 +1,17 @@
+{
+  "name": "dsh-target-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Map a target the way the loop requires: census every file in every language, group members by layer, count the cross-group relations, and name the files no parser covered. A map that silently drops TypeScript is the same defect as a round that skips a file.",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "keywords": ["dsh", "dsh-plugin", "audit", "map"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+// Placeholders: __TARGET__, __SETUP__, __PROPERTY__
+// Invariant: the sum of what users can withdraw never exceeds what the contract holds.
+contract ValueConservation is __TARGET__ {
+    uint256 public ghost_deposited;
+    uint256 public ghost_withdrawn;
+
+    function invariant_solvent() public view returns (bool) {
+        return _assetsHeld() >= ghost_deposited - ghost_withdrawn;
+    }
+}

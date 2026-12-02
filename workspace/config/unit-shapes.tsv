@@ -1,0 +1,18 @@
+# unit-shapes: a FALSIFIER LIBRARY, not a unit seed.
+# Order of operations is fixed: (1) the site is chosen from the target's own state graph (mismatch rows,
+# state writers, two components that share one state); (2) only then is this library consulted, to ask
+# "which falsifier applies, and has the corpus already explained this site?"; (3) a claim whose root
+# cause matches a family needs a stated root_difference, and claim_judge refuses family: without one.
+# No unit may be selected because a family exists, and the 80% corpus is prior art, never the plan.
+# retrieval = findings_logic find / think_reuse query run AFTER the site is fixed; prior_rows = corpus rows.
+# A unit is selected by the shape that carries band, then mapped onto an in-scope site class.
+# retrieval = findings_logic find query / think_reuse query; prior_rows = critical+high corpus rows in the family.
+family	invariant	row_question	site_class	retrieval	prior_rows
+centralization	every privileged state change has a named minimal role and a bound	which untrusted address can reach this setter through a grant/transfer/public-initializer path, and what value moves when it does	factory, proxy admin, owner-set config, guardian	pause|rescue|set[A-Z]|update[A-Z]|onlyOwner	79
+lock-funds	every deposit path has a reachable withdrawal path	name every function that can empty this state and its exit code; run the documented recovery once and show the trace	withdraw queue, escrow, vesting, reward vault	withdraw|redeem|unstake|locked|cooldown	17
+access-control	a state writer checks the caller it names	compare the check on each entry to the role the docs promise; find the second path to the same state	public helper exposed, internal made external, second entry	onlyRole|requires\(.*sender|external|public	57
+accounting-desync	a cached total equals the real balance after every path	which path moves value without updating the total the other component reads	pool share price, totalAssets, cached reserve, insurance	balanceOf|totalAssets|totalSupply|reserve	28
+per-request-key-collision	each request owns its own accounting slot	can two requests share a key, a batch id or an index so the later one takes the earlier one's funds	withdrawal queue, batch id, nonce, request index	batchId|requestId|nonce|index	1
+reward-accrual	the accumulator is updated before the balance or the weight changes	which write changes weight or stake before the reward index is settled	staking, farm, delegation, gauge	rewardPerShare|accrue|updateReward	53
+transfer-hook-callback	a callback that moves value lands before the accounting is final	is a hook, plugin or receiver callback able to read or write the state mid-update	token plugins, ERC777/1363, SPL transfer hook	hook|callback|onTransferReceived|tokensReceived	1
+slippage-bound	the user-supplied bound is the only bound	which execution path accepts a zero or stale bound and pays the difference to a third party	swap, fill, liquidation, redemption	minAmountOut|amountOutMin|deadline	24

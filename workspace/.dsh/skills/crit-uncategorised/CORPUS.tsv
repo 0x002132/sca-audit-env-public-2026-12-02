@@ -1,0 +1,62 @@
+finding_id	language	protocol	tags	title
+1	unknown	Boost | Puffer Finance		28788 - [SC - Critical] Slash during a withdrawal from EigenLayer will ...
+84	unknown	Boost | Shardeum: Core		32982 - [BC - Critical] Crashing all Validators Vulnerability in eth_g...
+85	unknown	Boost | Shardeum: Core		32993 - [BC - Critical] Crashing Validators by triggering an uncaught e...
+89	unknown	Boost | Shardeum: Core		33277 - [BC - Critical] Validators can be crashed via GET
+113	unknown	Boost | Shardeum: Core		34093 - [BC - Critical] lib-net can be used to force oom reap of shardu...
+114	javascript	Boost | Shardeum: Core		34201 - [BC - Critical] Prototype pollution vulnerability in remove_tim...
+120	unknown	Boost | Shardeum: Core		34484 - [BC - Critical] Tricking legit node to signed maliciously contr...
+121	javascript	Boost | Shardeum: Core		34500 - [BC - Critical] Prototype pollution vulnerability in get_tx_tim...
+133	unknown	Audit Comp | Shardeum: Core II		[BC-Critical] Slash avoidance: Ineffective controls on unstaking allow unstaking before takin
+136	solidity	Audit Comp | Anvil: Letters of Credit		[SC-Critical] attackers can create dynamic loc with any credited amount with very small co...
+187	solidity	Audit Comp | Yeet		[SC-Critical] Vested tokens are counted as accumulated revenue
+199	solidity	Audit Comp | Yeet		[SC-Critical] Unstake amount can be zapped before user withdrawal
+206	solidity	Audit Comp | Yeet		[SC-Critical] Insufficient Token Reservation in `startUnstake` Leads to Permanent Freezing of Vested Funds
+235	unknown	Attackathon | Movement Labs		[BC-Critical] Lack of TCP timeout allows attacker to crash the sequencer via the Light Node Service
+236	unknown	Attackathon | Movement Labs		[BC-Critical] Lack of TCP timeout allows attacker to crash the sequencer via the maptos-opt-executor service
+237	unknown	Attackathon | Movement Labs		[BC-Critical] Excessive TCP timeout allows attacker to crash the sequencer via the indexer service
+238	unknown	Attackathon | Movement Labs		[BC-Critical] Lack of TCP timeout allows attacker to crash the sequencer via the finality viewer service
+243	unknown	Attackathon | Movement Labs		[BC-Critical] Freezing new transaction processing by sending invalid requests to movement DA light node
+253	unknown	IOP | Zano Trade		[W\&A-Critical] Server-Side Request Forgery (SSRF) Vulnerability in Next.js _app.tsx component
+254	unknown	IOP | Zano Trade		[W\&A-Critical] Server-Side Request Forgery (SSRF) in `./src/pages/_app.tsx` via the Host header
+282	solidity	Audit Comp | Belong		56872 sc critical freezing of funds&#x20;
+402	typescript	Audit Competition | ENS		89467 w a critical inconsistent name normalization between the renewal checks and the renewal transaction leads to the user signing a renewal for an attacker controlled name
+408	javascript	Audit Competition | ENS		89548 w a critical registration and renewal use un normalized labels the name the manager shows is not the name it writes on chain
+416	typescript	Audit Competition | ENS		89641 w a critical explorer invents a recipient address and sends the user s ens name to it
+418	solidity	Audit Competition | ENS		89744 w a critical v1 v2 migration unconditionally grants role set resolver on the v2 ethregistry to the name s stale v1 registry controller an attacker settable address the manager never displ&#x20;
+424	typescript	Audit Competition | ENS		89888 w a critical missing ensip 15 normalization in manager registration lets an attacker own the canonical name while a victim buys a hidden lookalike
+436	typescript	Audit Competition | ENS		90190 w a critical manager bulk renewal displays the raw label but renews the normalized one so a user s rent payment extends a name they do not own
+437	javascript	Audit Competition | ENS		90206 w a critical the transfer flow authorises against one ens name and signs the transfer of a different one
+493	typescript	Audit Competition | ENS		91345 w a critical resolveaddressorname treats an unresolved v1 manager as a transfer recipient sending a v2 name nft to an unintended address
+500	solidity	Audit Competition | ENS		91569 w a critical inconsistent ens name normalization displays and copies an attacker controlled address as the victim profile s main receiving address
+531	typescript	Audit Competition | ENS		92111 w a critical portal authorizes a fullwidth raw ensv2 name but transfers the victim s ascii canonical twin nft
+537	javascript	Audit Competition | ENS		92203 w a critical primary name dialog derives the displayed name and the written name from two different expressions so the confirmed operation writes a reverse record for a different ens node&#x20;
+542	typescript	Audit Competition | ENS		92300 w a critical portal lists an attacker owned name under names you own in place of the user s own and transferring it transfers the user s real name instead
+547	unknown	Audit Competition | ENS		92416 w a critical mixed case transfer route sends the lowercase sibling ens nft
+581	typescript	Audit Competition | ENS		92658 w a critical manager migration grants a former v1 controller resolver authority over the buyer s v2 name
+586	solidity	Audit Competition | ENS		92738 w a critical resolver remove user from all roles revokes only one scope leaving global address hijack authority active
+608	typescript	Audit Competition | ENS		92880 w a critical explorer transfers a user s ensv2 name to a separate address the seller selected before the sale
+611	unknown	Audit Competition | ENS		92892 w a critical remove user revokes only ui recognized role bits and can leave official authority active
+615	typescript	Audit Competition | ENS		92944 w a critical recipient resolution returns a different address than every conformant ens client sending an irreversible name transfer to whoever registered a look alike name
+631	typescript	Audit Competition | ENS		93044 w a critical the v1 v2 migration automatically grants role set resolver on the newly migrated v2 name to the legacy v1 registry controller an address that is by construction never the&#x20;
+639	typescript	Audit Competition | ENS		93093 w a critical a pending role grant can be relabelled with a trusted recipient while retaining attacker calldata
+648	javascript	Audit Competition | ENS		93121 w a critical renewal flow signs a paid transaction against a different ens name than the one it resolves gates and displays
+54522	unknown	avara aptos v3.0.2 periphery		Avara Aptos V3.0.2 Periphery Spearbit Security Review
+54532	unknown	lifi		LIFI retainer1 Spearbit Security Review
+54541	unknown	ondo		Ondo Spearbit Security Review May 2025
+54545	unknown	velodrome		Velodrome Spearbit Security Review Nov23
+54551	unknown	zkevm		zkEVM engagement 2 Spearbit 27 March
+54553	unknown	artgobblers		ArtGobblers Spearbit Security Review
+54565	unknown	mangrove		Mangrove
+54662	unknown	report sxt draft		report sxt draft
+54712	unknown	llama		Llama Spearbit Dec Security Review
+54732	unknown	royco		Royco Spearbit Security Review October 2024
+54744	unknown	axiom contracts		Axiom contracts Spearbit Security Review December 2023
+54746	unknown	axiom contracts		Axiom contracts Spearbit Security Review January 2024
+54753	unknown	seaport		Seaport Spearbit Security Review
+54780	unknown	kinetiq		Kinetiq Spearbit Security Review November 2025
+71376	unknown	Cyfrin Securitize Vault V1		Some function names are misleading
+71377	unknown	Cyfrin Securitize Vault V1		Some comments are misleading
+71381	unknown	Cyfrin Earnm Dropbox		Impossible to reveal any drop boxes linked to codes once enough codes have been associated such that `remainingBoxesAmount == 0`
+72224	unknown	Cyfrin Licredity		Swap-and-pop without index fix-up corrupts `Position`’s fungible array
+73172	unknown	Cyfrin Linea Mixed Upgrade		`LineaRollup, LivenessRecovery::renounceRole` prevents liveness recovery operator from renouncing all roles

@@ -1,0 +1,17 @@
+{
+  "name": "dsh-codebook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The code book: index every definition in every language with its label, invariants and known weaknesses, so 'what does this function do' is answered from an artifact instead of recall. Tools: codebook_build, codebook_label, codebook_find, codebook_explain, codebook_stats.",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "keywords": ["dsh", "dsh-plugin", "audit", "codebook", "labels"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

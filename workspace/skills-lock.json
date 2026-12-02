@@ -1,0 +1,293 @@
+{
+  "version": 2,
+  "skills": {
+    "agent-orchestration-multi-agent-optimize": {
+      "source": "sickn33/agentic-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/agent-orchestration-multi-agent-optimize/SKILL.md",
+      "computedHash": "3127fec1f6a0c6b295287e4f49fc61d510278844efa562aa70a4f799b9929c6e"
+    },
+    "agent-reach": {
+      "source": "Panniantong/Agent-Reach",
+      "sourceType": "github",
+      "skillPath": "agent_reach/skill/SKILL.md",
+      "computedHash": ""
+    },
+    "agent-swarm": {
+      "source": "desplega-ai/agent-swarm",
+      "sourceType": "github",
+      "skillPath": "skills/agent-swarm/SKILL.md",
+      "computedHash": "b4b3751edd2a025093aa66ae1393da7fee8a12815fd52e554cac78c3a549410b"
+    },
+    "agent-swarm-deployer": {
+      "source": "OneWave-AI/claude-skills",
+      "sourceType": "github",
+      "skillPath": "agent-swarm-deployer/SKILL.md",
+      "computedHash": "b6787133399ca17429ebaf8942148d63a64bce10e3a4d1dbc04e0df3cec063b8"
+    },
+    "ai-first-engineering": {
+      "source": "affaan-m/ECC",
+      "sourceType": "github",
+      "skillPath": "skills/ai-first-engineering/SKILL.md",
+      "computedHash": "7bb14406b85ef595d2984798b931a7d98d45fe494d81a6b2d288ebc5fb5bcfe6"
+    },
+    "ai-prompt-engineering-safety-review": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "skillPath": "skills/ai-prompt-engineering-safety-review/SKILL.md",
+      "computedHash": "ddd4b034c77151f5e470bb97a492564efbc2e19d01410afe3ac599f7c1c35a19"
+    },
+    "ai-research-explore": {
+      "source": "lllllllama/RigorPilot-Skills",
+      "sourceType": "github",
+      "skillPath": "skills/ai-research-explore/SKILL.md",
+      "computedHash": "e6ceb60ef42257f9b0c7c91e63e20173bf0fb6cf133df13dbe8e308911183e0e"
+    },
+    "audit-context-building": {
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/audit-context-building/skills/audit-context-building/SKILL.md",
+      "computedHash": "69aff40ecdbfcd0f03f231f9c68c9657512aa911752e68a83d2d912815cf47b6"
+    },
+    "context-engineering": {
+      "source": "rohitg00/pro-workflow",
+      "sourceType": "github",
+      "skillPath": "skills/context-engineering/SKILL.md",
+      "computedHash": "f8ab125858f0f235c5ca902ba25475f00c815d9fbb8bbf110d59d56639c11b25"
+    },
+    "crewai-multi-agent": {
+      "source": "Orchestra-Research/AI-Research-SKILLs",
+      "sourceType": "github",
+      "skillPath": "14-agents/crewai/SKILL.md",
+      "computedHash": "b286b183e3ece9009b9bf7b6b23e1bb7895d81f18fabc59f5d1a508f9f9ba39b"
+    },
+    "cvss-scoring": {
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/cvss-scoring/skills/cvss-scoring/SKILL.md",
+      "computedHash": "a78d83cb5a6e4eec8d4a3956e161f6472088c72d3355c7e227311b91d238e7a1"
+    },
+    "dataset-curation": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "skillPath": "plugins/llm-finetuning/skills/dataset-curation/SKILL.md",
+      "computedHash": "ef6ce66a0a0cf8e0c4370845d09633fbdcc78719e47df206f5d800fc46576bf3"
+    },
+    "deep-agents-memory": {
+      "source": "langchain-ai/langchain-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/deep-agents-memory/SKILL.md",
+      "computedHash": "d44c10509847f0bdeb740c2c2f15dff80899fe8321639f8515b2987d852ab6e6"
+    },
+    "dev-environment-bootstrapper": {
+      "source": "patricio0312rev/skills",
+      "sourceType": "github",
+      "skillPath": "foundation/dev-environment-bootstrapper/SKILL.md",
+      "computedHash": "1d496f1f50b0b5ece569d9419cf78945056d28bb32ce020d95177e2e99be967d"
+    },
+    "differential-review": {
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/differential-review/skills/differential-review/SKILL.md",
+      "computedHash": "41b93cf300a463adf697abb9467fc281fd0b6cdadee1092db8f11619e9be4362"
+    },
+    "eval-engineering": {
+      "source": "langchain-ai/langchain-skills",
+      "sourceType": "github",
+      "skillPath": "config/skills/eval-engineering/SKILL.md",
+      "computedHash": "83d26ffe9c5b97012d10ece8cb3923b47daa8957dd4e8a684966689f7b18bd63"
+    },
+    "evaluation-methodology": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "skillPath": "plugins/plugin-eval/skills/evaluation-methodology/SKILL.md",
+      "computedHash": "828390e9a618e66bce9b7369ece5012f000cd689f95e2cf471d841ae1c02d12e"
+    },
+    "fine-tuning-expert": {
+      "source": "Jeffallan/claude-skills",
+      "sourceType": "github",
+      "skillPath": "skills/fine-tuning-expert/SKILL.md",
+      "computedHash": "a5efa53a510fd61cbc1e800d99c4d2e96b4faeb3c4d529b9d914a91daeb49dc1"
+    },
+    "finetuning-method-selection": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "skillPath": "plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md",
+      "computedHash": "e6b683f11978405bd4db8a5b3e221e774251033c6bb5c2fbc49e92d5efa68265"
+    },
+    "firecrawl-deep-research": {
+      "source": "firecrawl/firecrawl-workflows",
+      "sourceType": "github",
+      "skillPath": "skills/firecrawl-deep-research/SKILL.md",
+      "computedHash": "094ba24fe4daa88875c5190470c267d6f47e381d5b34efbbb256e078ed263697"
+    },
+    "firecrawl-research-papers": {
+      "source": "firecrawl/firecrawl-workflows",
+      "sourceType": "github",
+      "skillPath": "skills/firecrawl-research-papers/SKILL.md",
+      "computedHash": "8000e72e2a48370ff3f40384da92f30f0c09d5c19c07ce54f3973cbf5936abb1"
+    },
+    "fizz": {
+      "source": "pashov/skills",
+      "sourceType": "github",
+      "skillPath": "fizz/SKILL.md",
+      "computedHash": "447bf6151d8482d133eaa72b55bb439b558a71a38b065d80d3f750375ac9be52"
+    },
+    "fp-check": {
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/fp-check/skills/fp-check/SKILL.md",
+      "computedHash": "364313e5f7c4ae2c1116f5934bb9722ccfa45afc008a7824c24d8820f09f37c0"
+    },
+    "generate-synthetic-data": {
+      "source": "hamelsmu/evals-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generate-synthetic-data/SKILL.md",
+      "computedHash": "dcf0738ea03b6628790ee12743b1695156ca525d46afa65a1681f31a88c486fa"
+    },
+    "gguf-quantization": {
+      "source": "Orchestra-Research/AI-Research-SKILLs",
+      "sourceType": "github",
+      "skillPath": "10-optimization/gguf/SKILL.md",
+      "computedHash": "4d4f672128f50f9c144fc0759d99074cf4d482b7c7d459f705dbb6a82b87f072"
+    },
+    "huggingface-llm-trainer": {
+      "source": "huggingface/skills",
+      "sourceType": "github",
+      "skillPath": "skills/huggingface-llm-trainer/SKILL.md",
+      "computedHash": "9bdab2e64df146fd9bc3f173a88699fa414f45f82fc91f663574f5865eaf8676"
+    },
+    "knowledge-distillation": {
+      "source": "firecrawl/AI-research-SKILLs",
+      "sourceType": "github",
+      "skillPath": "19-emerging-techniques/knowledge-distillation/SKILL.md",
+      "computedHash": "e8e4696dd367f90eb6c74606446e5f5da53b94d06cb96d09258a3eeac7d32579"
+    },
+    "llm-evaluation": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "skillPath": "plugins/llm-application-dev/skills/llm-evaluation/SKILL.md",
+      "computedHash": "3986d5cdb5f5e240b16555d5d94c7759f741432b3c0595c0833a3c4ba31613dc"
+    },
+    "llm-prompt-injection": {
+      "source": "yaklang/hack-skills",
+      "sourceType": "github",
+      "skillPath": "skills/llm-prompt-injection/SKILL.md",
+      "computedHash": "dabe1ad869894a5fa4c231a2a1eee632796783377a3f33bf50fe837f7db610f8"
+    },
+    "mcp-builder": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/mcp-builder/SKILL.md",
+      "computedHash": "5a699fa929d99d7e6b1ebe10f13bf960d9ad452b70bd0733efd5d1de9524e285"
+    },
+    "moe-training": {
+      "source": "firecrawl/AI-research-SKILLs",
+      "sourceType": "github",
+      "skillPath": "19-emerging-techniques/moe-training/SKILL.md",
+      "computedHash": "6ae6520188b63219e176a3cfac85eae3ae81f2e5e5f5755a50d4aea5a1b47f7d"
+    },
+    "multi-agent-orchestration": {
+      "source": "qodex-ai/ai-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/multi-agent-orchestration/SKILL.md",
+      "computedHash": "f8c7a7fd08636dd0b996f473c4b6184a4a9ee8c6740cefeda47bc6ae9d34d41c"
+    },
+    "multi-agent-patterns": {
+      "source": "NeoLabHQ/context-engineering-kit",
+      "sourceType": "github",
+      "skillPath": "skills/multi-agent-patterns/SKILL.md",
+      "computedHash": "264c005bb065273de96bd674987d1681a4428b584dccab55c9b6cd89db493669"
+    },
+    "peft-fine-tuning": {
+      "source": "Orchestra-Research/AI-Research-SKILLs",
+      "sourceType": "github",
+      "skillPath": "03-fine-tuning/peft/SKILL.md",
+      "computedHash": "cb087874390aca5f4993b874fe301702cdce9f15db3d43586ae3ff001424111b"
+    },
+    "prompt-engineering-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "skillPath": "plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
+      "computedHash": "19df76da97709cf86875b769626a5c178ce20f9cc9e5e3bf96821518a736b38c"
+    },
+    "prompt-jailbreak": {
+      "source": "wgpsec/AboutSecurity",
+      "sourceType": "github",
+      "skillPath": "skills/ai-security/prompt-jailbreak/SKILL.md",
+      "computedHash": "1990ffd4793dfb9b3eaa9ef56b2b1913184bbde47b2c5a42004b4f9d0f1d1d85"
+    },
+    "property-based-testing": {
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/property-based-testing/skills/property-based-testing/SKILL.md",
+      "computedHash": "1fadba845ba4a8f8916bb58f5b61dda6142780851ffb6a5a5ff82574b7798bfa"
+    },
+    "proxy-upgrade-safety": {
+      "source": "quillai-network/quillshield_skills",
+      "sourceType": "github",
+      "skillPath": "plugins/proxy-upgrade-safety/skills/proxy-upgrade-safety/SKILL.md",
+      "computedHash": "232e51d3e6aed0b56812c652535f55f07895b9b67700ed776e633119f0113b7a"
+    },
+    "research": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/research/SKILL.md",
+      "computedHash": "7662666af51f8b1672ed7d88360d4b82656da21bb7b11c49e956eeb3036b85d5"
+    },
+    "skill-creator": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc"
+    },
+    "solidity": {
+      "source": "Cyfrin/solskill",
+      "sourceType": "github",
+      "skillPath": "skills/solidity/SKILL.md",
+      "computedHash": "da2360e49b6eab9f5400bb40100d99d36bb49821c5c67f6c21c44be907e6c96d"
+    },
+    "solidity-auditor": {
+      "source": "pashov/skills",
+      "sourceType": "github",
+      "skillPath": "solidity-auditor/SKILL.md",
+      "computedHash": "93432fbebf2cb3b362ede8770fd58dda4eb8f5428c111f97627634d868b55163"
+    },
+    "subagents-orchestration-guide": {
+      "source": "shinpr/claude-code-workflows",
+      "sourceType": "github",
+      "skillPath": "skills/subagents-orchestration-guide/SKILL.md",
+      "computedHash": "1c3facdc063bc4afdb333b11cd3d21aa3aff99b6b0f9ed526ef7deb2c8cce871"
+    },
+    "trl-training": {
+      "source": "huggingface/skills",
+      "sourceType": "github",
+      "skillPath": "skills/trl-training/SKILL.md",
+      "computedHash": "b58fa35f7631e6355fe0b53e0df638372aa0e8fce8dcd68f70e6bece2c89475b"
+    },
+    "upgrade-solidity-contracts": {
+      "source": "OpenZeppelin/openzeppelin-skills",
+      "sourceType": "github",
+      "skillPath": "skills/upgrade-solidity-contracts/SKILL.md",
+      "computedHash": "d3874ddd1a9f74fa0749eb43f0a8aa3cd6b7b0ca89ebec96f71878ad403b6189"
+    },
+    "variant-analysis": {
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/variant-analysis/skills/variant-analysis/SKILL.md",
+      "computedHash": "3ec9c49ed7d71c732de360696f76a26252143077b293c063532de579c6a47e95"
+    },
+    "verl-rl-training": {
+      "source": "Orchestra-Research/AI-Research-SKILLs",
+      "sourceType": "github",
+      "skillPath": "06-post-training/verl/SKILL.md",
+      "computedHash": "0c287dcf953e5edc4acdc0da37d4b6acc73abea968705fb1437c60213ec625bf"
+    },
+    "x-ray": {
+      "source": "pashov/skills",
+      "sourceType": "github",
+      "skillPath": "x-ray/SKILL.md",
+      "computedHash": "4bbb88afbeddb8c751563681e5a0a0f53711164cac63028c92ff9e1680f3ac92"
+    }
+  }
+}

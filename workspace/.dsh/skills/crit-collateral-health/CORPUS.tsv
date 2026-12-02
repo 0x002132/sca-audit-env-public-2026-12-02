@@ -1,0 +1,22 @@
+finding_id	language	protocol	tags	title
+12	solidity	Boost | Alchemix	Governance,Initialization,Proxy / Upgrade	30651 - [SC - Critical] Insolvency in RevenueHandlersol because unclaim...
+135	solidity	Audit Comp | Anvil		[SC-Critical] Time Based Collateral Pool Users can release more than their due share of the p
+137	solidity	Audit Comp | Anvil: Letters of Credit	Liquidation	[SC-Critical] LoC: The creator can withdraw the entire collateral of a Dynamic LoC making it
+138	solidity	Audit Comp | Anvil: Letters of Credit		[SC-Critical] critical creators can modifyloccollateral of dynamic loc to release ....
+141	solidity	IOP | Fluid Protocol	Denial of Service	[SC-Critical] Permanent dead Lock in internal_redeem_collateral_from_trove
+143	rust	IOP | Fluid Protocol	Reentrancy	[SC-Critical] `trove-manager-contract.redeem_collateral_from_trove` can be locked forever
+182	solidity	Audit Comp | Yeet	Access Control,Denial of Service	[SC-Critical] StakeV2: Inconsistencies in totalSupply computation, can lead to protocol insolvency
+184	solidity	Audit Comp | Yeet		[SC-Critical] StakeV2 Contract Insolvency Issue
+201	solidity	Audit Comp | Yeet	Denial of Service	[SC-Critical] Reducing `totalSupply` in `startUnstake` leads to protocol insolvency
+216	solidity	Audit Comp | Yeet	Denial of Service	[SC-Critical] Incorrect handling of total staked funds will lead to protocol insolvency
+218	solidity	Audit Comp | Yeet		[SC-Critical] Miscalculated Balances Lead to Protocol Insolvency
+249	solidity	IOP | Term Structure Institutional		[SC-Critical] addCollateral causes double economic loss through premature asset transfer and inflated settlement requirements
+271	solidity	Audit Comp | Alchemix V3	Governance,Liquidation	56491 sc critical user collateral loss triggered by setminimumcollateralization update
+286	solidity	Audit Comp | Alchemix V3	Fee Manipulation	56965 sc critical alchemistv3 handling of added transmuter coverage includes an error that enables an attacker to cause protocol insolvency
+290	solidity	Audit Comp | Alchemix V3	Precision Loss	57066 sc critical a malicious actor can keep calling poke at every block to prevent collateral earmarking exposing transmuter users to delayed redemptions and loss of funds
+330	solidity	Audit Comp | Alchemix V3	Liquidation	58276 sc critical uncapped feeinyield in resolverepaymentfee allows for collateral theft from other depositors
+341	solidity	Audit Comp | Alchemix V3		58447 sc critical unfair collateral loss through socialized redemption costs
+352	javascript	Audit Comp | Alchemix V3	Fee Manipulation	58689 sc critical incorrect deduction logic in alchemistv3 redeem may lead to insufficient contract collateral
+354	solidity	Audit Comp | Alchemix V3	Liquidation	58757 sc critical forgotten cover in earmark causes systematic over earmarking and temporary freezing of user collateral
+655	solidity	Boost | Folks Finance	Oracle Manipulation	Boost _ Folks Finance 33269 - [Smart Contract - Critical] Logic flaw in UserLoanincreaseCollateral l
+663	solidity	Boost | Folks Finance	Liquidation,Precision Loss	Boost _ Folks Finance 33978 - [Smart Contract - Critical] Attacker can Inflate effectiveCollateralVa

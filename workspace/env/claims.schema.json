@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "env/claims.schema.json",
+  "title": "Environment claims document",
+  "type": "object",
+  "required": ["schema", "decision", "claims"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "envclaims/1"},
+    "decision": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["accept", "repair", "abstain"]},
+        "reason": {"type": "string"},
+        "repairs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["claim_id", "action", "before_sha256", "after_sha256"],
+            "additionalProperties": false,
+            "properties": {
+              "claim_id": {"type": "string", "minLength": 1},
+              "action": {
+                "enum": [
+                  "ref_added",
+                  "ref_removed",
+                  "ref_replaced",
+                  "strength_downgraded",
+                  "assertion_added",
+                  "assertion_fixed",
+                  "text_narrowed",
+                  "claim_removed",
+                  "other"
+                ]
+              },
+              "before_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+              "after_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+            }
+          }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim_id", "text", "refs"],
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {"type": "string", "minLength": 1},
+          "text": {"type": "string", "minLength": 1},
+          "strength": {"enum": ["measured", "demonstrated", "bounded", "inferred"]},
+          "refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "assertion": {
+            "type": "object",
+            "required": ["path", "line", "quote"],
+            "additionalProperties": false,
+            "properties": {
+              "path": {"type": "string", "minLength": 1},
+              "line": {"type": "integer", "minimum": 1},
+              "quote": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      }
+    }
+  }
+}

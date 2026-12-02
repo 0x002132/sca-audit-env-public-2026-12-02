@@ -1,0 +1,91 @@
+{
+  "stats": {
+    "files_indexed": 36,
+    "total_lines": 4800,
+    "languages": {"func": 4, "typescript": 20, "solidity": 12},
+    "symbols": 210,
+    "edges": 410,
+    "seams": 4
+  },
+  "slices": {
+    "relay_escrow::process_transfer": {
+      "symbol": "relay_escrow::process_transfer",
+      "file": "packages/ton-vm/contracts/relay_escrow.fc",
+      "line": 162,
+      "end_line": 222,
+      "language": "func",
+      "visibility": "internal_public",
+      "definition": "() process_transfer(slice in_msg_body) impure inline { ... if (currency_type == CURRENCY_TON) { throw_if(error::insufficient_funds, amount > my_balance); ... } else { send_jetton(..., gas_amount); } }",
+      "callers": [{"symbol": "relay_escrow::recv_internal", "file": "packages/ton-vm/contracts/relay_escrow.fc", "line": 286}],
+      "callees": [{"symbol": "relay_escrow::send_jetton", "file": "packages/ton-vm/contracts/relay_escrow.fc", "line": 207}],
+      "state_reads": ["ton_balance", "nonce"],
+      "state_writes": ["nonce", "jetton_gas_reserved"],
+      "guards": ["check_transfer_signature", "expiry_check", "sequential_nonce"],
+      "seams": [{"producer": "RelayEscrow.ts::createSigningMessage", "consumer": "relay_escrow::check_transfer_signature", "file": "packages/ton-vm/contracts/relay_escrow.fc", "line": 95}],
+      "unresolved_edges": 0,
+      "truncated": false
+    },
+    "RelayDepository.execute": {
+      "symbol": "RelayDepository.execute",
+      "file": "packages/ethereum-vm/src/RelayDepository.sol",
+      "line": 155,
+      "end_line": 181,
+      "language": "solidity",
+      "visibility": "external",
+      "guards": ["isValidSignatureNow", "callRequests_replay_check", "insufficient_funds_gas_check"],
+      "unresolved_edges": 0,
+      "truncated": false
+    }
+  },
+  "callgraph": {
+    "symbol": "relay_escrow::process_transfer",
+    "entrypoints": [
+      {"symbol": "relay_escrow::recv_internal", "file": "packages/ton-vm/contracts/relay_escrow.fc", "line": 256, "visibility": "external", "guards": []}
+    ],
+    "callers": [{"symbol": "relay_escrow::recv_internal", "file": "packages/ton-vm/contracts/relay_escrow.fc", "line": 286}],
+    "callees": [{"symbol": "relay_escrow::send_jetton", "file": "packages/ton-vm/contracts/relay_escrow.fc", "line": 207}],
+    "nodes": ["relay_escrow::recv_internal", "relay_escrow::process_transfer"],
+    "edges": [["relay_escrow::recv_internal", "relay_escrow::process_transfer"]],
+    "unresolved_edges": 0
+  },
+  "stateflow": {
+    "state_vars": [{"name": "ton_balance"}, {"name": "jetton_gas_reserved"}],
+    "writers": [
+      {"symbol": "relay_escrow::process_transfer", "file": "packages/ton-vm/contracts/relay_escrow.fc", "line": 207, "writes": ["nonce", "jetton_gas_reserved"], "guards": ["check_transfer_signature"]}
+    ],
+    "transitions": [],
+    "unguarded_paths": [],
+    "readers": [{"symbol": "RelayEscrow.ts::createSigningMessage", "file": "packages/ton-vm/wrappers/RelayEscrow.ts", "line": 189}]
+  },
+  "storage": {
+    "contracts": ["relay_escrow"],
+    "slots": [{"contract": "relay_escrow", "name": "c4_data", "type": "cell(owner,allocator,nonce,chain_id)"}],
+    "collisions": []
+  },
+  "seams": {
+    "seams": [
+      {
+        "producer": "RelayEscrow.ts::createSigningMessage",
+        "consumer": "relay_escrow::check_transfer_signature",
+        "file": "packages/ton-vm/contracts/relay_escrow.fc",
+        "line": 95,
+        "producer_params": ["bytes11", "address", "int32", "uint64", "uint32", "uint8", "cell", "cell"],
+        "consumer_params": ["bytes11", "address", "int32", "uint64", "uint32", "uint8", "cell", "cell"]
+      }
+    ],
+    "mismatches": [
+      {
+        "symbol": "relay_escrow::process_transfer",
+        "file": "packages/ton-vm/contracts/relay_escrow.fc",
+        "line": 206,
+        "severity": "LOW",
+        "message": "CURRENCY_JETTON branch omits my_balance >= gas_amount check enforced in CURRENCY_TON sibling (:203)."
+      }
+    ]
+  },
+  "recovery": {
+    "symbol": "relay_escrow::process_transfer",
+    "recovery_paths": [],
+    "independent_paths": []
+  }
+}

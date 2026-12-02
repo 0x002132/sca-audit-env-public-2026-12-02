@@ -1,0 +1,26 @@
+{
+  "max_id": 73863,
+  "pages": 739,
+  "critical": 1043,
+  "high": 10602,
+  "rows": 11645,
+  "chars": 75221628,
+  "tokens_est": 23506759,
+  "avg_chars": 6459.6,
+  "windows_1_05m": 22.39,
+  "truncated_bodies": 0,
+  "languages": {
+    "Solidity": 6405,
+    "unknown": 3557,
+    "Rust": 579,
+    "JavaScript": 207,
+    "TypeScript": 203,
+    "JavaScript,Solidity": 181,
+    "Go": 120,
+    "Solidity,TypeScript": 111,
+    "Python": 46,
+    "JavaScript,TypeScript": 39,
+    "Python,Solidity": 32,
+    "Cairo": 21
+  }
+}

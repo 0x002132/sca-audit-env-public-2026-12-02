@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the accrued yield	a depositor whose position is priced from the observation	no actor may move value into or out of the observation between its refresh and its settle	the accrual is paid to a party who placed value only inside the observation window
+the rate clock	any caller around the refresh boundary	the settle must read one consistent observation across the whole settlement	a split observation pays accrual computed from a state that never held

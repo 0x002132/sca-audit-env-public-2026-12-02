@@ -1,0 +1,9 @@
+/root/.gemini/antigravity/scratch/aurora-audit/aurora-controller-factory
+/root/.gemini/antigravity/scratch/aurora-audit/aurora-engine-develop
+/root/.gemini/antigravity/scratch/aurora-audit/aurora-engine-master
+/root/.gemini/antigravity/scratch/aurora-audit/aurora-eth-connector
+/root/.gemini/antigravity/scratch/aurora-audit/aurora-forwarder-contracts
+/root/.gemini/antigravity/scratch/aurora-audit/btc-light-client-contract
+/root/.gemini/antigravity/scratch/aurora-audit/near-plugins
+/root/.gemini/antigravity/scratch/aurora-audit/omni-bridge
+/root/.gemini/antigravity/scratch/aurora-audit/sputnikvm

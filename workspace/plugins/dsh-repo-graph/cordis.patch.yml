@@ -1,0 +1,16 @@
+# dsh-repo-graph bundle patch.
+#
+#   repo_graph    discover the repositories under a target root, extract the cross-repository
+#                 edges (manifest dependency, path dependency, import, package-name reference)
+#                 with file:line evidence, cluster them, split every cluster into file groups,
+#                 and write REPO-GRAPH.{json,tsv} + GROUPS.tsv + REPO-GROUPS.md
+#   group_status  groups, order, covered/uncovered against a ledger
+#   group_next    the next uncovered group in cluster order, with the files an arm owns
+#
+# The direction: repos first, then clusters by coupling, then file groups, then one arm per group,
+# then a loop driven by group_next. Deterministic: no model, no network, no corpus.
+- insert:
+    - id: repo-graph
+      name: 'dsh-repo-graph'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

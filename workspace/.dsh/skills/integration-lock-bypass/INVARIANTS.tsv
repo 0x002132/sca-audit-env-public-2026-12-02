@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the locked state	the user whose protection the lock promises	every path reaching the locked state must pass the same control	the lock reads one path while the value leaves through the other
+the control's scope	the integrator wiring two systems together	a limit of zero must mean blocked, not unlimited	a zero limit with a non-zero window is silently unlimited (corpus 49804)

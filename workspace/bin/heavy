@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# heavy -- jalankan komando berat di dalam audit.slice, bukan di init.scope.
+# Tujuan: kalau solc/analyzer kehabisan RAM, hanya isi slice ini yang di-OOM-kill,
+# bukan seluruh VM WSL (penyebab sesi opencode putus pada 2026-11-01).
+# Pakai: bin/heavy solc --optimize --bin contracts/X.sol
+set -euo pipefail
+if [ "$#" -eq 0 ]; then
+  echo "usage: heavy <command> [args...]" >&2
+  exit 2
+fi
+exec systemd-run --quiet --scope --slice=audit.slice -- "$@"

@@ -1,0 +1,67 @@
+finding_id	language	protocol	tags	impact	title
+2185	solidity	Rocket Pool	EOA-1-tx-origin-auth	HIGH	tx.origin in RocketStorage authentication may be an attack vector
+14354	solidity	Mass	EOA-1-tx-origin-auth	MEDIUM	Use of tx.origin for access controls
+15993	solidity	Olas	EOA-1-tx-origin-auth	MEDIUM	[M-19] The `refundAccount` is erroneously set to `msg.sender` instead of `tx.origin` when `refundAccount` specified as `address(0)`
+21446	solidity	Powerloom L2	EOA-1-tx-origin-auth	MEDIUM	Usage of `tx.origin` for Access Control Is Unsafe Due to Phishing Risk
+69288	solidity	Olas	EOA-1-tx-origin-auth	MEDIUM	The `refundAccount` is erroneously set to `msg.sender` instead of `tx.origin` when `refundAccount` specified as `address(0)
+35859	solidity	Gro Protocol	EOA-1-tx-origin-auth	LOW	[L-10] The use of tx.origin for smart contract safe list is risky and not generic
+36156	solidity	Gro Protocol	EOA-1-tx-origin-auth	LOW	[L-17] Use of tx.origin for authentication
+38480	solidity	Folks Finance X-Chain	EOA-1-tx-origin-auth	LOW	Usage of tx.origin
+38699	solidity	Watches	EOA-1-tx-origin-auth	LOW	Incorrect Tx.Origin Usage
+38808	solidity	ETH Sign Vesting V2	EOA-1-tx-origin-auth	LOW	Usage Of Tx.Origin
+40504	solidity	Proof of Play / Pirate Nation	EOA-1-tx-origin-auth	LOW	DANGEROUS USAGE OF TX.ORIGIN
+47055	solidity	Doomsday: Settlers of the Wasteland	EOA-1-tx-origin-auth	LOW	Use of `tx.origin`
+55102	solidity	Gro Protocol	EOA-1-tx-origin-auth	LOW	The use of `tx.origin` for smart contract safe list is risky and not generic
+55109	solidity	Gro Protocol	EOA-1-tx-origin-auth	LOW	Use of `tx.origin` for authentication
+62181	solidity	Canto Identity Subprotocols contest	EOA-1-tx-origin-auth	LOW	Use of Insecure Function `tx.origin
+63304	solidity	BASE	EOA-1-tx-origin-auth	LOW	Avoid using tx.origin
+53901	solidity	Attackathon | Ethereum Protocol	EOA-1-tx-origin-auth	INSIGHT	[BC-Insight] `tx.origin` Usage in Group Management Contract Allows Phishing Attack for Unauthorized Actions
+16602	solidity	Ironblocks Onchain Firewall Audit	EOA-2-eoa-only-gate	MEDIUM	OnlyEOAPolicy Allows Non-Consumer-Specific Contract Accounts
+23279	solidity	Blueberry	EOA-2-eoa-only-gate	MEDIUM	M-15: onlyEOAEx modifier that ensures call is from EOA might not hold true in the future
+42239	go	OP Labs	EOA-2-eoa-only-gate	LOW	EOA.isSenderEOA() does not check the caller 's code size 
+46920	solidity	$BOBA Teleportation and Token as a Fee	EOA-2-eoa-only-gate	LOW	EOA-only Checks Can Be Bypassed
+64475	solidity	Lens Protocol V2	EOA-2-eoa-only-gate	LOW	Possible to craft a contract that could pass the ``onlyEOA`` modifier check even though it is not an ``EOA
+54066	unknown	Audit Comp | Flare | FAssets	EOA-2-eoa-only-gate	INSIGHT	[SC-Insight] EOA only on smart contract chains bypassed on ETH
+8021	unknown	Umami	EOA-3-code-length-gate	HIGH	`isContract` implementation in ContractWhitelist.sol can be bypassed.
+10855	solidity	Rocket Pool Atlas (v1.2)	EOA-3-code-length-gate	MEDIUM	RocketNodeDistributor - Missing extcodesize check in dynamic proxy  Won't Fix
+12066	solidity	JPEG'd	EOA-3-code-length-gate	MEDIUM	[M-09] The noContract modifier does not work as expected.
+17904	solidity	Stakehouse Protocol	EOA-3-code-length-gate	MEDIUM	[M-17] `Address.isContract()` is not a reliable way of checking if the input is an EOA
+19690	solidity	Genesis	EOA-3-code-length-gate	MEDIUM	ISCONTRACT MODIFIER CAN BE BYPASSED THROUGH CONSTRUCTOR
+21119	solidity	FactcheckDotFun	EOA-3-code-length-gate	MEDIUM	[M-01] SignatureVerification BrokenUnderEIP-7702DuetoRelianceonisContractLogic
+56872	solidity	JPEG'd contest	EOA-3-code-length-gate	MEDIUM	The noContract modifier does not work as expected.
+60164	unknown	LSD Network - Stakehouse contest	EOA-3-code-length-gate	MEDIUM	Address.isContract()` is not a reliable way of checking if the input is an EOA
+26282	solidity	Yield V2	EOA-3-code-length-gate	LOW	isContract may behave unexpectedly
+26693	solidity	Frax Finance	EOA-3-code-length-gate	LOW	isContract() may behave unexpectedly
+26736	solidity	LooksRare	EOA-3-code-length-gate	LOW	isContract may behave unexpectedly
+28891	solidity	Foundation	EOA-3-code-length-gate	LOW	[11] `address.isContract` check
+30434	solidity	Venus Protocol	EOA-3-code-length-gate	LOW	[07] Missing zero/isContract checks in important functions
+32999	solidity	Planar Finance	EOA-3-code-length-gate	LOW	Lack of `accountHash` check in `isContract` function
+35894	solidity	FactoryDAO	EOA-3-code-length-gate	LOW	[L-05] Replace inline assembly with `account.code.length`
+42764	solidity	Aave	EOA-3-code-length-gate	LOW	Ineffective!isContract() Check
+47816	solidity	Aragon DAO Gov Plugin	EOA-3-code-length-gate	LOW	isContract and _supportsErc20 checks can produce false positives
+57252	solidity	FactoryDAO contest	EOA-3-code-length-gate	LOW	Replace inline assembly with `account.code.length
+61073	solidity	Canto Identity Protocol contest	EOA-3-code-length-gate	LOW	Consider `isContract` checks in constructors
+64452	solidity	Lens Protocol V2	EOA-3-code-length-gate	LOW	isContract() can be bypassed
+7053	solidity	Entangle Trillion	EOA-4-eoa-admin	HIGH	Vulnerability in Compounder Contract Allowing Compromised EOA to Trigger Self-Destruction
+15299	solidity	Olympus DAO	EOA-4-eoa-admin	MEDIUM	[M-32] Admin cannot be changed to EOA after deployment
+33607	solidity	Honeyjar	EOA-4-eoa-admin	LOW	[L-11] EOA owner can change LZ settings in the `HoneyJar.sol`
+37908	unknown	Hydration	EOA-4-eoa-admin	LOW	Protocol is EOA controlled 
+46623	solidity	Alchemy Light Account	EOA-4-eoa-admin	LOW	Potential Security Implication of Indefinite Validity for EOA Owner-Signed User Operations
+8784	unknown	Monad	EOA-5-eip7702	HIGH	CREATE/CREATE2 is not disabled during a delegated EOA call allowing delegated EOA transactions
+9021	unknown	Monad	EOA-5-eip7702	HIGH	[H-02] Attacker can send malicious EIP-7702 transactions that cause rounds to time out and halt the chain
+9023	unknown	Monad	EOA-5-eip7702	HIGH	[H-04] EIP-7702 order dependent delegated-status mismatch enables persistent free chain DoS
+70399	rust	Monad	EOA-5-eip7702	HIGH	Attacker can send malicious EIP-7702 transactions that cause rounds to time out and halt the chain
+70401	rust	Monad	EOA-5-eip7702	HIGH	EIP-7702 order dependent delegated-status mismatch enables persistent free chain DoS
+21327	solidity	Across Protocol OFT Integration Differential Audit	EOA-5-eip7702	MEDIUM	EIP-7702 EOA Accounts' Treatment Could Result in Reentrancy
+36532	unknown	Sonic Opera Native Token Bridge Audit	EOA-5-eip7702	LOW	Potential Impact of EIP-7702 on EOA Assumption
+42238	solidity	OP Labs	EOA-5-eip7702	LOW	ETH transfers with RECEIVE_DEFAULT_GAS_LIMIT for EOAs is no longer safe after EIP-7702 
+48928	unknown	Boundary	EOA-5-eip7702	LOW	ERC-7702 Benefactors Are Not Supported by Signature Verification Logic
+49713	solidity	RegnumAurum_2025-06-26	EOA-5-eip7702	LOW	[L-30] Incorrect contract detection risks fund loss Post-EIP-7702
+22708	solidity	Sequence	EOA-6-erc4337	MEDIUM	[M-02] Static signatures bound to caller revert under ERC-4337, causing DoS
+22850	solidity	Biconomy	EOA-6-erc4337	MEDIUM	[M-02] Non-compliance with EIP-4337
+60982	solidity	Biconomy - Smart Contract Wallet contest	EOA-6-erc4337	MEDIUM	Non-compliance with EIP-4337
+70445	solidity	Sequence	EOA-6-erc4337	MEDIUM	Static signatures bound to caller revert under ERC-4337, causing DoS
+33661	solidity	Biconomy: Nexus	EOA-6-erc4337	LOW	`Nexus.validateUserOp()` violates the EIP-4337 specification
+42905	solidity	Biconomy	EOA-6-erc4337	LOW	gasleft() should be avoided during ERC-4337 validation stage 
+44641	solidity	Evo Soulboundtoken	EOA-6-erc4337	LOW	`_verifySignature` is not compatible with smart contract wallets or other smart accounts
+46013	solidity	Mezo Portal	EOA-6-erc4337	LOW	Potential Incompatibility with ERC-4337

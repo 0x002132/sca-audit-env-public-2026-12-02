@@ -1,0 +1,4 @@
+asset	actor	invariant	harm
+the reward accumulator	any staker whose balance changes	every path that changes a staked balance must settle the accumulator before the balance moves	the later staker draws rewards accrued by an earlier staker, or the earlier staker loses accrual already earned
+the reward stream	any staker who claims	a claim debits exactly the amount the accumulator credited, and cannot be paid twice	the same entitlement is paid twice and the stream is drained ahead of other stakers
+the stream funding	any party who starts or stops a stream	a rollover can never create reward that no balance backs and a stopped stream must leave no entitlement that no balance backs	reward is minted from a stream that ended, or a claim is priced from zero backing

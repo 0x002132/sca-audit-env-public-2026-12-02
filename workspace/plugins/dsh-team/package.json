@@ -1,0 +1,17 @@
+{
+  "name": "dsh-team",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Team-side surface for a blind audit run: a shared append-only blackboard, per-arm lane registration with disjoint ownership, an inbox a Lead can steer without a message turn, and a dispatcher that derives the next unit from the run's own ledger instead of from file order.",
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "keywords": ["dsh", "dsh-plugin", "audit", "team", "blackboard"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

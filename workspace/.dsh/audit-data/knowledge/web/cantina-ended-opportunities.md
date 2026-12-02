@@ -1,0 +1,8 @@
+<!-- web3-forge provenance
+url: https://cantina.xyz/opportunities/ended
+ fetched: 2026-11-05T19:35:11.340Z
+ sha256: 19fe3c669ed73395c0133e5afbf25e8d4e86c342396385f0a10a2212152f2d82
+ chars: 1520/1520
+-->
+
+Opportunities | Cantina Opportunities Leaderboard Discover Cantina Log in Sign up Opportunities Take part in the industry&#x27;s biggest security events. Payouts available $58.9M Total paid out $56.8M Vulnerabilities found 8,260 Researchers 24,966 All 52 Bounties 51 Competitions 1 Ended 144 Filters eigenlayer-contracts Eigenlayer $2,500,000 in USDC Competition Completed Ended on 28 Mar 2025 uniswap-v4 Uniswap Labs $2,350,000 in USDC Competition Completed Ended on 1 Oct 2024 High Signal. Comprehensive bug coverage. The most innovative and familiar platform for competitive code review. Reduces the friction from discovery to submission, from judging to payout. Book a competition PumpSwap pump.fun $2,010,000 in USDC Private Competition Completed Ended on 4 Apr 2025 lodestar Ethereum Foundation $2,000,000 in USDC Competition Completed Ended on 27 Mar 2025 nimbus-eth2 Ethereum Foundation $2,000,000 in USDC Competition Completed Ended on 27 Mar 2025 teku Ethereum Foundation $2,000,000 in USDC Competition Completed Ended on 27 Mar 2025 lighthouse Ethereum Foundation $2,000,000 in USDC Competition Completed Ended on 27 Mar 2025 reth Ethereum Foundation $2,000,000 in USDC Competition Completed Ended on 27 Mar 2025 prysm Ethereum Foundation $2,000,000 in USDC Competition Completed Ended on 27 Mar 2025 erigon Ethereum Foundation $2,000,000 in USDC Competition Completed Ended on 27 Mar 2025 © 2026 Cantina. All rights reserved. Terms of Use Privacy Policy Contact Form Support Security Contact Status X Discord

@@ -1,0 +1,33 @@
+term	total	critical	mechanism	state
+chain id	8533	504	M19	covered
+initialization	12237	456		gap
+mint	10128	357	M26	covered
+access control	2924	232		gap
+integration	3786	223		gap
+signature	4388	221		gap
+fee-on-transfer	4115	180	M15	covered
+liquidation	8469	176	M11	covered
+transfer hook	949	154		gap
+upgrade	4635	152	M22	covered
+rounding	3609	146	M07	covered
+invariant	1948	139		gap
+frozen funds	663	136		gap
+decimals	4372	134		gap
+permit	1573	97	M18	covered
+overflow	3387	83		gap
+replay	816	60		gap
+slippage	1884	52	M03	covered
+deadline	1642	49	M02	covered
+share inflation	711	48	M04	covered
+first depositor	672	48	M05	covered
+reentrancy	1688	35		gap
+oracle manipulation	804	30		gap
+delegatecall	843	29		gap
+accrual	523	29	M14	covered
+bad debt	801	28	M10	covered
+unbounded loop	443	26		gap
+rebasing	721	20		gap
+mev	561	20		gap
+flash loan	757	17		gap
+erc777	287	5		gap
+rug pull	139	5		gap

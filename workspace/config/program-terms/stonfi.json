@@ -1,0 +1,27 @@
+{
+  "program": "ston-fi",
+  "display_name": "STON.fi DEX v2.2.0 (TON)",
+  "source": "unsettled: the HackenProof program page for STON.fi is a client-rendered SPA and returned no scope or tier text from this host (see audits/stonfi-v220-verify-20261130/ROUND-CLOSE.md gap 2). This file exists so findings route to .dsh/findings/ston-fi/ and so every banding attempt fails closed instead of using an invented matrix. Fill matrix, rounding and out_of_scope from a quoted page before any of them is used for banding.",
+  "currency": "USD",
+  "rounding": {},
+  "severity": {},
+  "likelihood": {},
+  "matrix": {},
+  "modifiers": [],
+  "classification_rules": [
+    "the venue's own tiers apply, not another venue's",
+    "this file carries no tiers until the program page is quoted"
+  ],
+  "freeze_likelihood_drop": 1,
+  "not_eligible": [],
+  "poc_required": {
+    "Critical": true,
+    "High": true
+  },
+  "out_of_scope_components": [
+    "unsettled: quote the program's out-of-scope list before relying on it"
+  ],
+  "edge_cases": [
+    "bands in audits/stonfi-v220-verify-20261130/ are technical assessments, not venue terms"
+  ]
+}

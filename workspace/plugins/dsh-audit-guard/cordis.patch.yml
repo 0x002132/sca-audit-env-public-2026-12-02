@@ -1,0 +1,20 @@
+# dsh-audit-guard bundle patch.
+#
+#   severity_guard  refuse a CRITICAL/HIGH claim whose harm is a precondition, a revert,
+#                   or lacks asset / actor / permissionless path / mechanism / evidence
+#   skill_factory   compose the per-target skill plan (SKILLS.md) from the audited
+#                   environment, and list which generator owns which skill family
+#   env_prune       stack_doctor report, or --prune of the regenerable allowlist only;
+#                   nothing under audits/ targets/ .state/ .dsh/audit-data/ is touched
+#   claim_judge     one ordered verdict before a claim is filed: unit_gate -> novelty ->
+#                   prior claims -> poc_lint -> magnitude -> severity -> provenance
+#   axiom_report    the target's own conservation / coupling / lifecycle / interleaving
+#                   axioms from the map (zero corpus: an axiom is a test obligation)
+#   prose_guard     the assistant's own prose, not just files (hedge words -> unknown:)
+#   db_independence how much of the audit still needs the corpus database
+- insert:
+    - id: audit-guard
+      name: 'dsh-audit-guard'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT
+        python: /usr/bin/python3

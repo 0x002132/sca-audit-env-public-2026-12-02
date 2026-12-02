@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the settled state	the counterparty whose leg depends on the settlement	a settlement must verify its dependent step's completion before declaring done	one side settles a void while the entry records success and the dependent side's value is gone
+the verification	the settle caller	the settle must carry the proof of the dependent step (a hash, a signature, a completed-state read)	a settle without proof finalizes whatever the caller claims

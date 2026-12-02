@@ -1,0 +1,1199 @@
+{
+  "tiers": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "mode": "live",
+  "ase_bin": "/root/.gemini/antigravity/scratch/all-seeing-eyes/bin/ase",
+  "defensive_dir": "/root/.gemini/antigravity/scratch/all-seeing-eyes/defensive",
+  "total_run": 125,
+  "passed": 96,
+  "failed": 19,
+  "errors": 0,
+  "skipped": 10,
+  "wall_ms": 13348.892,
+  "success": false,
+  "tier4_metrics": [
+    {
+      "repo": "aurora-controller-factory",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-controller-factory",
+      "files": 16,
+      "total_lines": 2244,
+      "languages": {
+        "rust": 16
+      },
+      "symbols": 89,
+      "edges": 781,
+      "seams": 0,
+      "cold_ms": 11,
+      "runner_wall_ms": 23.029,
+      "peak_rss_kb": 14140,
+      "status": "PASS"
+    },
+    {
+      "repo": "aurora-engine-develop",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-engine-develop",
+      "files": 239,
+      "total_lines": 54935,
+      "languages": {
+        "javascript": 4,
+        "rust": 208,
+        "shell": 5,
+        "solidity": 22
+      },
+      "symbols": 3846,
+      "edges": 15997,
+      "seams": 0,
+      "cold_ms": 251,
+      "runner_wall_ms": 263.117,
+      "peak_rss_kb": 69248,
+      "status": "FAIL",
+      "failure": "0 not greater than 0 : aurora-engine-develop: expected non-empty cross-VM/cross-file seams"
+    },
+    {
+      "repo": "aurora-engine-master",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-engine-master",
+      "files": 239,
+      "total_lines": 54935,
+      "languages": {
+        "javascript": 4,
+        "rust": 208,
+        "shell": 5,
+        "solidity": 22
+      },
+      "symbols": 3846,
+      "edges": 15995,
+      "seams": 0,
+      "cold_ms": 266,
+      "runner_wall_ms": 280.062,
+      "peak_rss_kb": 56500,
+      "status": "FAIL",
+      "failure": "0 not greater than 0 : aurora-engine-master: expected non-empty cross-VM/cross-file seams"
+    },
+    {
+      "repo": "aurora-eth-connector",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-eth-connector",
+      "files": 11,
+      "total_lines": 2680,
+      "languages": {
+        "rust": 11
+      },
+      "symbols": 214,
+      "edges": 865,
+      "seams": 0,
+      "cold_ms": 14,
+      "runner_wall_ms": 23.623,
+      "peak_rss_kb": 14572,
+      "status": "PASS"
+    },
+    {
+      "repo": "aurora-forwarder-contracts",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-forwarder-contracts",
+      "files": 25,
+      "total_lines": 2895,
+      "languages": {
+        "rust": 25
+      },
+      "symbols": 312,
+      "edges": 1031,
+      "seams": 0,
+      "cold_ms": 18,
+      "runner_wall_ms": 22.324,
+      "peak_rss_kb": 15424,
+      "status": "PASS"
+    },
+    {
+      "repo": "btc-light-client-contract",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/btc-light-client-contract",
+      "files": 29,
+      "total_lines": 9155,
+      "languages": {
+        "python": 1,
+        "rust": 27,
+        "shell": 1
+      },
+      "symbols": 452,
+      "edges": 2338,
+      "seams": 0,
+      "cold_ms": 37,
+      "runner_wall_ms": 44.115,
+      "peak_rss_kb": 23428,
+      "status": "PASS"
+    },
+    {
+      "repo": "near-plugins",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/near-plugins",
+      "files": 35,
+      "total_lines": 8865,
+      "languages": {
+        "rust": 35
+      },
+      "symbols": 469,
+      "edges": 2791,
+      "seams": 0,
+      "cold_ms": 35,
+      "runner_wall_ms": 44.309,
+      "peak_rss_kb": 18096,
+      "status": "PASS"
+    },
+    {
+      "repo": "omni-bridge",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/omni-bridge",
+      "files": 179,
+      "total_lines": 43664,
+      "languages": {
+        "cairo": 7,
+        "json_abi": 1,
+        "move": 7,
+        "python": 3,
+        "rust": 131,
+        "shell": 2,
+        "solidity": 18,
+        "typescript": 10
+      },
+      "symbols": 2454,
+      "edges": 11868,
+      "seams": 31,
+      "cold_ms": 203,
+      "runner_wall_ms": 217.621,
+      "peak_rss_kb": 32676,
+      "status": "PASS"
+    },
+    {
+      "repo": "sputnikvm",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/sputnikvm",
+      "files": 71,
+      "total_lines": 20483,
+      "languages": {
+        "rust": 71
+      },
+      "symbols": 1220,
+      "edges": 3217,
+      "seams": 0,
+      "cold_ms": 71,
+      "runner_wall_ms": 87.521,
+      "peak_rss_kb": 19724,
+      "status": "PASS"
+    },
+    {
+      "repo": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch",
+      "files": 508,
+      "total_lines": 141638,
+      "languages": {
+        "javascript": 71,
+        "json_abi": 162,
+        "python": 1,
+        "rust": 52,
+        "solidity": 203,
+        "typescript": 19
+      },
+      "symbols": 6794,
+      "edges": 28158,
+      "seams": 330,
+      "cold_ms": 674,
+      "runner_wall_ms": 694.5,
+      "peak_rss_kb": 64484,
+      "status": "PASS"
+    },
+    {
+      "repo": "ember",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/ember",
+      "files": 146,
+      "total_lines": 51655,
+      "languages": {
+        "javascript": 1,
+        "shell": 3,
+        "solidity": 41,
+        "typescript": 101
+      },
+      "symbols": 1350,
+      "edges": 12399,
+      "seams": 19,
+      "cold_ms": 352,
+      "runner_wall_ms": 384.584,
+      "peak_rss_kb": 33380,
+      "status": "PASS"
+    },
+    {
+      "repo": "navi-fresh-20261021",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/navi-fresh-20261021",
+      "files": 133,
+      "total_lines": 42543,
+      "languages": {
+        "move": 114,
+        "shell": 2,
+        "typescript": 17
+      },
+      "symbols": 2419,
+      "edges": 13223,
+      "seams": 0,
+      "cold_ms": 303,
+      "runner_wall_ms": 319.796,
+      "peak_rss_kb": 38828,
+      "status": "FAIL",
+      "failure": "0 not greater than 0 : navi-fresh-20261021: expected non-empty cross-VM/cross-file seams"
+    },
+    {
+      "repo": "relay-depository",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-depository",
+      "files": 27,
+      "total_lines": 9995,
+      "languages": {
+        "func": 2,
+        "javascript": 2,
+        "move": 1,
+        "rust": 2,
+        "shell": 2,
+        "solidity": 9,
+        "typescript": 9
+      },
+      "symbols": 280,
+      "edges": 1165,
+      "seams": 9,
+      "cold_ms": 41,
+      "runner_wall_ms": 68.883,
+      "peak_rss_kb": 16476,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-docs",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-docs",
+      "files": 6,
+      "total_lines": 1625,
+      "languages": {
+        "javascript": 6
+      },
+      "symbols": 28,
+      "edges": 167,
+      "seams": 0,
+      "cold_ms": 17,
+      "runner_wall_ms": 24.608,
+      "peak_rss_kb": 12476,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-kit",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-kit",
+      "files": 344,
+      "total_lines": 56384,
+      "languages": {
+        "javascript": 10,
+        "typescript": 334
+      },
+      "symbols": 25,
+      "edges": 42,
+      "seams": 0,
+      "cold_ms": 183,
+      "runner_wall_ms": 202.976,
+      "peak_rss_kb": 16852,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-periphery",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-periphery",
+      "files": 44,
+      "total_lines": 7095,
+      "languages": {
+        "shell": 6,
+        "solidity": 38
+      },
+      "symbols": 559,
+      "edges": 1910,
+      "seams": 0,
+      "cold_ms": 46,
+      "runner_wall_ms": 66.026,
+      "peak_rss_kb": 18100,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-protocol-oracle",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-protocol-oracle",
+      "files": 114,
+      "total_lines": 43046,
+      "languages": {
+        "javascript": 2,
+        "shell": 2,
+        "typescript": 110
+      },
+      "symbols": 460,
+      "edges": 2810,
+      "seams": 0,
+      "cold_ms": 133,
+      "runner_wall_ms": 153.337,
+      "peak_rss_kb": 20280,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-protocol-sdk",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-protocol-sdk",
+      "files": 18,
+      "total_lines": 3539,
+      "languages": {
+        "typescript": 18
+      },
+      "symbols": 34,
+      "edges": 378,
+      "seams": 0,
+      "cold_ms": 12,
+      "runner_wall_ms": 23.829,
+      "peak_rss_kb": 14188,
+      "status": "PASS"
+    },
+    {
+      "repo": "relay-settlement",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-settlement",
+      "files": 851,
+      "total_lines": 184234,
+      "languages": {
+        "javascript": 15,
+        "json_abi": 81,
+        "rust": 13,
+        "shell": 10,
+        "solidity": 306,
+        "sql": 5,
+        "typescript": 421
+      },
+      "symbols": 8886,
+      "edges": 44714,
+      "seams": 1209,
+      "cold_ms": 933,
+      "runner_wall_ms": 948.176,
+      "peak_rss_kb": 100608,
+      "status": "PASS"
+    },
+    {
+      "repo": "solidity-utils",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/solidity-utils",
+      "files": 125,
+      "total_lines": 13110,
+      "languages": {
+        "javascript": 3,
+        "solidity": 76,
+        "typescript": 46
+      },
+      "symbols": 885,
+      "edges": 2455,
+      "seams": 0,
+      "cold_ms": 69,
+      "runner_wall_ms": 87.971,
+      "peak_rss_kb": 17520,
+      "status": "FAIL",
+      "failure": "0 not greater than 0 : solidity-utils: expected non-empty cross-VM/cross-file seams"
+    },
+    {
+      "repo": "swap-vm",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/swap-vm",
+      "files": 163,
+      "total_lines": 34399,
+      "languages": {
+        "solidity": 163
+      },
+      "symbols": 2293,
+      "edges": 14511,
+      "seams": 0,
+      "cold_ms": 292,
+      "runner_wall_ms": 308.948,
+      "peak_rss_kb": 40392,
+      "status": "PASS"
+    },
+    {
+      "repo": "v4lend",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/v4lend",
+      "files": 148,
+      "total_lines": 60784,
+      "languages": {
+        "shell": 4,
+        "solidity": 144
+      },
+      "symbols": 3790,
+      "edges": 28919,
+      "seams": 0,
+      "cold_ms": 483,
+      "runner_wall_ms": 494.812,
+      "peak_rss_kb": 68368,
+      "status": "PASS"
+    },
+    {
+      "repo": "__combined_22_targets__",
+      "path": "/tmp/t4_combined_w5jl4km4/all_22_roots.txt",
+      "files": 3471,
+      "total_lines": 849903,
+      "languages": {
+        "cairo": 7,
+        "func": 2,
+        "javascript": 118,
+        "json_abi": 244,
+        "move": 122,
+        "python": 5,
+        "rust": 799,
+        "shell": 42,
+        "solidity": 1042,
+        "sql": 5,
+        "typescript": 1085
+      },
+      "symbols": 40705,
+      "edges": 205734,
+      "seams": 1583,
+      "cold_ms": 4143,
+      "runner_wall_ms": 4164.902,
+      "peak_rss_kb": 339776,
+      "status": "PASS"
+    }
+  ],
+  "followup_metrics": {},
+  "tests": [
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_both_vyper_deposit",
+      "status": "FAIL",
+      "elapsed_ms": 48.417,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier1_features.py\", line 109, in test_f_cli_2_callgraph_both_vyper_deposit\n    self.assertTrue(contains_token(res.data, \"_preview_shares\"))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n"
+    },
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_callees_go_deposit",
+      "status": "PASS",
+      "elapsed_ms": 46.695,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_callers_go_submit_bridge",
+      "status": "PASS",
+      "elapsed_ms": 23.815,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_depth_multihop_vyper",
+      "status": "FAIL",
+      "elapsed_ms": 24.385,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier1_features.py\", line 114, in test_f_cli_2_callgraph_depth_multihop_vyper\n    self.assertTrue(contains_token(res.data, \"_burn_shares\"))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n"
+    },
+    {
+      "id": "tier1_features.Tier1CallgraphTests.test_f_cli_2_callgraph_solidity_release_with_proof",
+      "status": "PASS",
+      "elapsed_ms": 46.967,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_check_invariants_go_vyper_fixture",
+      "status": "SKIP",
+      "elapsed_ms": 0.147,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_verify_claim_negative_control_falsified",
+      "status": "SKIP",
+      "elapsed_ms": 0.025,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_verify_claim_positive_control_pass",
+      "status": "SKIP",
+      "elapsed_ms": 0.009,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_zero_weaponized_payloads_check_invariants",
+      "status": "SKIP",
+      "elapsed_ms": 0.019,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier1_features.Tier1DefensiveTests.test_f_def_1_zero_weaponized_payloads_verify_claim",
+      "status": "SKIP",
+      "elapsed_ms": 0.02,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_cross_vm_pairs_cold",
+      "status": "PASS",
+      "elapsed_ms": 23.721,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_go_bridge_cold",
+      "status": "PASS",
+      "elapsed_ms": 24.078,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_vyper_vault_cold",
+      "status": "PASS",
+      "elapsed_ms": 25.497,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_with_roots_file_manifest",
+      "status": "PASS",
+      "elapsed_ms": 27.134,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1IndexTests.test_f_cli_1_index_with_workers_and_incremental_noop",
+      "status": "PASS",
+      "elapsed_ms": 51.643,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_global_enumeration",
+      "status": "PASS",
+      "elapsed_ms": 26.872,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_go_emergency_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 23.238,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_solidity_emergency_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 23.779,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_symbol_scoped_pause_vs_drain",
+      "status": "PASS",
+      "elapsed_ms": 23.483,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1RecoveryTests.test_f_cli_7_recovery_vyper_emergency_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 22.478,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_go_to_solidity",
+      "status": "FAIL",
+      "elapsed_ms": 24.002,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier1_features.py\", line 242, in test_f_cli_6_seams_go_to_solidity\n    self.assertTrue(contains_any_token(res.data, [\"bridgeDeposit\", \"submitToSolidityBridge\", \"MessageRelayed\"]))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n"
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_near_to_aurora",
+      "status": "FAIL",
+      "elapsed_ms": 45.625,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier1_features.py\", line 261, in test_f_cli_6_seams_near_to_aurora\n    self.assertTrue(contains_any_token(res.data, [\"receive_from_near\", \"receiveFromNear\", \"ft_on_transfer\"]))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n"
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_nonempty_fields_structure",
+      "status": "PASS",
+      "elapsed_ms": 46.701,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_solidity_to_ts",
+      "status": "PASS",
+      "elapsed_ms": 46.241,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SeamsTests.test_f_cli_6_seams_vyper_to_ts",
+      "status": "PASS",
+      "elapsed_ms": 24.564,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_budget_lines_and_depth",
+      "status": "PASS",
+      "elapsed_ms": 24.288,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_go_process_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 22.764,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_solidity_bridge_deposit",
+      "status": "PASS",
+      "elapsed_ms": 22.745,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_vyper_deposit_guards_and_state",
+      "status": "PASS",
+      "elapsed_ms": 24.174,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1SliceTests.test_f_cli_3_slice_vyper_emergency_withdraw_recovery",
+      "status": "PASS",
+      "elapsed_ms": 23.02,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_by_repo_filter",
+      "status": "PASS",
+      "elapsed_ms": 46.009,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_go_paused_lifecycle",
+      "status": "PASS",
+      "elapsed_ms": 22.753,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_go_total_locked",
+      "status": "PASS",
+      "elapsed_ms": 23.078,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_vyper_balances_writers",
+      "status": "PASS",
+      "elapsed_ms": 23.875,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StateflowTests.test_f_cli_4_stateflow_vyper_total_assets",
+      "status": "PASS",
+      "elapsed_ms": 22.561,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_db_metrics_and_completeness",
+      "status": "PASS",
+      "elapsed_ms": 23.114,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_go_bridge_counts",
+      "status": "PASS",
+      "elapsed_ms": 23.45,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_matches_index_summary",
+      "status": "PASS",
+      "elapsed_ms": 45.819,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_polyglot_language_breakdown",
+      "status": "PASS",
+      "elapsed_ms": 23.615,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StatsTests.test_f_cli_8_stats_vyper_vault_counts",
+      "status": "PASS",
+      "elapsed_ms": 22.789,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_all_contracts_summary",
+      "status": "PASS",
+      "elapsed_ms": 23.105,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_cairo_storage_struct",
+      "status": "PASS",
+      "elapsed_ms": 46.429,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_go_vault_state_struct",
+      "status": "PASS",
+      "elapsed_ms": 23.574,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_solidity_bridge_vault_slots",
+      "status": "PASS",
+      "elapsed_ms": 23.285,
+      "detail": ""
+    },
+    {
+      "id": "tier1_features.Tier1StorageTests.test_f_cli_5_storage_vyper_vault_hashmap_and_fields",
+      "status": "PASS",
+      "elapsed_ms": 22.919,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_deep_chain_over_20_hops",
+      "status": "PASS",
+      "elapsed_ms": 46.801,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_depth_one_boundary",
+      "status": "PASS",
+      "elapsed_ms": 22.49,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_empty_db_query",
+      "status": "PASS",
+      "elapsed_ms": 46.387,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_missing_symbol_graceful",
+      "status": "PASS",
+      "elapsed_ms": 23.097,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2CallgraphBoundaries.test_bva_callgraph_wide_fanout_over_8_callees",
+      "status": "PASS",
+      "elapsed_ms": 48.77,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_adversarial_special_chars_in_claim_description",
+      "status": "SKIP",
+      "elapsed_ms": 0.04,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_empty_db_handling",
+      "status": "SKIP",
+      "elapsed_ms": 0.008,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_malformed_claim_json_error",
+      "status": "SKIP",
+      "elapsed_ms": 0.009,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_missing_claim_spec_error",
+      "status": "SKIP",
+      "elapsed_ms": 0.022,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier2_boundaries.Tier2DefensiveBoundaries.test_bva_defensive_missing_symbol_inconclusive_or_falsified",
+      "status": "SKIP",
+      "elapsed_ms": 0.025,
+      "detail": "M2 defensive tier not requested in --tiers"
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_empty_directory",
+      "status": "PASS",
+      "elapsed_ms": 25.643,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_incremental_add_modify_delete",
+      "status": "PASS",
+      "elapsed_ms": 70.746,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_large_single_file_over_5000_lines",
+      "status": "PASS",
+      "elapsed_ms": 66.519,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_leading_space_filenames",
+      "status": "PASS",
+      "elapsed_ms": 46.272,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2IndexBoundaries.test_bva_index_malformed_syntax_does_not_crash",
+      "status": "PASS",
+      "elapsed_ms": 25.322,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_contract_with_zero_recovery_paths",
+      "status": "PASS",
+      "elapsed_ms": 23.574,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 46.854,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_independence_flag_for_emergency_withdraw",
+      "status": "PASS",
+      "elapsed_ms": 23.782,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_large_file_recovery_function",
+      "status": "FAIL",
+      "elapsed_ms": 90.239,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier2_boundaries.py\", line 354, in test_bva_recovery_large_file_recovery_function\n    self.assertTrue(contains_token(res.data, \"recoverLargeState\"))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n"
+    },
+    {
+      "id": "tier2_boundaries.Tier2RecoveryBoundaries.test_bva_recovery_missing_symbol",
+      "status": "PASS",
+      "elapsed_ms": 23.16,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 46.608,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_incremental_seam_update",
+      "status": "FAIL",
+      "elapsed_ms": 69.725,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier2_boundaries.py\", line 319, in test_bva_seams_incremental_seam_update\n    self.assertTrue(contains_any_token(res.data, [\"submitBatch\", \"SubmitBatchToSolidity\"]))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n"
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_large_corpus_seams_completeness",
+      "status": "FAIL",
+      "elapsed_ms": 23.518,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier2_boundaries.py\", line 306, in test_bva_seams_large_corpus_seams_completeness\n    self.assertTrue(contains_token(res.data, token), f\"Missing cross-VM seam token {token}\")\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true : Missing cross-VM seam token receiveFromNear\n"
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_malformed_neighbor_preserves_valid_seams",
+      "status": "FAIL",
+      "elapsed_ms": 47.13,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier2_boundaries.py\", line 300, in test_bva_seams_malformed_neighbor_preserves_valid_seams\n    self.assertTrue(contains_any_token(res.data, [\"bridgeDeposit\", \"submitToSolidityBridge\"]))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n"
+    },
+    {
+      "id": "tier2_boundaries.Tier2SeamsBoundaries.test_bva_seams_single_language_isolated_no_false_crash",
+      "status": "PASS",
+      "elapsed_ms": 22.629,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_deep_hop_chain_depth_25",
+      "status": "PASS",
+      "elapsed_ms": 23.693,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_large_file_handler_budget_lines",
+      "status": "PASS",
+      "elapsed_ms": 22.711,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_min_budget_lines_1",
+      "status": "PASS",
+      "elapsed_ms": 22.499,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_missing_symbol_graceful",
+      "status": "PASS",
+      "elapsed_ms": 23.245,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2SliceBoundaries.test_bva_slice_tight_budget_lines_10",
+      "status": "PASS",
+      "elapsed_ms": 22.907,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 46.051,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_malformed_file_neighbor_isolation",
+      "status": "PASS",
+      "elapsed_ms": 46.485,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_missing_state_var",
+      "status": "PASS",
+      "elapsed_ms": 23.719,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_nonexistent_repo_filter",
+      "status": "PASS",
+      "elapsed_ms": 22.936,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StateflowBoundaries.test_bva_stateflow_wide_fanout_accumulator",
+      "status": "PASS",
+      "elapsed_ms": 22.652,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 45.959,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_incremental_deleted_file_removed_from_counts",
+      "status": "PASS",
+      "elapsed_ms": 92.731,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_leading_space_file_counted",
+      "status": "PASS",
+      "elapsed_ms": 47.403,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_missing_db_path_nonzero_exit",
+      "status": "PASS",
+      "elapsed_ms": 23.383,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StatsBoundaries.test_bva_stats_single_large_file_line_count_over_5000",
+      "status": "PASS",
+      "elapsed_ms": 23.511,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_empty_db",
+      "status": "PASS",
+      "elapsed_ms": 45.549,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_go_map_and_struct_fields",
+      "status": "PASS",
+      "elapsed_ms": 23.094,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_leading_space_solidity_file",
+      "status": "PASS",
+      "elapsed_ms": 22.612,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_missing_contract_name",
+      "status": "PASS",
+      "elapsed_ms": 22.655,
+      "detail": ""
+    },
+    {
+      "id": "tier2_boundaries.Tier2StorageBoundaries.test_bva_storage_vyper_nested_hashmap_layout",
+      "status": "PASS",
+      "elapsed_ms": 23.314,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair1_solidity_ts",
+      "status": "PASS",
+      "elapsed_ms": 45.256,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair2_near_aurora_solidity",
+      "status": "FAIL",
+      "elapsed_ms": 46.332,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 40, in test_cross_vm_pair2_near_aurora_solidity\n    self._verify_pair(\"pair2_near_aurora\")\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 31, in _verify_pair\n    self.assertTrue(\n    ~~~~~~~~~~~~~~~^\n        contains_any_token(seams, meta[\"seam_tokens\"]),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        f\"{pair_key}: expected at least one seam token from {meta['seam_tokens']} in seams={seams}\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: False is not true : pair2_near_aurora: expected at least one seam token from ['receive_from_near', 'receiveFromNear', 'ft_on_transfer'] in seams={'seams': [], 'by_kind': {}, 'total': 0, 'peak_rss_kb': 8416}\n"
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair3_solana_ts_evm",
+      "status": "FAIL",
+      "elapsed_ms": 45.815,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 43, in test_cross_vm_pair3_solana_ts_evm\n    self._verify_pair(\"pair3_solana_ts_evm\")\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 31, in _verify_pair\n    self.assertTrue(\n    ~~~~~~~~~~~~~~~^\n        contains_any_token(seams, meta[\"seam_tokens\"]),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        f\"{pair_key}: expected at least one seam token from {meta['seam_tokens']} in seams={seams}\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: False is not true : pair3_solana_ts_evm: expected at least one seam token from ['deposit_spl', 'submitSolanaProof', 'BridgeDepositEvent'] in seams={'seams': [], 'by_kind': {}, 'total': 0, 'peak_rss_kb': 8364}\n"
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair4_move_ts",
+      "status": "FAIL",
+      "elapsed_ms": 46.506,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 46, in test_cross_vm_pair4_move_ts\n    self._verify_pair(\"pair4_move_ts\")\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 31, in _verify_pair\n    self.assertTrue(\n    ~~~~~~~~~~~~~~~^\n        contains_any_token(seams, meta[\"seam_tokens\"]),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        f\"{pair_key}: expected at least one seam token from {meta['seam_tokens']} in seams={seams}\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: False is not true : pair4_move_ts: expected at least one seam token from ['deposit_coin', 'emergency_pause', 'sui_pool'] in seams={'seams': [], 'by_kind': {}, 'total': 0, 'peak_rss_kb': 8480}\n"
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair5_cairo_bridge",
+      "status": "FAIL",
+      "elapsed_ms": 47.569,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 49, in test_cross_vm_pair5_cairo_bridge\n    self._verify_pair(\"pair5_cairo_bridge\")\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 31, in _verify_pair\n    self.assertTrue(\n    ~~~~~~~~~~~~~~~^\n        contains_any_token(seams, meta[\"seam_tokens\"]),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        f\"{pair_key}: expected at least one seam token from {meta['seam_tokens']} in seams={seams}\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: False is not true : pair5_cairo_bridge: expected at least one seam token from ['initiate_l1_withdraw', 'finalize_l2_deposit', 'sendMessageToL2', 'consumeMessageFromL2'] in seams={'seams': [], 'by_kind': {}, 'total': 0, 'peak_rss_kb': 8508}\n"
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair6_func_ts",
+      "status": "PASS",
+      "elapsed_ms": 46.262,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair7_go_solidity",
+      "status": "FAIL",
+      "elapsed_ms": 45.843,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 55, in test_cross_vm_pair7_go_solidity\n    self._verify_pair(\"pair7_go_solidity\")\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 31, in _verify_pair\n    self.assertTrue(\n    ~~~~~~~~~~~~~~~^\n        contains_any_token(seams, meta[\"seam_tokens\"]),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        f\"{pair_key}: expected at least one seam token from {meta['seam_tokens']} in seams={seams}\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: False is not true : pair7_go_solidity: expected at least one seam token from ['submitBatch', 'SubmitBatchToSolidity'] in seams={'seams': [], 'by_kind': {}, 'total': 0, 'peak_rss_kb': 8420}\n"
+    },
+    {
+      "id": "tier3_cross_vm.Tier3CrossVmPairsTests.test_cross_vm_pair8_vyper_ts",
+      "status": "PASS",
+      "elapsed_ms": 46.093,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3QueryCompositionTests.test_compose_all_8_pairs_combined_index_no_cross_contamination",
+      "status": "FAIL",
+      "elapsed_ms": 46.202,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 103, in test_compose_all_8_pairs_combined_index_no_cross_contamination\n    self.assertTrue(\n    ~~~~~~~~~~~~~~~^\n        contains_any_token(seams, meta[\"seam_tokens\"]),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        f\"Combined index missing seams for {pair_key}\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: False is not true : Combined index missing seams for pair2_near_aurora\n"
+    },
+    {
+      "id": "tier3_cross_vm.Tier3QueryCompositionTests.test_compose_seams_to_callgraph_to_slice",
+      "status": "FAIL",
+      "elapsed_ms": 23.164,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier3_cross_vm.py\", line 67, in test_compose_seams_to_callgraph_to_slice\n    self.assertTrue(contains_any_token(seams, [\"submitToSolidityBridge\", \"bridgeDeposit\"]))\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n"
+    },
+    {
+      "id": "tier3_cross_vm.Tier3QueryCompositionTests.test_compose_stateflow_to_recovery_independence",
+      "status": "PASS",
+      "elapsed_ms": 45.958,
+      "detail": ""
+    },
+    {
+      "id": "tier3_cross_vm.Tier3QueryCompositionTests.test_compose_storage_to_stateflow_parity",
+      "status": "PASS",
+      "elapsed_ms": 45.443,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_01_aurora_controller_factory",
+      "status": "PASS",
+      "elapsed_ms": 68.572,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_02_aurora_engine_develop",
+      "status": "FAIL",
+      "elapsed_ms": 310.279,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier4_real_targets.py\", line 170, in test_t4_02_aurora_engine_develop\n    self._run_single_target(load_targets_manifest()[1])\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier4_real_targets.py\", line 136, in _run_single_target\n    self.assertGreater(\n    ~~~~~~~~~~~~~~~~~~^\n        max(idx[\"seams\"], _nonempty_items(seams_data, (\"seams\", \"links\", \"items\"))),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        0,\n        ^^\n        f\"{name}: expected non-empty cross-VM/cross-file seams\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: 0 not greater than 0 : aurora-engine-develop: expected non-empty cross-VM/cross-file seams\n"
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_03_aurora_engine_master",
+      "status": "FAIL",
+      "elapsed_ms": 328.318,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier4_real_targets.py\", line 173, in test_t4_03_aurora_engine_master\n    self._run_single_target(load_targets_manifest()[2])\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier4_real_targets.py\", line 136, in _run_single_target\n    self.assertGreater(\n    ~~~~~~~~~~~~~~~~~~^\n        max(idx[\"seams\"], _nonempty_items(seams_data, (\"seams\", \"links\", \"items\"))),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        0,\n        ^^\n        f\"{name}: expected non-empty cross-VM/cross-file seams\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: 0 not greater than 0 : aurora-engine-master: expected non-empty cross-VM/cross-file seams\n"
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_04_aurora_eth_connector",
+      "status": "PASS",
+      "elapsed_ms": 47.436,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_05_aurora_forwarder_contracts",
+      "status": "PASS",
+      "elapsed_ms": 45.935,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_06_btc_light_client_contract",
+      "status": "PASS",
+      "elapsed_ms": 67.227,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_07_near_plugins",
+      "status": "PASS",
+      "elapsed_ms": 67.615,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_08_omni_bridge",
+      "status": "PASS",
+      "elapsed_ms": 312.213,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_09_sputnikvm",
+      "status": "PASS",
+      "elapsed_ms": 111.42,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_10_1inch",
+      "status": "PASS",
+      "elapsed_ms": 775.336,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_11_ember",
+      "status": "PASS",
+      "elapsed_ms": 483.636,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_12_navi_fresh_20261021",
+      "status": "FAIL",
+      "elapsed_ms": 369.417,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier4_real_targets.py\", line 200, in test_t4_12_navi_fresh_20261021\n    self._run_single_target(load_targets_manifest()[11])\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier4_real_targets.py\", line 136, in _run_single_target\n    self.assertGreater(\n    ~~~~~~~~~~~~~~~~~~^\n        max(idx[\"seams\"], _nonempty_items(seams_data, (\"seams\", \"links\", \"items\"))),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        0,\n        ^^\n        f\"{name}: expected non-empty cross-VM/cross-file seams\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: 0 not greater than 0 : navi-fresh-20261021: expected non-empty cross-VM/cross-file seams\n"
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_13_relay_depository",
+      "status": "PASS",
+      "elapsed_ms": 165.772,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_14_relay_docs",
+      "status": "PASS",
+      "elapsed_ms": 49.201,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_15_relay_kit",
+      "status": "PASS",
+      "elapsed_ms": 226.889,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_16_relay_periphery",
+      "status": "PASS",
+      "elapsed_ms": 113.559,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_17_relay_protocol_oracle",
+      "status": "PASS",
+      "elapsed_ms": 177.007,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_18_relay_protocol_sdk",
+      "status": "PASS",
+      "elapsed_ms": 47.798,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_19_relay_settlement",
+      "status": "PASS",
+      "elapsed_ms": 1100.554,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_20_solidity_utils",
+      "status": "FAIL",
+      "elapsed_ms": 135.901,
+      "detail": "Traceback (most recent call last):\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier4_real_targets.py\", line 224, in test_t4_20_solidity_utils\n    self._run_single_target(load_targets_manifest()[19])\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.gemini/antigravity/scratch/all-seeing-eyes/tests/e2e/tier4_real_targets.py\", line 136, in _run_single_target\n    self.assertGreater(\n    ~~~~~~~~~~~~~~~~~~^\n        max(idx[\"seams\"], _nonempty_items(seams_data, (\"seams\", \"links\", \"items\"))),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        0,\n        ^^\n        f\"{name}: expected non-empty cross-VM/cross-file seams\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nAssertionError: 0 not greater than 0 : solidity-utils: expected non-empty cross-VM/cross-file seams\n"
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_21_swap_vm",
+      "status": "PASS",
+      "elapsed_ms": 372.299,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_22_v4lend",
+      "status": "PASS",
+      "elapsed_ms": 569.079,
+      "detail": ""
+    },
+    {
+      "id": "tier4_real_targets.Tier4RealTargetsTests.test_t4_23_combined_all_22_targets_multi_repo_db",
+      "status": "PASS",
+      "elapsed_ms": 4193.441,
+      "detail": ""
+    }
+  ]
+}

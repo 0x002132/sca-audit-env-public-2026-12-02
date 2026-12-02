@@ -1,0 +1,3 @@
+asset	actor	invariant	harm
+the signed authorization	the signer who signed one intended action	every signature must bind the verifying contract, the chain id, the nonce and the expiry at verification time	one signature authorizes the same action on another chain, contract or deployment
+the cached separator	any two deployments sharing the separator	the separator must be recomputed from the current chain id and address or be proven immutable to replay	a cached separator replays across chains and contracts

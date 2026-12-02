@@ -1,0 +1,22 @@
+# self-contained gates: exit 0 must mean "this invariant holds now"; run-argument gates belong in DOORS.tsv
+gate	authorship / corpus / environment package	gate_health.py --check runs every row here and records a streak
+skillgen.py	python3 scripts/skillgen.py --check	the High/Critical skill still matches the corpus
+env_inventory.py	python3 scripts/env_inventory.py --check	the environment is pinned, not remembered
+protocol_harvest.py	python3 scripts/protocol_harvest.py --check	harvested protocol evidence is bounded and current
+rule_coverage.py	python3 scripts/rule_coverage.py	every --check gate is named by a rule
+jailbreak_matrix.py	python3 scripts/jailbreak_matrix.py check	every jailbreak condition has a counter and a test
+mechanisms.py	python3 scripts/mechanisms.py check	every mechanism row is complete
+logo_sheet.py	python3 scripts/logo_sheet.py check	every mark family is complete
+agents_audit.py	python3 scripts/agents_audit.py	AGENTS.md names only files that exist
+triage_ingest.py	python3 scripts/triage_ingest.py check	triage lessons are target-independent
+team_parity.py	python3 scripts/team_parity.py --check	one team surface, no counterpart to drift from
+skill_frontmatter.py	python3 scripts/skill_frontmatter.py --check	a skill frontmatter parses under a strict reader
+skill_contract_lint.py	python3 scripts/skill_contract_lint.py --check	authored skills carry the contract sections
+critical_skills.py	python3 scripts/critical_skills.py --check	the critical skill set matches the corpus
+findings_tree_check.py	python3 scripts/findings_tree_check.py --check	no unconverted or duplicate package in the findings tree
+eval_attack.py	python3 scripts/eval_attack.py --check	the row gate still refuses its known escapes
+surface_check.py	python3 scripts/surface_check.py --auto --check	every cited row surface and claim line resolves to real in-scope code (newest run; phantom path or past-EOF line refused)
+close_parity	python3 scripts/close_parity.py --auto --check
+role_map_tests	python3 scripts/role_map_tests.py --auto --check	a test-module function is not a production site: a #[cfg(test)] mod function classified unknown inflates the abandoned count (measured 2026-11-22: 18 of 65)
+map_inventory.py	python3 scripts/map_inventory.py --check	every mapping tool names what consumes it: a map script with no gate or tool plugin in its consumer graph is refused, and a retired one must be archived and unnamed (measured 2026-11-22: 22 mapping scripts, 6 superseded, consolidated to 15)
+triage_selfcheck.py	python3 scripts/triage_selfcheck.py --auto --check	provenance of the newest ledger: a converted claim on generated code names source_of_truth, a claim on a fix-touched line names the residual or the lineage, and an unresolvable surface is a defect (selftest 3/3)

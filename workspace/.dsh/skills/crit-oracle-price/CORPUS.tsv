@@ -1,0 +1,5 @@
+finding_id	language	protocol	tags	title
+125	solidity	IOP | Swaylend	Liquidation,Oracle Manipulation	[SC-Critical] Incorrect Pyth Oracle Price Feed Process Leads to Wrong Collateral Value Calcul
+483	typescript	Audit Competition | ENS	Cross Chain,Oracle Manipulation	91150 w a critical explorer replaces the displayed ensv2 asset s erc 1155 tokenid before the connected wallet transfer
+54523	unknown	avara aptos v3.0.2 core	Oracle Manipulation,Precision Loss	Avara Aptos V3.0.2 Core Spearbit Security Review
+54524	unknown	buck labs	Oracle Manipulation	Buck Labs Spearbit Security Review January 2026

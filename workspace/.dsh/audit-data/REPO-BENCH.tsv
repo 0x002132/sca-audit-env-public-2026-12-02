@@ -1,0 +1,39 @@
+repo	protocol	high_crit	sample_ids
+code-423n4/2022-06-notional-coop	Notional; Notional x Index Coop	8	3075,3075,3075,3075,57768
+code-423n4/2024-03-taiko-findings	Taiko	7	68656,68656,68656,68656,68656
+code-423n4/2024-02-wise-lending	Wise Lending	7	4202,4202,4202,4202,68078
+immunefi-team/audit-comp-ens	Audit Competition | ENS	6	558,558,558,558,558
+code-423n4/2023-05-maia-findings	Maia DAO Ecosystem	6	63500,63500,63500,63500,63500
+code-423n4/2024-07-benddao-findings	BendDAO Invitational	6	69436,69436,69436,69436,69436
+code-423n4/2024-08-chakra	Chakra	4	6730,6730,6730,6729
+code-423n4/2024-02-wise-lending-findings	Wise Lending	4	68078,68078,68078,68078
+belongnet/checkin-contracts	Audit Comp | Belong	3	283,283,284
+sherlock-audit/2025-05-lend-audit-contest	LEND	3	8156,8138,8138
+harmonixfi/core-contracts	Harmonixfinance Hyperliquid	2	8074,8074
+alchemix-finance/v3-poc	Audit Comp | Alchemix V3	2	1030,292
+code-423n4/2021-04-vader-findings	Vader Protocol	2	54893,54893
+sherlock-audit/2023-12-truflation-judging	Truflation	2	3848,3848
+eth-infinitism/account-abstraction	EIP-4337 – Ethereum Account Abstraction Audit	2	1571,1571
+sherlock-audit/2025-05-lend-audit-contest-judging	LEND	2	8156,8138
+code-423n4/2024-08-chakra-findings	Chakra	2	6731,6731
+sherlock-audit/2024-08-flayer	Flayer	2	5551,5551
+code-423n4/2022-06-canto-v2-findings	Canto v2 contest	2	57545,57545
+keep-network/tbtc	Thesis - tBTC and Keep	2	2053,2053
+code-423n4/2024-07-benddao	BendDAO Invitational	2	69436,69436
+immunefi-team/audit-comp-belong	Audit Comp | Belong	1	301
+code-423n4/2021-04-vader	Vader Protocol	1	54893
+sherlock-audit/2023-12-truflation	Truflation	1	3848
+BeanstalkFarms/Wells	Beanstalk Wells	1	2466
+sherlock-audit/2023-04-blueberry-judging	Blueberry Update	1	2480
+sherlock-audit/2023-04-blueberry	Blueberry Update	1	2480
+balancer/balancer-v2-monorepo	Blueberry Update	1	2480
+sherlock-audit/2024-08-flayer-judging	Flayer	1	5551
+Uniswap/v4-core	Flayer	1	5551
+River-Protocol/river-contracts	Liquid Collective	1	6943
+code-423n4/2024-03-taiko	Taiko	1	68656
+taikoxyz/taiko-mono	Taiko	1	68656
+Plex-Engineer/lending-market-v2	Canto v2 contest	1	57545
+sherlock-audit/2024-11-autonomint-judging	Autonomint Colored Dollar V1	1	6076
+sherlock-audit/2024-11-autonomint	Autonomint Colored Dollar V1	1	6076
+code-423n4/2022-04-abranft	AbraNFT contest	1	56681
+code-423n4/2022-04-abranft-findings	AbraNFT contest	1	56681

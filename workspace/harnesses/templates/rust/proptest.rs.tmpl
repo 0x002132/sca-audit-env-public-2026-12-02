@@ -1,0 +1,14 @@
+// Placeholders: __CRATE__, __PROPERTY__
+use proptest::prelude::*;
+
+proptest! {
+    #![proptest_config(ProptestConfig::with_cases(4096))]
+    #[test]
+    fn deposit_then_withdraw_is_not_a_gain(amount in 1u64..1_000_000_000) {
+        let mut v = __CRATE__::Bin::empty();
+        let before = v.value();
+        v.deposit(amount, amount / 2);
+        v.withdraw(v.shares());
+        prop_assert!(v.value() <= before);
+    }
+}

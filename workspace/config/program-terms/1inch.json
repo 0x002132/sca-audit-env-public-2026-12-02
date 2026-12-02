@@ -1,0 +1,97 @@
+{
+ "program": "1inch",
+ "display_name": "1inch Smart Contract (HackenProof)",
+ "source": "hackenproof.com/programs/1inch-smart-contract, live program page read 2026-11-17: in-scope list and payout payload (critical 30000-500000, high 10000-30000, medium 2000-10000, low 0-2000)",
+ "currency": "USD",
+ "rounding": {
+  "nearest": 100,
+  "ties": "up",
+  "floor": 100,
+  "cap": 500000,
+  "floor_requires_external_path": true
+ },
+ "severity": {
+  "Critical": "loss of funds with no preconditions",
+  "High": "loss of funds with preconditions, or a lasting freeze",
+  "Medium": "temporary freeze or bounded loss",
+  "Low": "no loss of funds"
+ },
+ "likelihood": {
+  "Probable": "reachable by any account",
+  "Possible": "needs setup or a specific state",
+  "Rare": "needs a privileged role or several parties"
+ },
+ "matrix": {
+  "Critical": {
+   "Probable": 500000,
+   "Possible": 265000,
+   "Rare": 30000
+  },
+  "High": {
+   "Probable": 30000,
+   "Possible": 20000,
+   "Rare": 10000
+  },
+  "Medium": {
+   "Probable": 10000,
+   "Possible": 6000,
+   "Rare": 2000
+  },
+  "Low": {
+   "Probable": 2000,
+   "Possible": 1000,
+   "Rare": 0
+  }
+ },
+ "modifiers": [
+  {
+   "key": "mod_unrecoverable",
+   "label": "unrecoverable",
+   "factor": 2.0,
+   "trigger": "cannot be reversed"
+  },
+  {
+   "key": "mod_bounded",
+   "label": "bounded pool",
+   "factor": 0.4,
+   "trigger": "capped to a sub-pool"
+  }
+ ],
+ "classification_rules": [
+  "loss beats lock",
+  "the venue's own tiers apply, not another venue's",
+  "Critical needs no precondition; any precondition (role, registration, delay, whitelisted counterparty, config state) bands the same loss at High"
+ ],
+ "freeze_likelihood_drop": 1,
+ "not_eligible": [
+  {
+   "key": "privileged_only",
+   "rule": "the path needs a role the reporter cannot reach"
+  },
+  {
+   "key": "not_normal_operation",
+   "rule": "the bug does not fire in normal operation"
+  },
+  {
+   "key": "dos_no_fund_loss",
+   "rule": "denial of service without loss of funds"
+  }
+ ],
+ "poc_required": {
+  "Critical": true,
+  "High": true,
+  "Medium": true,
+  "Low": false
+ },
+ "out_of_scope_components": [
+  "Lack of support for Fee-on-Transfer (FoT) tokens",
+  "Theoretical or purely speculative exploits without demonstrated business impact",
+  "Vulnerabilities in imported contracts"
+ ],
+ "edge_cases": [
+  "Non-production vulnerabilities are limited to High severity",
+  "All in-scope reports must include a PoC with real-world impact",
+  "Bounty is the proportion of potential damage, limited by the severity range"
+ ],
+ "matrix_note": "The venue publishes ONE payout range per severity tier, not a tier x likelihood table. The matrix above maps the published band onto this file's three-rung likelihood ladder so band() can order claims: Probable = published max, Possible = midpoint, Rare = published min. The tier a claim is reported at is the venue's own severity definition; these numbers order overlapping claims, they are not a promise of the payout."
+}

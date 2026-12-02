@@ -1,0 +1,19 @@
+{
+  "name": "dsh-audit-preset",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compose the audit preset: the shipped standard tool set plus the workspace bundles (habit, map, gates, team), so a subagent session carries the same rules as the root instead of bash+read only.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "audit",
+    "preset"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

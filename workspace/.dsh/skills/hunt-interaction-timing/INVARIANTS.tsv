@@ -1,0 +1,4 @@
+asset	actor	invariant	harm
+the incumbent holders claim	an existing holder who signs nothing	the value must not move between the observation of a stale rate and its correction; reversing the two orderings must remove the delta	a deposit in the window captures G = X*Y/(A+X) of the pending yield
+the withdraw pool	the pool liquidity providers who sign nothing	the reimbursement must not depend on a resource the payer can spend in the window; the settlement with an unspent nonce must reimburse	the pool pays out and is never made whole
+one shared state definition	the counterparty who relies on the documented semantics	two components that define one state must agree on when it becomes final, or the state must not be reachable where they disagree	one byte string executes different instructions at two consumers

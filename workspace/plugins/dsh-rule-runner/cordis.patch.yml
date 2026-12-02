@@ -1,0 +1,18 @@
+# dsh-rule-runner bundle patch.
+#
+# Connecting the workspace's 120 scripts/*.py to one governed surface:
+#
+#   rule_list   every script, whether it takes --check, and the rule text that names it
+#   rule_map    write docs/scripts-to-rules.md (script -> rule -> gate command) and list the gaps
+#   rule_run    execute one allowlisted script, return exit code, stdout and stderr tails
+#
+# Only files under <root>/scripts and <root>/audits are runnable, resolved through
+# realpath so neither ".." nor a symlink escapes the workspace. The model may run
+# a gate; it may not point this tool at an arbitrary path.
+- insert:
+    - id: rule-runner
+      name: 'dsh-rule-runner'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT
+        python: /usr/bin/python3
+        timeoutMs: 300000

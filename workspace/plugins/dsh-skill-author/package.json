@@ -1,0 +1,24 @@
+{
+  "name": "dsh-skill-author",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Author audit skills as code, not prose: skill_scaffold writes the house template and an INVARIANTS.tsv, skill_invariant_check refuses a row whose harm is a precondition or a revert, and skill_gate runs every skill lint in one verdict.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": ["dsh", "dsh-plugin", "skills", "invariants"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+# dsh-thinking bundle patch: registers the thinking tools AND one habit.
+# Habit (not a tool): `audit-discipline-habit` is a static system-prompt section at order 650, so every
+# step starts with the four claim classes and the actor-nature list. Tools can be skipped by not calling
+# them; a section cannot. See docs/PLUGIN-HABITS.md.
+- insert:
+    - id: thinking
+      name: 'dsh-thinking'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

@@ -1,0 +1,58 @@
+finding_id	language	protocol	tags	title
+10	javascript	Boost | Alchemix	Governance	30634 - [SC - Critical] Unauthorized minting of unlimited FLUX in tran...
+53	solidity	Boost | Alchemix	Access Control,Governance	31329 - [SC - Critical] Attacker can gain infinitive FLUX by repeating ...
+54	solidity	Boost | Alchemix	Access Control,Governance	31375 - [SC - Critical] Lack of Access control in poke function allows ...
+105	unknown	Boost | Shardeum: Core	Missing Check	33941 - [BC - Critical] A missing check for the type of a variable allo...
+155	typescript	Audit Comp | Shardeum: Ancillaries III	Access Control,Governance	39626 [W\&A-Critical] malicious validator can overwrite any cycle data
+185	rust	Attackathon | Movement Labs	Access Control	[BC-Critical] Attacker can publish a blob that cannot be deserialized and shut down the movement chain
+230	go	Attackathon | Movement Labs	Front-Running	[BC-Critical] attackers can cause total shutdown network by exploiting missing of blob size check in da lightnode
+234	unknown	Attackathon | Movement Labs	Access Control	[BC-Critical] Attacker can halt chains operating in sequencer mode
+241	rust	Attackathon | Movement Labs	Denial of Service,Front-Running	[BC-Critical] Anyone can send a write_batch to the DA node, enabling a DOS attack that shuts down the network
+244	unknown	Attackathon | Movement Labs	Denial of Service	[BC-Critical] Missing Depths Checks in Cached TypeLayout leads to Network Divergence
+251	rust	IOP | Paradex	Missing Check	[SC-Critical] The operator can perform unauthorized fund transfers.
+358	rust	Audit Comp | Base Azul	Denial of Service	74480 bc critical gossip snappy decompression missing max gossip size check lets any peer dos base consensus
+383	solidity	Audit Competition | ENS	Access Control	89278 w a critical portal displays raw alice eth but transfers the distinct canonical alice eth nft
+395	typescript	Audit Competition | ENS	Access Control	89418 w a critical broken access control in the resolver remove user flow leaves a revoked delegate able to redirect the address records of every name on the resolver
+405	solidity	Audit Competition | ENS	Access Control	89507 w a critical remove user on the resolver roles panel revokes only one resource scope leaving listed authority in place
+421	unknown	Audit Comp | Quantus	Proxy / Upgrade,Signature Verification	89819 bc critical missing fips 204 domain separation in ml dsa transaction verification lets a victim s message signature authorize a transfer enabling direct theft of user funds
+433	unknown	Audit Competition | ENS	Access Control	90161 w a critical explorer authorizes a transfer against the name in the url but moves the token of the normalized name so disposing of an unsolicited look alike transfers the victim s real name
+435	typescript	Audit Competition | ENS	Access Control	90165 w a critical resolver role removal merges name scoped permissions and leaves a delegate authorized
+438	rust	Audit Comp | Quantus	Cross Chain,Governance	90207 bc critical missing zk tree leaf on the wormhole miner fee credit leads to permanent freezing of the block author s volume fee
+442	typescript	Audit Competition | ENS	Access Control	90337 w a critical explorer removes only one grouped role scope allowing removed users to redirect ens transfers
+444	unknown	Audit Competition | ENS	Access Control,Cross Chain	90379 w a critical deleting one resolver role row rebinds its permission draft to the next account and grants that account an unselected address role
+446	typescript	Audit Competition | ENS	Access Control	90498 w a critical resolver role table merges different names into one row but signs calldata for only one name
+448	solidity	Audit Competition | ENS	Access Control	90622 w a critical lossy resolver role aggregation causes remove user from all roles to retain global permissions enabling ens record hijacking
+455	unknown	Audit Competition | ENS	Access Control	90691 w a critical portal authorizes a raw ensv2 name but transfers the victim s canonical twin nft
+471	typescript	Audit Competition | ENS	Access Control,Cross Chain,Proxy / Upgrade	90931 w a critical resolver row index reuse carries a removed user s root upgrade permission into another collaborator and enables shared resolver takeover
+491	unknown	Audit Competition | ENS	Hardcoded Address,Missing Check	91335 w a critical portal applies the registry role schema to a permissionedresolver one ordinary registrar add user grant becomes global set address authority
+496	typescript	Audit Competition | ENS	Access Control	91449 w a critical broken access control multi resource role aggregation in resolver roles management causes incomplete revocation and persistent root level access
+506	solidity	Audit Competition | ENS	Access Control	91641 w a critical explorer resolver role editor writes grants and revokes to a wrongly derived eac resource so revoking a delegate s permissions silently leaves them in place
+511	typescript	Audit Competition | ENS	Access Control,Centralization	91717 w a critical explorer transfer flow moves a different ens name than the ui and wallet prompt display because on chain identity is derived from the normalized label
+539	solidity	Audit Competition | ENS	Access Control,Centralization,Denial of Service,Hardcoded Address,Proxy / Upgrade	92239 w a critical one ticked permission on a record scoped row makes the explorer s roles page sign grantrootroles authority over every name the resolver serves with no scope shown on any sc&#x20;
+544	typescript	Audit Competition | ENS	Access Control,Cross Chain,Proxy / Upgrade	92352 w a critical portal says it removed all roles but sends a one name revoke
+545	unknown	Audit Competition | ENS	Access Control,Cross Chain	92353 w a critical raw unicode name causes portal to transfer the victim s different canonical ens token
+570	unknown	Audit Competition | ENS	Access Control	92587 w a critical explorer s resolver permission editor keys its checkbox state to the table row index so re opening a row position grants the previous occupant s permissions to a different acc&#x20;
+582	typescript	Audit Competition | ENS	Access Control	92699 w a critical a role scope the app cannot resolve is granted on every name instead
+588	solidity	Audit Competition | ENS	Denial of Service	92746 w a critical ens explorer s remove user from all roles leaves active address control permission on another name
+592	typescript	Audit Competition | ENS	Access Control,Cross Chain	92762 w a critical late ens normalization makes the portal detach and transfer a different name than the transfer page authorizes
+594	solidity	Audit Competition | ENS	Governance,Hardcoded Address,Race Condition	92771 w a critical portal treats a factory verified userregistry as a permissionedresolver so set pubkey grants registry wide unregister
+601	javascript	Audit Competition | ENS	Access Control,Cross Chain	92818 w a critical missing label validation in the portal s configure registry flow leads to subregistry detachment of a different real ens name
+606	typescript	Audit Competition | ENS	Access Control,Cross Chain	92859 w a critical unresolved name scoped resolver role is converted into a root grant enabling unauthorized record changes for unrelated names
+607	typescript	Audit Competition | ENS	Access Control,Cross Chain	92877 w a critical ens explorer s remove user action can leave global resolver permissions active
+613	typescript	Audit Competition | ENS		92914 w a critical missing ensip 15 normalization check on the primary name render path lets an attacker s address be displayed as another party s name
+617	typescript	Audit Competition | ENS	Access Control	92949 w a critical explorer remove user revokes only one resolver scope and leaves global address write authority active
+629	javascript	Audit Competition | ENS	Access Control	93030 w a critical broken scope derivation in the portal resolver roles editor leads to resolving ens names to an attacker controlled address
+635	typescript	Audit Competition | ENS	Access Control	93080 w a critical improper resolver role grouping causes incomplete revocation and attacker controlled ens resolution
+640	typescript	Audit Competition | ENS	Access Control,Cross Chain	93099 w a critical resolver roles the sidebar displays one permission scope and signs a different one
+653	solidity	Attackathon | Fuel Network	Access Control	Attackathon _ Fuel Network 33351 - [Smart Contract - Critical] ABI supertraits methods are available
+664	solidity	Boost | Folks Finance	Cross Chain,Denial of Service,Missing Check	Boost _ Folks Finance 34074 - [Smart Contract - Critical] Hub missing check for available liquidity
+54495	unknown	accretion tessera token and referral	Access Control	2025 accretion tessera token and referral audit A25TES1
+54519	unknown	superform v2 periphery	Access Control,Weird ERC20	Superform v2 periphery Spearbit Security Review June 2025
+54752	unknown	seadrop	Access Control,Reentrancy,Replay Attack,Signature Verification	Seadrop Spearbit Security Review
+70954	unknown	Cyfrin Dexe	Access Control,Governance,Selfdestruct	Attacker can destroy user voting power by setting `ERC721Power::totalPower` and all existing NFTs `currentPower` to 0
+71269	unknown	Cyfrin Casimir	Access Control	Anyone can submit proofs via  EigenPod `verifyAndProcessWithdrawals` to break the accounting of `withdrawRewards`
+71374	unknown	Cyfrin Securitize Vault V1	Access Control,Proxy / Upgrade,Slippage	Incomplete access control over deposit and redeem
+71682	unknown	Cyfrin D2	Access Control,Hardcoded Address	`PRIVATE_KEY` exposed in `makefile` file and other sensitive data
+71712	unknown	Cyfrin Paladin Valkyrie	Access Control,Denial of Service,Slippage	Permissionless reward distribution can be abused to cause full denial of service and loss of funds for pools
+72192	unknown	Cyfrin Atum Evm Contracts	Access Control,Signature Verification,Slippage	Permissionless attacker can completely drain the `Escrow` contract of tokens
+73176	unknown	Cyfrin Linea Mixed Upgrade	Cross Chain,Initialization,Proxy / Upgrade	Missing `onlyInitializing` modifier on initialization functions for abstract contracts

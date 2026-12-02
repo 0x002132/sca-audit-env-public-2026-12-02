@@ -1,0 +1,18 @@
+finding_id	language	protocol	tags	title
+359	rust	Audit Comp | Base Azul	Flash Loan,Front-Running	74513 bc critical unbounded snappy decompression in gossipsub message id fn causes pre validation cpu and memory exhaustion from a mesh peer
+360	rust	Audit Comp | Base Azul	Proxy / Upgrade	74531 bc critical gossipsub message id computation snappy decompresses untrusted payloads without a decompressed size cap
+361	rust	Audit Comp | Base Azul	Denial of Service,Hardcoded Address,Signature Verification	74556 bc critical base azul cl unbounded snappy decompression in gossipsub message id fn allows a single unauthenticated p2p message to oom kill every reachable consensus node halting the c&#x20;
+362	rust	Audit Comp | Base Azul		74620 bc critical unbounded snappy decompression in base gossip message id computation increases node resource consumption
+363	rust	Audit Comp | Base Azul	Denial of Service	74656 bc critical gossip message id fn performs uncapped snappy decompression before deduplication enabling p2p memory amplification dos
+364	rust	Audit Comp | Base Azul	Denial of Service,Signature Verification	74657 bc critical remote node dos via unbounded snappy decompression in gossip message processing
+365	rust	Audit Comp | Base Azul	Signature Verification	75101 bc critical zk proof executor uses wrong azul precompile semantics allowing proofs for invalid l2 state roots
+366	rust	Audit Comp | Base Azul	Signature Verification	75246 bc critical remote snappy compressed p2p block gossip message can force excessive memory and cpu usage in base azul nodes
+367	rust	Audit Comp | Base Azul	Denial of Service	75301 bc critical attacker can dos consensus gossip via unbounded snappy decompression in message id computation
+368	rust	Audit Comp | Base Azul		75305 bc critical unbounded memory allocation in gossip message processing allows unauthenticated attacker to freeze block propagation
+370	rust	Audit Comp | Base Azul	Centralization	75485 bc critical unbounded snappy decompression in gossipsub message id fn causes per message memory spike of 428 mib before validation
+371	go	Audit Comp | Base Azul	Proxy / Upgrade	75504 bc critical snappy decompression bomb in gossipsub message handler crashes base nodes
+652	rust	Attackathon | Fuel Network	Integer Overflow	Attackathon _ Fuel Network 32965 - [Blockchain_DLT - Critical] Messages to L included even on revert
+71806	unknown	Cyfrin Yieldfi	Cross Chain,Oracle Manipulation,Slippage	Missing source validation in CCIP message handling
+71807	unknown	Cyfrin Yieldfi	Cross Chain,Integer Overflow,Oracle Manipulation,Proxy / Upgrade	All CCIP messages reverts when decoded
+73177	unknown	Cyfrin Linea Mixed Upgrade	Proxy / Upgrade,Reentrancy	Consider wiping slot 177 on Linea `L2MessageService` after upgrade
+73775	unknown	Cyfrin Highway Substrate	Integer Overflow,Signature Verification	`HighwayEntry::verify_bls_attestation` counts all 128 `relayer_bitmap` bits but aggregates only the low `committee_size` seats

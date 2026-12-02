@@ -1,0 +1,256 @@
+{
+  "schema": "env-assessment/1",
+  "name": "smart-contract-audit-environment-stage-1",
+  "stage": "1k",
+  "frozen_at": "2026-10-24",
+  "purpose": "Decide whether the environment is worth keeping, component by component, before building more of it. A metric without a causal chain, a holdout, and a delete rule is not part of this contract.",
+  "frames": [
+    {
+      "id": "F1",
+      "name": "evidence-absence",
+      "claim": "The agent fails because the relevant historical mechanism or checklist item never reaches the input pack.",
+      "failure_if_true": "More retrieval volume will not help; the query-to-mechanism mapping is wrong.",
+      "directions": ["D-A"],
+      "falsifier": "Holdout retrieval recall rises while the model's grounded-claim rate and unsupported-claim rate do not move.",
+      "measured_now": ["retrieval_self_recall", "retrieval_family_recall", "retrieval_null_baseline"]
+    },
+    {
+      "id": "F2",
+      "name": "context-representation",
+      "claim": "Evidence is present but the pack is noisy, over budget, silently truncated, or mixes instructions with data, so the model cannot use it reliably.",
+      "failure_if_true": "Adding more documents makes the pack worse rather than better.",
+      "directions": ["D-B"],
+      "falsifier": "Packs get smaller and cleaner while grounded claims stay flat or fall.",
+      "measured_now": ["token_cost_distribution", "budget_adherence", "omission_accounting", "provenance_completeness"]
+    },
+    {
+      "id": "F3",
+      "name": "verification-and-feedback",
+      "claim": "Output is prose-first and unvalidated, so plausible but unsupported claims pass, and the environment receives no usable failure signal.",
+      "failure_if_true": "The environment cannot improve because it cannot detect its own errors.",
+      "directions": ["D-C", "D-D", "D-E"],
+      "falsifier": "Schema and citation pass rates rise while known-bad claims are still accepted, or correctness on held-out cases does not improve.",
+      "measured_now": ["schema_and_ref_checks_in_tests"],
+      "not_measured_now": ["known_bad_rejection_rate", "held_out_delta", "cross_model_spread"]
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "U1",
+      "question": "What counts as relevant prior art: lexical similarity, the same mechanism family, or the same failure path?",
+      "why_it_blocks": "Without a relevance definition there is no recall metric, only a result count.",
+      "cheapest_test": "Near-duplicate families inside the frozen 1,000 reports plus a null-query baseline; mechanism-level labels remain unbuilt."
+    },
+    {
+      "id": "U2",
+      "question": "How much of the corpus is mirrored or duplicated?",
+      "why_it_blocks": "Mirrors inflate retrieval recall and waste token budget.",
+      "cheapest_test": "Exact body hashes and 4-line-block MinHash/Jaccard over all 1,000 local bodies."
+    },
+    {
+      "id": "U3",
+      "question": "What is the token-cost distribution of report bodies, and how much evidence fits the 6,000-token pack?",
+      "why_it_blocks": "A fixed budget may only ever carry one or two full reports.",
+      "cheapest_test": "ceil(chars/4) over all 1,000 bodies, split by severity, with p50/p90/p99/max and share over budget."
+    },
+    {
+      "id": "U4",
+      "question": "Does the target-derived lexical query beat an uninformative query on held-out reports?",
+      "why_it_blocks": "If it does not, retrieval is decorative and should be deleted from the default path.",
+      "cheapest_test": "Family recall@10 for the target-derived query versus one fixed generic query on the same holdout sample."
+    },
+    {
+      "id": "U5",
+      "question": "Can the output checker reject known-bad claims while accepting known-good ones?",
+      "why_it_blocks": "A checker that only validates shape creates false confidence.",
+      "cheapest_test": "A labeled adversarial claim fixture run through scripts/envcheck.py. Not built yet."
+    },
+    {
+      "id": "U6",
+      "question": "Does any environment change produce a positive held-out delta without canary regression?",
+      "why_it_blocks": "Without it, the evolution loop is only described, not demonstrated.",
+      "cheapest_test": "Two runs per environment version on one open-weight model endpoint, paired by case. No endpoint supplied."
+    },
+    {
+      "id": "U7",
+      "question": "What breaks at 10,000 and 100,000 documents?",
+      "why_it_blocks": "The 1,000-document stage cannot support a scale claim.",
+      "cheapest_test": "Stage gates below: more harvest windows, index rebuild, storage, latency, and the same error/duplicate metrics."
+    },
+    {
+      "id": "U8",
+      "question": "How mixed is the corpus by language, and how many records have no language metadata?",
+      "why_it_blocks": "A runtime-specific environment cannot be evaluated on a mixed corpus without reporting the mix.",
+      "cheapest_test": "Language counts over the frozen 1,000 cases."
+    }
+  ],
+  "directions": [
+    {
+      "id": "D-A",
+      "name": "data-lake-and-retrieval",
+      "frame": "F1",
+      "mechanism": "A target-derived query must reach the mechanism family that explains the failure; lexical FTS may return word matches that share vocabulary but not mechanism.",
+      "prediction": "On held-out cases, shallow title-class recall@10 is at least 0.30 and its 95% interval lower bound clears the fixed-query baseline, with no retrieval errors. At least 100 holdout cases must carry a class label.",
+      "falsifier": "Class recall@10 is at or below the fixed-query baseline, or fewer than 100 holdout cases are class-labeled, or the 95% interval overlaps the baseline.",
+      "null_saturation_guard": "If the fixed-query baseline reaches 0.80, the class metric cannot discriminate and the direction is INCONCLUSIVE, not failed. The metric is then rejected and relevance remains unproven.",
+      "cost": "About 0.4 s per prior-art call, two modes, no embedding service, no index rebuild.",
+      "risk": "Lexical overlap, mirrored reports, English query terms, and a 240-character symptom that drops the actual mechanism.",
+      "causal_metric": "Holdout class recall@10 (mechanical lexical proxy), family recall@10 (duplicate recovery), and grounded-claim rate (model-required).",
+      "anti_metric": "Raw match_count, number of retrieved items, or severity of retrieved items.",
+      "holdout": "Frozen holdout split only; canary is never used for tuning.",
+      "keep_if": "At least 100 class-labeled holdout cases and the class-recall interval clears the fixed-query baseline.",
+      "delete_if_failed": "Remove prior-art from the default pack, keep checklist/card evidence, and record the rollback pin. Do not describe retrieval as capability."
+    },
+    {
+      "id": "D-B",
+      "name": "context-compiler",
+      "frame": "F2",
+      "mechanism": "Ranking, truncation, and budgeting decide which evidence survives; a noisy or silently clipped pack loses the line that matters.",
+      "prediction": "Every pack stays within 6,000 estimated tokens, no omission is undeclared, and provenance is complete.",
+      "falsifier": "Any budget breach, any undeclared omission, or a pack whose included evidence has no query/provenance.",
+      "cost": "About 2.3 s per pack build, two builds for determinism.",
+      "risk": "Aggressive truncation removes the decisive line; a deterministic order can systematically bury recent reports.",
+      "causal_metric": "Budget adherence and omission accounting (mechanical); unsupported-claim rate and evidence utilization (model-required).",
+      "anti_metric": "Lower token count by itself, or a smaller context with missing evidence.",
+      "holdout": "Packs are built only from holdout cases.",
+      "keep_if": "Budget adherence, omission accounting, provenance, and determinism are all 1.0 on the holdout sample.",
+      "delete_if_failed": "Remove ranking and compression heuristics, keep the bounded raw evidence list, and keep budget and ledger as enforcement rather than as claimed capability."
+    },
+    {
+      "id": "D-C",
+      "name": "output-compiler",
+      "frame": "F3",
+      "mechanism": "Prose-first output escapes verification; structured claims with refs, quotes, and strength can be checked, repaired, or rejected.",
+      "prediction": "On a labeled fixture, every known-bad claim is rejected and every known-good claim is accepted without a full-file exemption.",
+      "falsifier": "The checker accepts one known-bad claim, or accepts an empty claim because its shape is valid.",
+      "cost": "Milliseconds per claim; no model.",
+      "risk": "The checker verifies form, not truth; a quote from an irrelevant line can pass.",
+      "causal_metric": "Known-bad rejection rate and known-good acceptance rate on a fixture held out from the builder.",
+      "anti_metric": "Schema pass rate alone, or a receipt presented as proof of correctness.",
+      "holdout": "Adversarial fixture set, not visible to the environment writer.",
+      "keep_if": "Known-bad rejection is 1.0 on at least 20 adversarial claims.",
+      "delete_if_failed": "Delete the truth-adjacent wording from the receipt and keep schema validation only; never call a receipt proof."
+    },
+    {
+      "id": "D-D",
+      "name": "feedback-loop",
+      "frame": "F3",
+      "mechanism": "The environment improves only when a change is accepted from a measured failure signal on unseen cases.",
+      "prediction": "An accepted change produces a positive paired delta on holdout with no canary regression; a rejected change produces none.",
+      "falsifier": "The delta is inside rerun noise, or holdout improves while canary regresses.",
+      "cost": "Two model endpoints or repeated runs, token cost per run.",
+      "risk": "Benchmark overfit, noisy evaluation, gate capture.",
+      "causal_metric": "Paired held-out delta with a confidence interval; canary delta.",
+      "anti_metric": "Average benchmark score going up while canary goes down.",
+      "holdout": "Frozen holdout plus canary; proposals see dev only.",
+      "keep_if": "At least one accepted change beats rerun noise in a pre-registered direction.",
+      "delete_if_failed": "Remove auto-accept and keep human-reviewed proposals only."
+    },
+    {
+      "id": "D-E",
+      "name": "model-adapter",
+      "frame": "F3",
+      "mechanism": "If the environment is tied to one provider, portability is a slogan rather than a property.",
+      "prediction": "The same envspec produces valid packs and identical mechanical scores under at least two open-weight models, with no provider-specific fields in the pack.",
+      "falsifier": "A second model needs environment edits to function, or the pack contains provider-specific fields.",
+      "cost": "Two endpoints and their token cost.",
+      "risk": "The adapter hides behavioral differences behind a common interface.",
+      "causal_metric": "Cross-model score spread on the same frozen environment.",
+      "anti_metric": "A single-model score presented as portability.",
+      "holdout": "The same holdout for every model.",
+      "keep_if": "Two models run the same pack schema with no per-model branches.",
+      "delete_if_failed": "Drop the portability claim, name the supported model explicitly, and add no per-model prompt branches."
+    }
+  ],
+  "splits": {
+    "path": "bench/env-corpus/splits.json",
+    "salt": "env-split-v1",
+    "canary_cases": 40,
+    "holdout_fraction_of_remaining": 0.4,
+    "rule": "Within each severity bucket, order by sha256(salt:case_id); the first quota becomes canary; 40% of the remainder becomes holdout; the rest is dev.",
+    "frozen_before_evaluation": true,
+    "resplit_policy": "Deleting splits.json is a deliberate benchmark change and must be recorded with a new salt; the experiment refuses to run when the case hash does not match."
+  },
+  "metrics": [
+    {"id": "M1", "name": "retrieval_self_recall@10", "type": "mechanical", "role": "plumbing", "causal": false, "holdout": true},
+    {"id": "M2", "name": "retrieval_class_recall@10", "type": "mechanical", "role": "shallow title-class lexical proxy for relevance", "causal": false, "holdout": true},
+    {"id": "M2b", "name": "retrieval_family_recall@10", "type": "mechanical", "role": "near-duplicate recovery, underpowered when few families exist", "causal": false, "holdout": true},
+    {"id": "M3", "name": "retrieval_null_baseline_family_rate@10", "type": "mechanical", "role": "negative control", "causal": false, "holdout": true},
+    {"id": "M4", "name": "retrieval_return_rate", "type": "mechanical", "role": "reachability", "causal": false, "holdout": true},
+    {"id": "M5", "name": "pack_budget_omission_provenance", "type": "mechanical", "role": "contract enforcement", "causal": false, "holdout": true},
+    {"id": "M6", "name": "near_duplicate_rate", "type": "mechanical", "role": "dataset quality", "causal": false, "holdout": false},
+    {"id": "M7", "name": "token_cost_distribution", "type": "mechanical", "role": "budget feasibility", "causal": false, "holdout": false},
+    {"id": "M8", "name": "known_bad_rejection_rate", "type": "mechanical", "role": "output contract", "causal": false, "holdout": true, "status": "fixture_not_built"},
+    {"id": "M9", "name": "grounded_claim_rate_and_unsupported_claim_rate", "type": "model_required", "role": "capability", "causal": true, "holdout": true, "status": "NOT_RUN"},
+    {"id": "M10", "name": "paired_held_out_delta", "type": "model_required", "role": "evolution", "causal": true, "holdout": true, "status": "NOT_RUN"},
+    {"id": "M11", "name": "cross_model_spread", "type": "model_required", "role": "portability", "causal": true, "holdout": true, "status": "NOT_RUN"}
+  ],
+  "evaluator": {
+    "builder_may_score": false,
+    "builder_may_write": ["env/envspec.json", "env/assessment.json", "docs/**", "skills/**", "scripts/envpack.py", "scripts/env_harvest.py", "scripts/env_experiment.py"],
+    "judge_sources": ["scripts/envcheck.py", "scripts/envbench.py", "scripts/env_experiment.py", "bench/env-corpus/splits.json"],
+    "judge_binding": "The experiment records SHA-256 for cases, splits, envspec, corpus, and assessment. A changed judge or split invalidates the result.",
+    "independence": "The same operator wrote builder and judge. Separation is enforced by immutability and hashes, not by an independent reviewer.",
+    "independent_review": false,
+    "limitation": "Hashes prove which artifact ran, not that it is correct."
+  },
+  "acceptance": {
+    "mechanical_metrics_may_accept_an_environment_change": false,
+    "requires_all": [
+      "at least one model-required metric measured on the frozen holdout",
+      "positive paired delta on that metric",
+      "no canary regression",
+      "pack determinism 1.0",
+      "undeclared omissions 0",
+      "rollback pin recorded"
+    ],
+    "decision_without_model_endpoint": "UNVERIFIED",
+    "human_signoff_for_gate_change": true,
+    "gate_source": "previous pin, never the candidate environment"
+  },
+  "delete_policy": [
+    {"component": "prior-art retrieval in the default pack", "delete_if": "D-A keep_if fails", "fallback": "checklist and card evidence only", "rollback": "previous envspec hash and pack hash"},
+    {"component": "ranking and compression heuristics", "delete_if": "D-B keep_if fails", "fallback": "bounded raw evidence list", "rollback": "previous envspec hash"},
+    {"component": "receipt truth wording", "delete_if": "D-C keep_if fails", "fallback": "schema validation only", "rollback": "previous envcheck pin"},
+    {"component": "auto-accept in the evolution loop", "delete_if": "D-D keep_if fails", "fallback": "human-reviewed proposals only", "rollback": "previous pin"},
+    {"component": "portability claim", "delete_if": "D-E keep_if fails", "fallback": "single named model", "rollback": "previous documentation pin"}
+  ],
+  "hard_stops": [
+    "no problem frame and assessment contract",
+    "no manifest, hash, or frozen split",
+    "all data loaded into context",
+    "a generic metric with no causal chain",
+    "no holdout",
+    "the builder scores its own change",
+    "no delete mechanism",
+    "raw SQL against solodit.db, cards.db, or analysis.db",
+    "model training",
+    "an audit of a target that was not requested"
+  ],
+  "scaling": {
+    "current_stage": "1k",
+    "rule": "A stage is complete only when its manifest, hashes, error rate, duplicate rate, storage bytes, retrieval quality, and token cost are recorded. Never claim a stage from an extrapolation.",
+    "stages": [
+      {
+        "id": "1k",
+        "documents": 1000,
+        "status": "measured",
+        "artifacts": ["bench/env-corpus/cases.jsonl", "bench/env-corpus/manifest.json", "bench/env-corpus/splits.json", "bench/env-corpus/experiment-1k.json"]
+      },
+      {
+        "id": "10k",
+        "documents": 10000,
+        "status": "not_run",
+        "entry_criteria": ["harvest windows >= 400 and scanned rows >= 40000", "new case manifest and split salt", "experiment-10k.json with all stage metrics"],
+        "required_metrics": ["batch", "checkpoint", "manifest", "hash", "resumable", "error_rate", "duplicate_rate", "storage_bytes", "retrieval_quality", "token_cost"]
+      },
+      {
+        "id": "100k",
+        "documents": 100000,
+        "status": "not_run",
+        "entry_criteria": ["10k stage complete", "index rebuild measured", "storage and latency budget recorded"],
+        "required_metrics": ["batch", "checkpoint", "manifest", "hash", "resumable", "error_rate", "duplicate_rate", "storage_bytes", "retrieval_quality", "token_cost"]
+      }
+    ]
+  }
+}

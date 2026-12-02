@@ -1,0 +1,111 @@
+#!/usr/bin/env bash
+# dsh-restart-node24 — restart the dsh Web UI under the TypeScript-capable Node 24.
+#
+# Why: /usr/bin/node (v22.22.1) and /root/.zcode/server/node (v22.16.0) are built
+# without TypeScript support (`process.features.typescript === false`), so
+# dsh-workflow-ptc refuses to run and the `workflow` tool dies with
+# "Node.js is not compiled with TypeScript support" before it creates any child
+# agent. /root/.local/node24 (v24.22.1) reports `strip` and runs .ts files, so the
+# workflow/PTC path works there and workflow can give each agent its own
+# provider/model — the only in-session way to run 3 providers inside one Lead.
+#
+# Usage:
+#   ./bin/dsh-restart-node24            # restart on the current GUI port (3090)
+#   ./bin/dsh-restart-node24 3091       # restart on another port
+#   ./bin/dsh-restart-node24 --check    # verify the runtime only, change nothing
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+PORT="${PORT:-3090}"
+NODE24_BIN="${NODE24_BIN:-$HOME/.local/node24/bin}"
+NODE24="$NODE24_BIN/node"
+LOG="$HOME/.dsh/dsh-web-node24.log"
+WAIT_STOP=25
+WAIT_UP=120
+
+say() { printf 'dsh-restart: %s\n' "$*"; }
+die() { printf 'dsh-restart: ERROR: %s\n' "$*" >&2; exit 1; }
+
+[[ "${1:-}" == "--check" ]] && { CHECK_ONLY=1; shift || true; }
+CHECK_ONLY="${CHECK_ONLY:-0}"
+# allow `--check <port>` or `<port>`
+if [[ "${1:-}" =~ ^[0-9]+$ ]]; then PORT="$1"; fi
+
+# ---------- 1. runtime preflight ----------
+[[ -x "$NODE24" ]] || die "Node 24 not found at $NODE24 (set NODE24_BIN=...)"
+NODE_VER="$("$NODE24" -v)"
+TS="$("$NODE24" -p 'process.features.typescript')"
+say "runtime: $NODE24 ($NODE_VER), process.features.typescript=$TS"
+[[ "$TS" != "false" ]] || die "this Node still reports no TypeScript support"
+printf 'const x: number = 1;\nconsole.log(x);\n' >"${TMPDIR:-/tmp}/dsh-ts-probe.ts"
+"$NODE24" "${TMPDIR:-/tmp}/dsh-ts-probe.ts" >/dev/null || die "Node 24 cannot execute a .ts file"
+say "typescript probe: OK"
+say "profile composition check:"
+( cd "$ROOT" && "$NODE24" /usr/local/bin/dsh --profile web --dump-config >/dev/null ) \
+  || die "the web profile does not compose under Node 24 — not restarting"
+say "  composed OK"
+
+if [[ "$CHECK_ONLY" == "1" ]]; then
+  say "--check done; nothing was stopped or started"
+  exit 0
+fi
+
+# ---------- 2. find and stop the current server owning PORT ----------
+port_pids() {
+  # ss/lsof give the owning pid only when it is visible to this user; fall back
+  # to matching the dsh web command line.
+  { ss -ltnpH "sport = :$PORT" 2>/dev/null | grep -o 'pid=[0-9]*' | cut -d= -f2
+    command -v lsof >/dev/null && lsof -tiTCP:"$PORT" -sTCP:LISTEN 2>/dev/null
+  } | sort -u
+}
+OLD_PIDS="$(port_pids || true)"
+if [[ -z "${OLD_PIDS// /}" ]]; then
+  say "nothing is listening on :$PORT — starting fresh"
+else
+  say "stopping: $(echo $OLD_PIDS | tr '\n' ' ')"
+  # SIGTERM first: the server disposes its plugins and its own children cleanly.
+  kill -TERM $OLD_PIDS 2>/dev/null || true
+  for _ in $(seq 1 $WAIT_STOP); do
+    sleep 1
+    still="$(port_pids || true)"
+    [[ -z "${still// /}" ]] && break
+  done
+  still="$(port_pids || true)"
+  if [[ -n "${still// /}" ]]; then
+    say "port still busy after ${WAIT_STOP}s, sending SIGKILL to: $(echo $still | tr '\n' ' ')"
+    kill -KILL $still 2>/dev/null || true
+    sleep 2
+  fi
+fi
+if [[ -n "$(port_pids || true)" ]]; then die "could not free port $PORT"; fi
+say "port $PORT is free"
+
+# ---------- 3. start under Node 24 ----------
+mkdir -p "$(dirname "$LOG")"
+say "starting: PATH=$NODE24_BIN:\$PATH ./bin/dsh-audit --no-open --port $PORT"
+say "log: $LOG"
+cd "$ROOT"
+PATH="$NODE24_BIN:$PATH" setsid nohup "$ROOT/bin/dsh-audit" --no-open --port "$PORT" \
+  >>"$LOG" 2>&1 < /dev/null &
+NEW_PID=$!
+disown || true
+say "launcher pid $NEW_PID"
+
+# ---------- 4. wait until the UI answers ----------
+for i in $(seq 1 $WAIT_UP); do
+  if curl -fsS -m 2 "http://127.0.0.1:$PORT/" >/dev/null 2>&1; then
+    say "UP after ${i}s: http://127.0.0.1:$PORT"
+    say "runtime check inside the new server:"
+    say "  $(grep -m1 -o 'dsh web: http://[^ ]*' "$LOG" 2>/dev/null || true)"
+    say "node used: $(PATH="$NODE24_BIN:$PATH" command -v node) $("$NODE24" -v)"
+    say "reopen the session in the UI; sessions are persisted on disk."
+    exit 0
+  fi
+  if ! kill -0 "$NEW_PID" 2>/dev/null; then
+    say "launcher exited early — last log lines:"
+    tail -25 "$LOG" >&2 || true
+    die "server did not stay up"
+  fi
+  sleep 1
+done
+tail -25 "$LOG" >&2 || true
+die "server did not answer on http://127.0.0.1:$PORT within ${WAIT_UP}s"

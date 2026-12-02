@@ -1,0 +1,24 @@
+{
+  "name": "dsh-skill-forge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read, validate and register audit skills without waiting for a session catalog refresh: skill_list, skill_read, skill_check and skill_link over the workspace's .dsh/skills and .agents/skills.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": ["dsh", "dsh-plugin", "skills"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.4"
+  },
+  "license": "MIT"
+}

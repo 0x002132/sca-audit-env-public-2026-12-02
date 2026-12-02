@@ -1,0 +1,28 @@
+finding_id	language	protocol	tags	title
+111	unknown	Boost | Shardeum: Core	Proxy / Upgrade	34020 - [BC - Critical] An alternative entry point with a separated but...
+227	rust	Attackathon | Movement Labs	Access Control,Denial of Service,Governance,Proxy / Upgrade,Signature Verification	[BC-Critical] finite Deadlock of Transactions (No Automatic Timeout + Sequential Execution) on multisig implementation
+240	rust	Attackathon | Movement Labs	Denial of Service	[BC-Critical] Attackers could force Nodes to process TraAttackers could force Nodes to process Transactions in wrong order, by attacking moveRocks/sequencing implementation
+258	solidity	Attackathon | Plume Network	Cross Chain,Proxy / Upgrade	51283 sc critical permanent freeze of user token due to unhandled partial fill refunds for swap via 1inch in dexaggregatorwrapperwithpredicateproxy&#x20;
+265	solidity	plume-or-attackathon	Proxy / Upgrade,Slippage	53022 sc critical funds are not properly refunded to user which calls for swap on the dex aggregator
+411	solidity	Audit Competition | ENS	Proxy / Upgrade	89593 w a critical incorrect scope inference in the resolver roles editor leaves a removed user s resolver wide grant live up to role upgrade
+413	typescript	Audit Competition | ENS	Cross Chain,Proxy / Upgrade	89611 w a critical resolver remove user revokes only one name and leaves global address upgrade authority active
+453	solidity	Audit Competition | ENS	Proxy / Upgrade	90678 w a critical explorer remove user revokes one resolver scope leaving removed accounts with sibling name roles and global upgrade authority
+459	unknown	Audit Competition | ENS	Proxy / Upgrade	90770 w a critical remove user from all roles revokes one resolver scope and leaves address control authority active
+532	javascript	Audit Competition | ENS	Proxy / Upgrade	92112 w a critical a direct registry url applies registry bit 0 to a resolver and grants address control
+540	typescript	Audit Competition | ENS	Access Control,Cross Chain,Proxy / Upgrade	92257 w a critical resolver role editor upgrades a name scoped grant to resolver root submitting a broader transaction than the operator selected
+559	solidity	Audit Competition | ENS	Proxy / Upgrade	92545 w a critical removing a resolver user leaves root upgrade authority intact
+595	typescript	Audit Competition | ENS	Proxy / Upgrade	92773 w a critical unresolved resolver scopes turn scoped set address edits into resolver wide grants
+675	rust	IOP | ThunderNFT	Proxy / Upgrade	IOP _ ThunderNFT 34930 - [Smart Contract - Critical] User can only trade token when ERC is used
+54552	unknown	zkevm	Proxy / Upgrade,Signature Verification	zkEVM engagement 1 Spearbit 27 March
+54555	unknown	optimism upgrade13	Initialization,Missing Check,Proxy / Upgrade,Weird ERC20	Optimism Upgrade13 Spearbit Security Review January 2025
+54705	unknown	kinetiq	Initialization,Precision Loss,Proxy / Upgrade	Kinetiq Spearbit Security Review March 2025
+54717	unknown	report	Initialization,Integer Overflow,Missing Check,Oracle Manipulation,Precision Loss,Proxy / Upgrade	report cantinacode alto money solo 1204
+54738	unknown	optimism	Initialization,Proxy / Upgrade,Signature Verification	Optimism Spearbit Security Review May 2025
+54790	unknown	paper	Cross Chain,Proxy / Upgrade	paper
+71380	unknown	Cyfrin Securitize Vault V1	Proxy / Upgrade	Unnecessary modifier
+71449	unknown	Cyfrin Stake Link	Proxy / Upgrade,Storage Collision	Storage gap discrepancy during upgrade causes storage collision in vault controller strategies
+71678	unknown	Cyfrin Stakedotlink Stakingproxy	Denial of Service,Proxy / Upgrade	Instant withdrawals in priority pool can result in loss of funds for StakingProxy contract
+71680	unknown	Cyfrin Stakedotlink Stakingproxy	Governance,Proxy / Upgrade,Storage Collision	Storage collision risk in UUPS upgradeable `StakingProxy` due to missing storage gap
+71681	unknown	Cyfrin D2	Proxy / Upgrade	`GMXV2_Module` withdrawal functionality is broken due to missing callback implementation
+73175	unknown	Cyfrin Linea Mixed Upgrade	Access Control,Event / Logging,Initialization,Proxy / Upgrade	Not emitting event to log the version's change when reinitializing the `LineaRollup` contract
+73695	unknown	Cyfrin Highway Solana	Proxy / Upgrade,Signature Verification	Known-discrete-log BN254 mappings make aggregate attestations transferable and public PoPs expose reusable G2 signing bases

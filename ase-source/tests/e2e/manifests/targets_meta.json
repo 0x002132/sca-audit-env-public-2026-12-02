@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-11-28T04:23:00Z",
+  "counts": {
+    "aurora_repos": 9,
+    "sca_targets": 13,
+    "sca_1inch_subrepos": 7,
+    "sca_repos_flattened": 19,
+    "all_top_level_targets": 22,
+    "total_entries": 29
+  },
+  "targets": [
+    {
+      "name": "aurora-controller-factory",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-controller-factory",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust"],
+      "doc_config_languages": ["toml", "yaml", "markdown"],
+      "code_file_counts": {"rust": 16}
+    },
+    {
+      "name": "aurora-engine-develop",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-engine-develop",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust", "solidity", "shell", "javascript"],
+      "doc_config_languages": ["json", "toml", "yaml", "markdown"],
+      "code_file_counts": {"rust": 208, "solidity": 22, "shell": 5, "javascript": 4}
+    },
+    {
+      "name": "aurora-engine-master",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-engine-master",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust", "solidity", "shell", "javascript"],
+      "doc_config_languages": ["json", "toml", "yaml", "markdown"],
+      "code_file_counts": {"rust": 208, "solidity": 22, "shell": 5, "javascript": 4}
+    },
+    {
+      "name": "aurora-eth-connector",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-eth-connector",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust"],
+      "doc_config_languages": ["yaml", "toml", "markdown"],
+      "code_file_counts": {"rust": 11}
+    },
+    {
+      "name": "aurora-forwarder-contracts",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/aurora-forwarder-contracts",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust"],
+      "doc_config_languages": ["toml", "yaml", "markdown"],
+      "code_file_counts": {"rust": 25}
+    },
+    {
+      "name": "btc-light-client-contract",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/btc-light-client-contract",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust", "shell", "python"],
+      "doc_config_languages": ["yaml", "toml", "markdown", "json"],
+      "code_file_counts": {"rust": 27, "shell": 1, "python": 1}
+    },
+    {
+      "name": "near-plugins",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/near-plugins",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust"],
+      "doc_config_languages": ["toml", "markdown", "yaml"],
+      "code_file_counts": {"rust": 35}
+    },
+    {
+      "name": "omni-bridge",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/omni-bridge",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust", "solidity", "typescript", "move", "cairo", "python", "shell"],
+      "doc_config_languages": ["json", "toml", "markdown", "yaml"],
+      "code_file_counts": {"rust": 131, "solidity": 18, "typescript": 10, "move": 7, "cairo": 7, "python": 3, "shell": 2}
+    },
+    {
+      "name": "sputnikvm",
+      "path": "/root/.gemini/antigravity/scratch/aurora-audit/sputnikvm",
+      "group": "aurora-audit",
+      "is_git_repo": true,
+      "expected_languages": ["rust"],
+      "doc_config_languages": ["toml", "yaml", "markdown"],
+      "code_file_counts": {"rust": 71}
+    },
+    {
+      "name": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch",
+      "group": "sca-target",
+      "is_git_repo": false,
+      "subrepos": [
+        "1inch/delegating",
+        "1inch/farming",
+        "1inch/fusion-protocol",
+        "1inch/limit-order-protocol",
+        "1inch/solana-crosschain-protocol",
+        "1inch/solana-fusion",
+        "1inch/token-plugins"
+      ],
+      "expected_languages": ["solidity", "javascript", "rust", "typescript", "python"],
+      "doc_config_languages": ["json", "markdown", "toml", "yaml"],
+      "code_file_counts": {"solidity": 203, "javascript": 71, "rust": 52, "typescript": 19, "python": 1}
+    },
+    {
+      "name": "ember",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/ember",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["typescript", "solidity", "shell", "javascript"],
+      "doc_config_languages": ["markdown", "json", "yaml", "toml"],
+      "code_file_counts": {"typescript": 101, "solidity": 41, "shell": 3, "javascript": 2}
+    },
+    {
+      "name": "navi-fresh-20261021",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/navi-fresh-20261021",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["move", "typescript", "shell"],
+      "doc_config_languages": ["toml", "json", "markdown"],
+      "code_file_counts": {"move": 114, "typescript": 17, "shell": 2}
+    },
+    {
+      "name": "relay-depository",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-depository",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["solidity", "typescript", "shell", "javascript", "rust", "func", "move"],
+      "doc_config_languages": ["json", "markdown", "toml"],
+      "code_file_counts": {"solidity": 9, "typescript": 9, "shell": 2, "javascript": 2, "rust": 2, "func": 2, "move": 1}
+    },
+    {
+      "name": "relay-docs",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-docs",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["javascript"],
+      "doc_config_languages": ["markdown", "yaml", "json"],
+      "code_file_counts": {"javascript": 6}
+    },
+    {
+      "name": "relay-kit",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-kit",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["typescript", "javascript"],
+      "doc_config_languages": ["json", "markdown", "yaml"],
+      "code_file_counts": {"typescript": 334, "javascript": 10}
+    },
+    {
+      "name": "relay-periphery",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-periphery",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["solidity", "shell"],
+      "doc_config_languages": ["markdown", "yaml", "json", "toml"],
+      "code_file_counts": {"solidity": 38, "shell": 6}
+    },
+    {
+      "name": "relay-protocol-oracle",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-protocol-oracle",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["typescript", "shell", "javascript"],
+      "doc_config_languages": ["json", "yaml", "toml", "markdown"],
+      "code_file_counts": {"typescript": 110, "shell": 2, "javascript": 2}
+    },
+    {
+      "name": "relay-protocol-sdk",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-protocol-sdk",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["typescript"],
+      "doc_config_languages": ["json", "yaml", "markdown"],
+      "code_file_counts": {"typescript": 18}
+    },
+    {
+      "name": "relay-settlement",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/relay-settlement",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["typescript", "solidity", "javascript", "rust", "shell", "sql"],
+      "doc_config_languages": ["json", "markdown", "toml", "yaml"],
+      "code_file_counts": {"typescript": 421, "solidity": 310, "javascript": 16, "rust": 13, "shell": 10, "sql": 5}
+    },
+    {
+      "name": "solidity-utils",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/solidity-utils",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["solidity", "typescript", "javascript"],
+      "doc_config_languages": ["markdown", "json", "yaml", "toml"],
+      "code_file_counts": {"solidity": 76, "typescript": 46, "javascript": 3}
+    },
+    {
+      "name": "swap-vm",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/swap-vm",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["solidity"],
+      "doc_config_languages": ["markdown", "json", "yaml", "toml"],
+      "code_file_counts": {"solidity": 163}
+    },
+    {
+      "name": "v4lend",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/v4lend",
+      "group": "sca-target",
+      "is_git_repo": true,
+      "expected_languages": ["solidity", "shell"],
+      "doc_config_languages": ["markdown", "json", "yaml", "toml"],
+      "code_file_counts": {"solidity": 144, "shell": 4}
+    }
+  ],
+  "oneinch_subrepos": [
+    {
+      "name": "1inch/delegating",
+      "parent": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch/delegating",
+      "group": "sca-1inch-subrepo",
+      "is_git_repo": true,
+      "expected_languages": ["solidity", "javascript"],
+      "doc_config_languages": ["json", "markdown", "yaml"],
+      "code_file_counts": {"solidity": 8, "javascript": 5}
+    },
+    {
+      "name": "1inch/farming",
+      "parent": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch/farming",
+      "group": "sca-1inch-subrepo",
+      "is_git_repo": true,
+      "expected_languages": ["solidity", "javascript"],
+      "doc_config_languages": ["markdown", "json", "yaml"],
+      "code_file_counts": {"solidity": 12, "javascript": 7}
+    },
+    {
+      "name": "1inch/fusion-protocol",
+      "parent": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch/fusion-protocol",
+      "group": "sca-1inch-subrepo",
+      "is_git_repo": true,
+      "expected_languages": ["javascript", "solidity"],
+      "doc_config_languages": ["json", "markdown", "yaml"],
+      "code_file_counts": {"javascript": 19, "solidity": 14}
+    },
+    {
+      "name": "1inch/limit-order-protocol",
+      "parent": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch/limit-order-protocol",
+      "group": "sca-1inch-subrepo",
+      "is_git_repo": true,
+      "expected_languages": ["solidity", "javascript"],
+      "doc_config_languages": ["json", "markdown", "yaml"],
+      "code_file_counts": {"solidity": 54, "javascript": 34}
+    },
+    {
+      "name": "1inch/solana-crosschain-protocol",
+      "parent": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch/solana-crosschain-protocol",
+      "group": "sca-1inch-subrepo",
+      "is_git_repo": true,
+      "expected_languages": ["rust"],
+      "doc_config_languages": ["toml", "yaml", "json"],
+      "code_file_counts": {"rust": 38}
+    },
+    {
+      "name": "1inch/solana-fusion",
+      "parent": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch/solana-fusion",
+      "group": "sca-1inch-subrepo",
+      "is_git_repo": true,
+      "expected_languages": ["typescript", "rust", "python"],
+      "doc_config_languages": ["json", "toml", "yaml", "markdown"],
+      "code_file_counts": {"typescript": 19, "rust": 14, "python": 1}
+    },
+    {
+      "name": "1inch/token-plugins",
+      "parent": "1inch",
+      "path": "/root/SMART_CONTRACT_AUDIT/targets/1inch/token-plugins",
+      "group": "sca-1inch-subrepo",
+      "is_git_repo": true,
+      "expected_languages": ["solidity", "javascript"],
+      "doc_config_languages": ["json", "markdown", "yaml"],
+      "code_file_counts": {"solidity": 11, "javascript": 4}
+    }
+  ]
+}

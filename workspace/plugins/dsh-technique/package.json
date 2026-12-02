@@ -1,0 +1,17 @@
+{
+  "name": "dsh-technique",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "link:../dsh-team/node_modules/@deepseek-ai/schemastery",
+    "@deepseek-ai/dsh-tools": "link:../dsh-team/node_modules/@deepseek-ai/dsh-tools",
+    "@deepseek-ai/cordis": "link:../dsh-team/node_modules/@deepseek-ai/cordis"
+  },
+  "description": "Technique and lesson ledger: which audit technique actually converted on our own runs, and what kills the shapes we refuted"
+}

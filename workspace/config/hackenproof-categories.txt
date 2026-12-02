@@ -1,0 +1,45 @@
+Blockchain|DoS with (Unexpected) revert
+Blockchain|Transaction-Ordering Dependence (TOD) / Front Running
+Blockchain|Timestamp Dependence
+Blockchain|Integer Underflow
+Blockchain|Forcibly Sending Ether to a Contract
+Blockchain|DoS with Block Gas Limit
+Blockchain|Race Conditions
+Blockchain|Reentrancy
+Blockchain|Cross-function Race Conditions
+Blockchain|Pitfalls in Race Condition Solutions
+Business Logic Errors
+Unsecure Design
+Memory Corruption|Integer Overflow
+Memory Corruption|Array Index Underflow
+Memory Corruption|Off-by-one Error
+Memory Corruption|Type Confusion
+Memory Corruption|Wrap-around Error
+Memory Corruption|Write-what-where Condition
+Memory Corruption|Incorrect Calculation of Buffer Size
+Tainted Input|Parameter Pollution
+Tainted Input|Spoof Error Message Content
+Incorrect Type Handling
+Insufficient Cryptography|Cryptographic Issues - Generic
+Insufficient Cryptography|Reusing a Nonce, Key Pair in Encryption
+Insufficient Cryptography|Missing Required Cryptographic Step
+Insufficient Cryptography|Use of Insufficiently Random Values
+Insufficient Cryptography|Cryptography Implementation Flaw
+Broken Access Control (BAC)|Improper Access Control
+Broken Access Control (BAC)|Privilege Escalation
+Broken Access Control (BAC)|Improper Authentication
+Broken Access Control (BAC)|Insecure Direct Object Reference (IDOR)
+Broken Access Control (BAC)|Brute Force
+Broken Access Control (BAC)|Lack of Rate Limiting Protections (i.e. CAPTCHA)
+DoS|Application-Level Denial-of-Service (DoS)
+DoS|DoS against a specific user
+Sensitive Data Exposure|Information Exposure
+Sensitive Data Exposure|Critically Sensitive Data
+Server Security Misconfiguration|Using Default Credentials
+Unsecure Design|Violation of Secure Design Principles
+Unsecure Design|Use of Hard-coded Password
+Unsecure Design|Use of Hard-coded Credentials
+Unsecure Design|Token is Not Invalidated After Use
+Unsecure Design|Token Has Long Timed Expiry
+Remote execution|Remote Code Execution (RCE)
+Other

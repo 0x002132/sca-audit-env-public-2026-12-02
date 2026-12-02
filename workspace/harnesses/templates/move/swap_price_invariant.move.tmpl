@@ -1,0 +1,48 @@
+// Price-invariant swap grid for AMM/CLMM move modules.
+// The token-sum invariant is ambiguous when the two sides are different assets, so the
+// property is stated in price terms: the pool must never trade at a better price than
+// its own reserves imply, and the reserve product must not fall.
+module grid::swap_price_invariant;
+
+#[test_only]
+use sui::test_scenario;
+
+// quote_value converts an amount of either asset into the pool's numeraire at the
+// pre-trade marginal price. Without it "no free money" compares apples to oranges.
+#[test_only]
+fun quote_value(amount: u128, reserve: u128, other: u128): u128 {
+    if (reserve == 0) 0 else (amount * other) / reserve
+}
+
+#[test]
+#[expected_failure(abort_code = 0)] // replace with the module's own abort when a bug exists
+fun price_never_improves_for_the_trader() {
+    // setup: pool with known reserves, trader with both assets
+    // act: swap dx of A for B
+    // assert: quote_value(dy, reserve_b, reserve_a) <= quote_value(dx, reserve_a, reserve_b)
+    // a swap that returns more quote value than it takes is the defect this row hunts
+    abort 0
+}
+
+#[test]
+fun reserve_product_never_falls() {
+    // setup: pool reserves (x, y), fee bps
+    // act: one swap of each direction, seeded PRNG grid (200 samples for tick-heavy math)
+    // assert: x*y after >= x*y before - fee_allowance
+    // assert: price after == reserves ratio after (no stale price carried across the swap)
+}
+
+#[test]
+#[expected_failure]
+fun missing_fee_breaks_product() {
+    // control: same grid against a build that skips the fee deduction
+    // this test must FAIL on the healthy build and PASS on the mutated build
+    abort 0
+}
+
+#[test]
+fun round_trip_is_not_profitable() {
+    // act: swap A->B then B->A in the same transaction
+    // assert: final balances <= initial balances for the trader, for every seed
+    // this is the property the token-sum formulation could not state without ambiguity
+}

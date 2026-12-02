@@ -1,0 +1,18 @@
+finding_id	language	protocol	tags	title
+144	rust	IOP | Fluid Protocol	Liquidation,Reentrancy	[SC-Critical] lock issue bricks the redeem functionality
+145	solidity	IOP | Fluid Protocol	Reentrancy	[SC-Critical] CRITICAL-02 / The contract could be permanently locked due to not reseting the
+203	rust	Attackathon | Movement Labs	Cross Chain	41987 bc critical oversized blocks split the chain
+205	unknown	Attackathon | Movement Labs	Access Control	[BC-Critical] Using `blob.GetAll` instead of `blob.Get` for Celestia DA opens full nodes to fraudulent block attacks
+225	rust	Attackathon | Movement Labs		[BC-Critical] Potential Deadlock or Panic Due to Concurrent Lock Acquisition in `TransactionPipe`
+232	rust	Attackathon | Movement Labs		[BC-Critical] Deadlock in `submit_transaction()`
+302	solidity	Audit Comp | Alchemix V3	Governance,Liquidation	57582 sc critical calling earmark one block apart skips the block s earmark value
+306	javascript	Audit Comp | Belong		57628 sc critical improper transfer can lead to funds been frozen
+307	solidity	Audit Comp | Belong	Denial of Service,Proxy / Upgrade	57635 sc critical erc4626 share transfers desynchronize time lock ledger blocking standard withdrawals for recipients
+312	solidity	Audit Comp | Alchemix V3		57774 sc critical redemption earmark mechanism can be permanently blocked via single block earmark calls
+318	solidity	Audit Comp | Belong		57932 sc critical attacker can bypass stake lock
+345	solidity	Audit Comp | Alchemix V3	Integer Overflow,Liquidation	58531 sc critical querygraph function zero return bug causing tracking earmarking failure over progressive block intervals
+347	solidity	Audit Comp | Alchemix V3	Access Control	58564 sc critical earmarked funds fail to accumulate when earmark is called in consecutive blocks
+525	typescript	Audit Competition | ENS	Proxy / Upgrade	91982 w a critical manager keep v1 migration of a locked custom resolver name freezes record control
+673	solidity	IOP | ThunderNFT	Hardcoded Address	IOP _ ThunderNFT 34736 - [Smart Contract - Critical] ERC tokens are stuck on the contract if more th
+54782	unknown	locke		Locke Spearbit Security Review
+72487	unknown	Cyfrin Accountable	Denial of Service,Precision Loss	Cancelling redeem requests permanently blocks the withdrawal queue

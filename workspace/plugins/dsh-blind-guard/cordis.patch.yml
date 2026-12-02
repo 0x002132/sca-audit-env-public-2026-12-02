@@ -1,0 +1,9 @@
+# dsh-blind-guard bundle patch.
+#
+# prompts/STOP-DEFAULT-AUDIT.md and docs/blindness-logic.md describe the repair; nothing
+# enforced it. blind_guard does: artifacts first, hypotheses after, no judge in the sandbox.
+- insert:
+    - id: blind-guard
+      name: 'dsh-blind-guard'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

@@ -1,0 +1,18 @@
+# dsh-skill-forge bundle patch.
+#
+# One Host row registers four tools into the global tool layer, so an agent can
+# read and validate a skill the moment its files exist, instead of waiting for
+# the session's skill catalog to be rebuilt:
+#
+#   skill_list   enumerate skills in the workspace roots with row counts
+#   skill_read   return SKILL.md (and CORPUS.tsv rows) by name, straight from disk
+#   skill_check  frontmatter / corpus / registry gates in one call
+#   skill_link   add or remove the registry symlink that makes a skill visible
+#
+# `root` is the audit workspace; the DSH_SKILL_ROOT environment variable
+# overrides it per process.
+- insert:
+    - id: skill-forge
+      name: 'dsh-skill-forge'
+      config:
+        root: /root/SMART_CONTRACT_AUDIT

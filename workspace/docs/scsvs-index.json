@@ -1,0 +1,1170 @@
+{
+  "schema": "scsvs-index/1",
+  "source": "github.com/securing/SCSVS",
+  "versions": [
+    "1.1",
+    "1.2"
+  ],
+  "sections": [
+    {
+      "version": "1.1",
+      "code": "V1",
+      "title": "Architecture, design and threat modeling",
+      "file": "0x10-V1-Architecture-Design-Threat-modelling.md",
+      "items": [
+        {
+          "id": "1.1",
+          "text": "Verify that the every introduced design change is preceded by an earlier threat modeling."
+        },
+        {
+          "id": "1.2",
+          "text": "Verify that the documentation clearly and precisely defines all trust boundaries in the contract (trusted relations with other contracts and significant data flows)."
+        },
+        {
+          "id": "1.3",
+          "text": "Verify that the SCSVS, security requirements or policy is available to all developers and testers."
+        },
+        {
+          "id": "1.4",
+          "text": "Verify that there exists an upgrade process for the contract which allows to deploy the security fixes or it is clearly stated that the contract is not upgradeable."
+        },
+        {
+          "id": "1.5",
+          "text": "Verify that the events for the (state changing/crucial for business) operations are defined"
+        },
+        {
+          "id": "1.6",
+          "text": "Verify that there is a component that monitors the contract activity using events."
+        },
+        {
+          "id": "1.7",
+          "text": "Verify that there exists a mechanism that can temporarily stop the sensitive functionalities of the contract in case of a new attack. This mechanism should not block access to the assets (e.g. tokens) for the owners."
+        },
+        {
+          "id": "1.8",
+          "text": "Verify that there is a policy to track new security bugs and to update the libraries to the latest secure version."
+        },
+        {
+          "id": "1.9",
+          "text": "Verify that the value of cryptocurrencies kept on contract is controlled and at the minimal acceptable level."
+        },
+        {
+          "id": "1.10",
+          "text": "Verify that if the fallback function can be called by anyone it is included in the threat modelling."
+        },
+        {
+          "id": "1.11",
+          "text": "Verify that the business logic in contracts is consistent. Important changes in the logic should be allowed for all or none of the contracts."
+        },
+        {
+          "id": "1.12",
+          "text": "Verify that code analysis tools are in use that can detect potentially malicious code."
+        },
+        {
+          "id": "1.13",
+          "text": "Verify that the latest version of the major Solidity release is used."
+        },
+        {
+          "id": "1.14",
+          "text": "Verify that, when using the external implementation of contract, you use the current version which has not been superseded."
+        },
+        {
+          "id": "1.15",
+          "text": "Verify that there are no vulnerabilities associated with system architecture and design."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V2",
+      "title": "Access control",
+      "file": "0x11-V2-Access-Control.md",
+      "items": [
+        {
+          "id": "2.1",
+          "text": "Verify that the principle of least privilege exists, other contracts should only be able to access functions and data for which they possess specific authorization."
+        },
+        {
+          "id": "2.2",
+          "text": "Verify that new contracts with access to the audited contract adhere to the principle of minimum rights by default. Contracts should have a minimal or no permission until access to the new features is explicitly granted."
+        },
+        {
+          "id": "2.3",
+          "text": "Verify that the creator of the contract complies with the rule of least privilege and their rights strictly follow the documentation."
+        },
+        {
+          "id": "2.4",
+          "text": "Verify that the contract enforces the access control rules specified in a trusted contract, especially if the dApp client-side access control is present (as the client-side access control can be easily bypassed)."
+        },
+        {
+          "id": "2.5",
+          "text": "Verify that there is a centralized mechanism for protecting access to each type of protected resource."
+        },
+        {
+          "id": "2.6",
+          "text": "Verify that the calls to external contracts are allowed only if necessary."
+        },
+        {
+          "id": "2.7",
+          "text": "Verify that visibility of all functions is specified."
+        },
+        {
+          "id": "2.8",
+          "text": "Verify that the initialization functions are marked internal and cannot be executed twice."
+        },
+        {
+          "id": "2.9",
+          "text": "Verify that the code of modifiers is clear and simple. The logic should not contain external calls to untrusted contracts."
+        },
+        {
+          "id": "2.10",
+          "text": "Verify that the contract relies on the data provided by right sender and contract does not rely on _tx.origin_ value."
+        },
+        {
+          "id": "2.11",
+          "text": "Verify that all user and data attributes used by access controls are kept in trusted contract and cannot be manipulated by other contracts unless specifically authorized."
+        },
+        {
+          "id": "2.12",
+          "text": "Verify that the access controls fail securely including when a revert occurs."
+        },
+        {
+          "id": "2.13",
+          "text": "Verify that there are no vulnerabilities associated with access control."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V3",
+      "title": "Blockchain data",
+      "file": "0x12-V3-Blockchain-Data.md",
+      "items": [
+        {
+          "id": "3.1",
+          "text": "Verify that any data saved in the contracts is not considered safe or private (even private variables)."
+        },
+        {
+          "id": "3.2",
+          "text": "Verify that no confidential data is stored in the blockchain (passwords, personal data, token etc.)."
+        },
+        {
+          "id": "3.3",
+          "text": "Verify that the list of sensitive data processed by the smart contract is identified, and that there is an explicit policy for how access to this data must be controlled and enforced under relevant data protection directives."
+        },
+        {
+          "id": "3.4",
+          "text": "Verify that there is a component that monitors access to sensitive contract data using events."
+        },
+        {
+          "id": "3.5",
+          "text": "Verify that contract does not use string literals as keys for mappings. Verify that global constants are used instead to prevent Homoglyph attack."
+        },
+        {
+          "id": "3.6",
+          "text": "Verify that there are no vulnerabilities associated with blockchain data."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V4",
+      "title": "Communications",
+      "file": "0x13-V4-Communications.md",
+      "items": [
+        {
+          "id": "4.1",
+          "text": "Verify that libraries which are not part of the application (but the smart contract relies on to operate) are identified."
+        },
+        {
+          "id": "4.2",
+          "text": "Verify that contract does not use hard-coded addresses unless necessary. If the hard coded address is used, make sure that its contract has been audited."
+        },
+        {
+          "id": "4.3",
+          "text": "Verify that contracts and libraries which call external security services have a centralized implementation."
+        },
+        {
+          "id": "4.4",
+          "text": "Verify that *delegatecall* is not used with untrusted contracts."
+        },
+        {
+          "id": "4.5",
+          "text": "Verify that re-entrancy attack is mitigated by blocking recursive calls from other contracts. Do not use *call* and *send* function unless it is a must."
+        },
+        {
+          "id": "4.6",
+          "text": "Verify that the result of low-level function calls (e.g. *send*, *delegatecall*, *call*) from another contracts is checked."
+        },
+        {
+          "id": "4.7",
+          "text": "Verify that third party contracts do not shadow special functions (e.g. *revert*)."
+        },
+        {
+          "id": "4.8",
+          "text": "Verify that there are no vulnerabilities associated with communications."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V5",
+      "title": "Arithmetic",
+      "file": "0x14-V5-Arithmetic.md",
+      "items": [
+        {
+          "id": "5.1",
+          "text": "Verify that the values and math operations are resistant to integer overflows. Use SafeMath library for arithmetic operations before solidity 0.8.*."
+        },
+        {
+          "id": "5.2",
+          "text": "Verify that the unchecked code snippets from Solidity 0.8.* do not introduce integer under/overflows."
+        },
+        {
+          "id": "5.3",
+          "text": "Verify that the extreme values (e.g. maximum and minimum values of the variable type) are considered and does change the logic flow of the contract."
+        },
+        {
+          "id": "5.4",
+          "text": "Verify that non-strict inequality is used for balance equality."
+        },
+        {
+          "id": "5.5",
+          "text": "Verify that there is a correct order of magnitude in the calculations."
+        },
+        {
+          "id": "5.6",
+          "text": "Verify that in calculations, multiplication is performed before division for accuracy."
+        },
+        {
+          "id": "5.7",
+          "text": "Verify that there are no vulnerabilities associated with arithmetics."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V6",
+      "title": "Malicious input handling",
+      "file": "0x15-V6-Malicious-Input-Handling.md",
+      "items": [
+        {
+          "id": "6.1",
+          "text": "Verify that if the input (function parameters) is validated, the positive validation approach (allowlisting) is used where possible."
+        },
+        {
+          "id": "6.2",
+          "text": "Verify that the length of the address being passed is determined and validated by smart contract."
+        },
+        {
+          "id": "6.3",
+          "text": "Verify that there are no vulnerabilities associated with malicious input handling."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V7",
+      "title": "Gas usage & limitations",
+      "file": "0x16-V7-Gas-Usage-And-Limitations.md",
+      "items": [
+        {
+          "id": "7.1",
+          "text": "Verify that the usage of gas in the smart contract is anticipated, defined and has clear limitations that cannot be exceeded. Both, code structure and malicious input should not cause gas exhaustion."
+        },
+        {
+          "id": "7.2",
+          "text": "Verify that two types of the addresses are considered when using the send function. Sending Ether to the contract address costs more than sending Ether to the personal address."
+        },
+        {
+          "id": "7.3",
+          "text": "Verify that the contract does not iterate over unbound loops."
+        },
+        {
+          "id": "7.4",
+          "text": "Verify that the contract does not check whether the address is a contract using *extcodesize* opcode."
+        },
+        {
+          "id": "7.5",
+          "text": "Verify that the contract does not generate pseudorandom numbers trivially basing on the information from blockchain (e.g. seeding with the block number)."
+        },
+        {
+          "id": "7.6",
+          "text": "Verify that the contract does not assume fixed-point precision but uses a multiplier or store both the numerator and denominator instead."
+        },
+        {
+          "id": "7.7",
+          "text": "Verify that, if signed transactions are used for relaying, the signatures are created in the same way for every possible flow to prevent replay attacks."
+        },
+        {
+          "id": "7.8",
+          "text": "Verify that there exists a mechanism that protects the contract from a replay attack in case of a hard-fork."
+        },
+        {
+          "id": "7.9",
+          "text": "Verify that all library functions that should be upgradeable are not internal."
+        },
+        {
+          "id": "7.10",
+          "text": "Verify that the *external* keyword is used for functions that can be called externally only to save gas."
+        },
+        {
+          "id": "7.11",
+          "text": "Verify that there is no hard-coded amount of gas assigned to the function call (the gas prices may vary in the future)."
+        },
+        {
+          "id": "7.12",
+          "text": "Verify that there are no vulnerabilities associated with gas usage & limitations."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V8",
+      "title": "Business logic",
+      "file": "0x17-V8-Business-Logic.md",
+      "items": [
+        {
+          "id": "8.1",
+          "text": "Verify that the contract logic implementation corresponds to the documentation."
+        },
+        {
+          "id": "8.2",
+          "text": "Verify that the business logic flows of smart contracts proceed in a sequential step order and it is not possible to skip any part of it or to do it in a different order than designed."
+        },
+        {
+          "id": "8.3",
+          "text": "Verify that the contract has business limits and correctly enforces it."
+        },
+        {
+          "id": "8.4",
+          "text": "Verify that the business logic of contract does not rely on the values retrieved from untrusted contracts with multiple calls of the same function."
+        },
+        {
+          "id": "8.5",
+          "text": "Verify that the contract logic does not rely on the balance of contract (e.g. balance == 0)."
+        },
+        {
+          "id": "8.6",
+          "text": "Verify that the sensitive operations of contract do not depend on the block data (i.e. block hash, timestamp)."
+        },
+        {
+          "id": "8.7",
+          "text": "Verify that the contract uses mechanisms that mitigate transaction-ordering dependence (front-running) attacks (e.g. pre-commit scheme)."
+        },
+        {
+          "id": "8.8",
+          "text": "Verify that the contract does not send funds automatically but it lets users withdraw funds on their own in separate transaction instead."
+        },
+        {
+          "id": "8.9",
+          "text": "Verify that the inherited contracts do not contain identical functions or the order of inheritance is carefully specified."
+        },
+        {
+          "id": "8.10",
+          "text": "Verify that the business logic does not compare the extcodehash return value with 0 to check whether another address is contract (the hash of empty data is returned in such case)."
+        },
+        {
+          "id": "8.11",
+          "text": "Verify that there are no vulnerabilities associated with business logic."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V9",
+      "title": "Denial of service",
+      "file": "0x18-V9-Denial-Of-Service.md",
+      "items": [
+        {
+          "id": "9.1",
+          "text": "Verify that the self-destruct functionality is used only if necessary. If it is included in the contract, it should be clearly described in the documentation."
+        },
+        {
+          "id": "9.2",
+          "text": "Verify that the business logic does not block its flows when any of the participants is absent forever."
+        },
+        {
+          "id": "9.3",
+          "text": "Verify that the contract logic does not disincentivize users to use contracts (e.g. the cost of transaction is higher that the profit)."
+        },
+        {
+          "id": "9.4",
+          "text": "Verify that the expressions of functions assert or require to have a passing variant."
+        },
+        {
+          "id": "9.5",
+          "text": "Verify that if the fallback function is not callable by anyone, it is not blocking the functionalities of contract and the contract is not vulnerable to Denial of Service attacks."
+        },
+        {
+          "id": "9.6",
+          "text": "Verify that the function calls to external contracts (e.g. *send*, *call*) are not the arguments of *require* and *assert* functions."
+        },
+        {
+          "id": "9.7",
+          "text": "Verify that the function declarations are callable by the used compiler version (see the *Uncallable function example* link below)."
+        },
+        {
+          "id": "9.8",
+          "text": "Verify that there are no vulnerabilities associated with availability."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V10",
+      "title": "Token",
+      "file": "0x19-V10-Token.md",
+      "items": [
+        {
+          "id": "10.1",
+          "text": "Verify that the token contract follows a tested and stable token standard."
+        },
+        {
+          "id": "10.2",
+          "text": "Use the approve function from the ERC-20 standard to change allowed amount only to 0 or from 0."
+        },
+        {
+          "id": "10.3",
+          "text": "Verify that the contract does not allow to transfer tokens to zero address."
+        },
+        {
+          "id": "10.4",
+          "text": "Verify that the re-entracy attack has been considered when using the token contracts with callbacks (e.g. ERC-777)."
+        },
+        {
+          "id": "10.5",
+          "text": "Verify that the transfer business logic is consistent, especially when re-sending tokens to the same address (msg.sender == destination)."
+        },
+        {
+          "id": "10.6",
+          "text": "Verify that there are no vulnerabilities associated with Token."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V11",
+      "title": "Code clarity",
+      "file": "0x20-V11-Code-Clarity.md",
+      "items": [
+        {
+          "id": "11.1",
+          "text": "Verify that the logic is clear and modularized in multiple simple contracts and functions."
+        },
+        {
+          "id": "11.2",
+          "text": "Verify that the inheritance order is considered for contracts that use multiple inheritance and shadow functions."
+        },
+        {
+          "id": "11.3",
+          "text": "Verify that the contract uses existing and tested code (e.g. token contract or mechanisms like *ownable*) instead of implementing its own."
+        },
+        {
+          "id": "11.4",
+          "text": "Verify that the same rules for variable naming are followed throughout all the contracts (e.g. use the same variable name for the same object)."
+        },
+        {
+          "id": "11.5",
+          "text": "Verify that variables with similar names are not used."
+        },
+        {
+          "id": "11.6",
+          "text": "Verify that all variables are defined as storage or memory variable."
+        },
+        {
+          "id": "11.7",
+          "text": "Verify that all storage variables are initialised."
+        },
+        {
+          "id": "11.8",
+          "text": "Verify that the constructor keyword is used for Solidity version greater than 0.4.24. For older versions of Solidity make sure the constructor name is the same as contract's name."
+        },
+        {
+          "id": "11.9",
+          "text": "Verify that the functions which specify a return type return the value."
+        },
+        {
+          "id": "11.10",
+          "text": "Verify that all functions are used. Unused ones should be removed."
+        },
+        {
+          "id": "11.11",
+          "text": "Verify that the *require* function is used instead of the *revert* function in *if* statement."
+        },
+        {
+          "id": "11.12",
+          "text": "Verify that the *assert* function is used to test for internal errors and the *require* function is used to ensure a valid condition on the input from users and external contracts."
+        },
+        {
+          "id": "11.13",
+          "text": "Verify that assembly code is used only if necessary."
+        },
+        {
+          "id": "11.14",
+          "text": "Verify that there is a description in the form of 1-2 short sentences of what the contract is for at the beginning of the contract."
+        },
+        {
+          "id": "11.15",
+          "text": "Verify that if the system uses a ready-made implementation of the contract, it has been marked in the comment. If it contains changes from the original, those have been specified."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V12",
+      "title": "Test coverage",
+      "file": "0x21-V12-Test-Coverage.md",
+      "items": [
+        {
+          "id": "12.1",
+          "text": "Verify that considered as sensitive functions of verified contract are covered with tests in the development phase."
+        },
+        {
+          "id": "12.2",
+          "text": "Verify that the implementation of verified contract has been checked for security vulnerabilities using static and dynamic analysis."
+        },
+        {
+          "id": "12.3",
+          "text": "Verify that the specification of smart contract has been formally verified."
+        },
+        {
+          "id": "12.4",
+          "text": "Verify that the specification and the result of formal verification is included in the documentation."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "code": "V14",
+      "title": "Decentralized Finance",
+      "file": "0x23-V14-Decentralized-Finance.md",
+      "items": [
+        {
+          "id": "14.2",
+          "text": "Verify that the functions which change lender's balance and lend cryptocurrency are non-re-entrant if the smart contract allows to borrow the main platform's cryptocurrency (e.g. Ethereum). It blocks the attacks that update the borrower's balance during the flash loan execution."
+        },
+        {
+          "id": "14.3",
+          "text": "Verify that the flash loan function can call only a predefined function on the receiver contract. If it is possible, define a trusted subset of contracts to be called. Usually, the sender (borrower) contract is the one to be called back."
+        },
+        {
+          "id": "14.4",
+          "text": "Verify that the receiver's function that handles borrowed ETH or tokens can be called only by the pool and within a process initiated by the receiver's owner or other trusted source (e.g. multisig), if it includes potentially dangerous operations (e.g. sending back more ETH/tokens than borrowed)."
+        },
+        {
+          "id": "14.5",
+          "text": "Verify that the calculations of the share in a liquidity pool are performed with the highest possible precision (e.g. if the contribution is calculated for ETH it should be done with 18 decimals precision - for Wei, not Ether). The dividend must be multiplied by the 10 to the power of the number of decimals (e.g. dividend * 10**18 / divisor)."
+        },
+        {
+          "id": "14.6",
+          "text": "Verify that the rewards cannot be calculated and distributed within the same function call that deposits tokens (it should also be defined as non-re-entrant). That protects from the momentary fluctuations in shares."
+        },
+        {
+          "id": "14.7",
+          "text": "Verify that the governance contracts are protected from the attacks that use flash loans. One possible security is to require the process of depositing governance tokens and proposing a change to be executed in different transactions included in different blocks."
+        },
+        {
+          "id": "14.8",
+          "text": "Verify that, when using an on-chain oracles, the smart contract is able to pause the operations based on the oracle's result (in case of oracle has been compromised)."
+        },
+        {
+          "id": "14.9",
+          "text": "Verify that the external contracts (even trusted) that are allowed to change the attributes of the smart contract (e.g. token price) have the following limitations implemented: a thresholds for the change (e.g. no more/less than 5%) and a limit of updates (e.g. one update per day)."
+        },
+        {
+          "id": "14.10",
+          "text": "Verify that the smart contract attributes that can be updated by the external contracts (even trusted) are monitored (e.g. using events) and the procedure of incident response is implemented (e.g. the response to an ongoing attack)."
+        },
+        {
+          "id": "14.11",
+          "text": "Verify that the complex math operations that consist of both multiplication and division operations firstly perform the multiplications and then division."
+        },
+        {
+          "id": "14.12",
+          "text": "Verify that, when calculating conversion price (e.g. price in ETH for selling a token), the numerator and denominator are multiplied by the reserves (see the *getInputPrice* function in *UniswapExchange* contract as an example)."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V1",
+      "title": "Architecture, design and threat modeling",
+      "file": "0x10-V1-Architecture-Design-Threat-modelling.md",
+      "items": [
+        {
+          "id": "1.1",
+          "text": "Verify that the every introduced design change is preceded by an earlier threat modeling."
+        },
+        {
+          "id": "1.2",
+          "text": "Verify that the documentation clearly and precisely defines all trust boundaries in the contract (trusted relations with other contracts and significant data flows)."
+        },
+        {
+          "id": "1.3",
+          "text": "Verify that the SCSVS, security requirements or policy is available to all developers and testers."
+        },
+        {
+          "id": "1.4",
+          "text": "Verify that there exists an upgrade process for the contract which allows to deploy the security fixes or it is clearly stated that the contract is not upgradeable."
+        },
+        {
+          "id": "1.5",
+          "text": "Verify that the events for the (state changing/crucial for business) operations are defined"
+        },
+        {
+          "id": "1.6",
+          "text": "Verify that there is a component that monitors the contract activity using events."
+        },
+        {
+          "id": "1.7",
+          "text": "Verify that there exists a mechanism that can temporarily stop the sensitive functionalities of the contract in case of a new attack. This mechanism should not block access to the assets (e.g. tokens) for the owners."
+        },
+        {
+          "id": "1.8",
+          "text": "Verify that there is a policy to track new security bugs and to update the libraries to the latest secure version."
+        },
+        {
+          "id": "1.9",
+          "text": "Verify that the value of cryptocurrencies kept on contract is controlled and at the minimal acceptable level."
+        },
+        {
+          "id": "1.10",
+          "text": "Verify that if the fallback function can be called by anyone it is included in the threat modelling."
+        },
+        {
+          "id": "1.11",
+          "text": "Verify that the business logic in contracts is consistent. Important changes in the logic should be allowed for all or none of the contracts."
+        },
+        {
+          "id": "1.12",
+          "text": "Verify that code analysis tools are in use that can detect potentially malicious code."
+        },
+        {
+          "id": "1.13",
+          "text": "Verify that the latest version of the major Solidity release is used."
+        },
+        {
+          "id": "1.14",
+          "text": "Verify that, when using the external implementation of contract, you use the current version which has not been superseded."
+        },
+        {
+          "id": "1.15",
+          "text": "Verify that there are no vulnerabilities associated with system architecture and design."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V2",
+      "title": "Access control",
+      "file": "0x11-V2-Access-Control.md",
+      "items": [
+        {
+          "id": "2.1",
+          "text": "Verify that the principle of least privilege exists, other contracts should only be able to access functions and data for which they possess specific authorization."
+        },
+        {
+          "id": "2.2",
+          "text": "Verify that new contracts with access to the audited contract adhere to the principle of minimum rights by default. Contracts should have a minimal or no permission until access to the new features is explicitly granted."
+        },
+        {
+          "id": "2.3",
+          "text": "Verify that the creator of the contract complies with the rule of least privilege and their rights strictly follow the documentation."
+        },
+        {
+          "id": "2.4",
+          "text": "Verify that the contract enforces the access control rules specified in a trusted contract, especially if the dApp client-side access control is present (as the client-side access control can be easily bypassed)."
+        },
+        {
+          "id": "2.5",
+          "text": "Verify that there is a centralized mechanism for protecting access to each type of protected resource."
+        },
+        {
+          "id": "2.6",
+          "text": "Verify that the calls to external contracts are allowed only if necessary."
+        },
+        {
+          "id": "2.7",
+          "text": "Verify that visibility of all functions is specified."
+        },
+        {
+          "id": "2.8",
+          "text": "Verify that the initialization functions are marked internal and cannot be executed twice."
+        },
+        {
+          "id": "2.9",
+          "text": "Verify that the code of modifiers is clear and simple. The logic should not contain external calls to untrusted contracts."
+        },
+        {
+          "id": "2.10",
+          "text": "Verify that the contract relies on the data provided by right sender and contract does not rely on _tx.origin_ value."
+        },
+        {
+          "id": "2.11",
+          "text": "Verify that all user and data attributes used by access controls are kept in trusted contract and cannot be manipulated by other contracts unless specifically authorized."
+        },
+        {
+          "id": "2.12",
+          "text": "Verify that the access controls fail securely including when a revert occurs."
+        },
+        {
+          "id": "2.13",
+          "text": "Verify that there are no vulnerabilities associated with access control."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V3",
+      "title": "Blockchain data",
+      "file": "0x12-V3-Blockchain-Data.md",
+      "items": [
+        {
+          "id": "3.1",
+          "text": "Verify that any data saved in the contracts is not considered safe or private (even private variables)."
+        },
+        {
+          "id": "3.2",
+          "text": "Verify that no confidential data is stored in the blockchain (passwords, personal data, token etc.)."
+        },
+        {
+          "id": "3.3",
+          "text": "Verify that the list of sensitive data processed by the smart contract is identified, and that there is an explicit policy for how access to this data must be controlled and enforced under relevant data protection directives."
+        },
+        {
+          "id": "3.4",
+          "text": "Verify that there is a component that monitors access to sensitive contract data using events."
+        },
+        {
+          "id": "3.5",
+          "text": "Verify that contract does not use string literals as keys for mappings. Verify that global constants are used instead to prevent Homoglyph attack."
+        },
+        {
+          "id": "3.6",
+          "text": "Verify that there are no vulnerabilities associated with blockchain data."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V4",
+      "title": "Communications",
+      "file": "0x13-V4-Communications.md",
+      "items": [
+        {
+          "id": "4.1",
+          "text": "Verify that libraries which are not part of the application (but the smart contract relies on to operate) are identified."
+        },
+        {
+          "id": "4.2",
+          "text": "Verify that contract does not use hard-coded addresses unless necessary. If the hard coded address is used, make sure that its contract has been audited."
+        },
+        {
+          "id": "4.3",
+          "text": "Verify that contracts and libraries which call external security services have a centralized implementation."
+        },
+        {
+          "id": "4.4",
+          "text": "Verify that *delegatecall* is not used with untrusted contracts."
+        },
+        {
+          "id": "4.5",
+          "text": "Verify that re-entrancy attack is mitigated by blocking recursive calls from other contracts. Do not use *call* and *send* function unless it is a must."
+        },
+        {
+          "id": "4.6",
+          "text": "Verify that the result of low-level function calls (e.g. *send*, *delegatecall*, *call*) from another contracts is checked."
+        },
+        {
+          "id": "4.7",
+          "text": "Verify that third party contracts do not shadow special functions (e.g. *revert*)."
+        },
+        {
+          "id": "4.8",
+          "text": "Verify that there are no vulnerabilities associated with communications."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V5",
+      "title": "Arithmetic",
+      "file": "0x14-V5-Arithmetic.md",
+      "items": [
+        {
+          "id": "5.1",
+          "text": "Verify that the values and math operations are resistant to integer overflows. Use SafeMath library for arithmetic operations before solidity 0.8.*."
+        },
+        {
+          "id": "5.2",
+          "text": "Verify that the unchecked code snippets from Solidity 0.8.* do not introduce integer under/overflows."
+        },
+        {
+          "id": "5.3",
+          "text": "Verify that the extreme values (e.g. maximum and minimum values of the variable type) are considered and does change the logic flow of the contract."
+        },
+        {
+          "id": "5.4",
+          "text": "Verify that non-strict inequality is used for balance equality."
+        },
+        {
+          "id": "5.5",
+          "text": "Verify that there is a correct order of magnitude in the calculations."
+        },
+        {
+          "id": "5.6",
+          "text": "Verify that in calculations, multiplication is performed before division for accuracy."
+        },
+        {
+          "id": "5.7",
+          "text": "Verify that there are no vulnerabilities associated with arithmetics."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V6",
+      "title": "Malicious input handling",
+      "file": "0x15-V6-Malicious-Input-Handling.md",
+      "items": [
+        {
+          "id": "6.1",
+          "text": "Verify that if the input (function parameters) is validated, the positive validation approach (allowlisting) is used where possible."
+        },
+        {
+          "id": "6.2",
+          "text": "Verify that the length of the address being passed is determined and validated by smart contract."
+        },
+        {
+          "id": "6.3",
+          "text": "Verify that there are no vulnerabilities associated with malicious input handling."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V7",
+      "title": "Gas usage & limitations",
+      "file": "0x16-V7-Gas-Usage-And-Limitations.md",
+      "items": [
+        {
+          "id": "7.1",
+          "text": "Verify that the usage of gas in the smart contract is anticipated, defined and has clear limitations that cannot be exceeded. Both, code structure and malicious input should not cause gas exhaustion."
+        },
+        {
+          "id": "7.2",
+          "text": "Verify that two types of the addresses are considered when using the send function. Sending Ether to the contract address costs more than sending Ether to the personal address."
+        },
+        {
+          "id": "7.3",
+          "text": "Verify that the contract does not iterate over unbound loops."
+        },
+        {
+          "id": "7.4",
+          "text": "Verify that the contract does not check whether the address is a contract using *extcodesize* opcode."
+        },
+        {
+          "id": "7.5",
+          "text": "Verify that the contract does not generate pseudorandom numbers trivially basing on the information from blockchain (e.g. seeding with the block number)."
+        },
+        {
+          "id": "7.6",
+          "text": "Verify that the contract does not assume fixed-point precision but uses a multiplier or store both the numerator and denominator instead."
+        },
+        {
+          "id": "7.7",
+          "text": "Verify that, if signed transactions are used for relaying, the signatures are created in the same way for every possible flow to prevent replay attacks."
+        },
+        {
+          "id": "7.8",
+          "text": "Verify that there exists a mechanism that protects the contract from a replay attack in case of a hard-fork."
+        },
+        {
+          "id": "7.9",
+          "text": "Verify that all library functions that should be upgradeable are not internal."
+        },
+        {
+          "id": "7.10",
+          "text": "Verify that the *external* keyword is used for functions that can be called externally only to save gas."
+        },
+        {
+          "id": "7.11",
+          "text": "Verify that there is no hard-coded amount of gas assigned to the function call (the gas prices may vary in the future)."
+        },
+        {
+          "id": "7.12",
+          "text": "Verify that there are no vulnerabilities associated with gas usage & limitations."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V8",
+      "title": "Business logic",
+      "file": "0x17-V8-Business-Logic.md",
+      "items": [
+        {
+          "id": "8.1",
+          "text": "Verify that the contract logic implementation corresponds to the documentation."
+        },
+        {
+          "id": "8.2",
+          "text": "Verify that the business logic flows of smart contracts proceed in a sequential step order and it is not possible to skip any part of it or to do it in a different order than designed."
+        },
+        {
+          "id": "8.3",
+          "text": "Verify that the contract has business limits and correctly enforces it."
+        },
+        {
+          "id": "8.4",
+          "text": "Verify that the business logic of contract does not rely on the values retrieved from untrusted contracts with multiple calls of the same function."
+        },
+        {
+          "id": "8.5",
+          "text": "Verify that the contract logic does not rely on the balance of contract (e.g. balance == 0)."
+        },
+        {
+          "id": "8.6",
+          "text": "Verify that the sensitive operations of contract do not depend on the block data (i.e. block hash, timestamp)."
+        },
+        {
+          "id": "8.7",
+          "text": "Verify that the contract uses mechanisms that mitigate transaction-ordering dependence (front-running) attacks (e.g. pre-commit scheme)."
+        },
+        {
+          "id": "8.8",
+          "text": "Verify that the contract does not send funds automatically but it lets users withdraw funds on their own in separate transaction instead."
+        },
+        {
+          "id": "8.9",
+          "text": "Verify that the inherited contracts do not contain identical functions or the order of inheritance is carefully specified."
+        },
+        {
+          "id": "8.10",
+          "text": "Verify that the business logic does not compare the extcodehash return value with 0 to check whether another address is contract (the hash of empty data is returned in such case)."
+        },
+        {
+          "id": "8.11",
+          "text": "Verify that there are no vulnerabilities associated with business logic."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V9",
+      "title": "Denial of service",
+      "file": "0x18-V9-Denial-Of-Service.md",
+      "items": [
+        {
+          "id": "9.1",
+          "text": "Verify that the self-destruct functionality is used only if necessary. If it is included in the contract, it should be clearly described in the documentation."
+        },
+        {
+          "id": "9.2",
+          "text": "Verify that the business logic does not block its flows when any of the participants is absent forever."
+        },
+        {
+          "id": "9.3",
+          "text": "Verify that the contract logic does not disincentivize users to use contracts (e.g. the cost of transaction is higher that the profit)."
+        },
+        {
+          "id": "9.4",
+          "text": "Verify that the expressions of functions assert or require to have a passing variant."
+        },
+        {
+          "id": "9.5",
+          "text": "Verify that if the fallback function is not callable by anyone, it is not blocking the functionalities of contract and the contract is not vulnerable to Denial of Service attacks."
+        },
+        {
+          "id": "9.6",
+          "text": "Verify that the function calls to external contracts (e.g. *send*, *call*) are not the arguments of *require* and *assert* functions."
+        },
+        {
+          "id": "9.7",
+          "text": "Verify that the function declarations are callable by the used compiler version (see the *Uncallable function example* link below)."
+        },
+        {
+          "id": "9.8",
+          "text": "Verify that there are no vulnerabilities associated with availability."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V10",
+      "title": "Token",
+      "file": "0x19-V10-Token.md",
+      "items": [
+        {
+          "id": "10.1",
+          "text": "Verify that the token contract follows a tested and stable token standard."
+        },
+        {
+          "id": "10.2",
+          "text": "Use the approve function from the ERC-20 standard to change allowed amount only to 0 or from 0."
+        },
+        {
+          "id": "10.3",
+          "text": "Verify that the contract does not allow to transfer tokens to zero address."
+        },
+        {
+          "id": "10.4",
+          "text": "Verify that the re-entracy attack has been considered when using the token contracts with callbacks (e.g. ERC-777)."
+        },
+        {
+          "id": "10.5",
+          "text": "Verify that the transfer business logic is consistent, especially when re-sending tokens to the same address (msg.sender == destination)."
+        },
+        {
+          "id": "10.6",
+          "text": "Verify that there are no vulnerabilities associated with Token."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V11",
+      "title": "Code clarity",
+      "file": "0x20-V11-Code-Clarity.md",
+      "items": [
+        {
+          "id": "11.1",
+          "text": "Verify that the logic is clear and modularized in multiple simple contracts and functions."
+        },
+        {
+          "id": "11.2",
+          "text": "Verify that the inheritance order is considered for contracts that use multiple inheritance and shadow functions."
+        },
+        {
+          "id": "11.3",
+          "text": "Verify that the contract uses existing and tested code (e.g. token contract or mechanisms like *ownable*) instead of implementing its own."
+        },
+        {
+          "id": "11.4",
+          "text": "Verify that the same rules for variable naming are followed throughout all the contracts (e.g. use the same variable name for the same object)."
+        },
+        {
+          "id": "11.5",
+          "text": "Verify that variables with similar names are not used."
+        },
+        {
+          "id": "11.6",
+          "text": "Verify that all variables are defined as storage or memory variable."
+        },
+        {
+          "id": "11.7",
+          "text": "Verify that all storage variables are initialised."
+        },
+        {
+          "id": "11.8",
+          "text": "Verify that the constructor keyword is used for Solidity version greater than 0.4.24. For older versions of Solidity make sure the constructor name is the same as contract's name."
+        },
+        {
+          "id": "11.9",
+          "text": "Verify that the functions which specify a return type return the value."
+        },
+        {
+          "id": "11.10",
+          "text": "Verify that all functions are used. Unused ones should be removed."
+        },
+        {
+          "id": "11.11",
+          "text": "Verify that the *require* function is used instead of the *revert* function in *if* statement."
+        },
+        {
+          "id": "11.12",
+          "text": "Verify that the *assert* function is used to test for internal errors and the *require* function is used to ensure a valid condition on the input from users and external contracts."
+        },
+        {
+          "id": "11.13",
+          "text": "Verify that assembly code is used only if necessary."
+        },
+        {
+          "id": "11.14",
+          "text": "Verify that there is a description in the form of 1-2 short sentences of what the contract is for at the beginning of the contract."
+        },
+        {
+          "id": "11.15",
+          "text": "Verify that if the system uses a ready-made implementation of the contract, it has been marked in the comment. If it contains changes from the original, those have been specified."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V12",
+      "title": "Test coverage",
+      "file": "0x21-V12-Test-Coverage.md",
+      "items": [
+        {
+          "id": "12.1",
+          "text": "Verify that considered as sensitive functions of verified contract are covered with tests in the development phase."
+        },
+        {
+          "id": "12.2",
+          "text": "Verify that the implementation of verified contract has been checked for security vulnerabilities using static and dynamic analysis."
+        },
+        {
+          "id": "12.3",
+          "text": "Verify that the specification of smart contract has been formally verified."
+        },
+        {
+          "id": "12.4",
+          "text": "Verify that the specification and the result of formal verification is included in the documentation."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "code": "V14",
+      "title": "Decentralized Finance",
+      "file": "0x23-V14-Decentralized-Finance.md",
+      "items": [
+        {
+          "id": "14.2",
+          "text": "Verify that the functions which change lender's balance and lend cryptocurrency are non-re-entrant if the smart contract allows to borrow the main platform's cryptocurrency (e.g. Ethereum). It blocks the attacks that update the borrower's balance during the flash loan execution."
+        },
+        {
+          "id": "14.3",
+          "text": "Verify that the flash loan function can call only a predefined function on the receiver contract. If it is possible, define a trusted subset of contracts to be called. Usually, the sender (borrower) contract is the one to be called back."
+        },
+        {
+          "id": "14.4",
+          "text": "Verify that the receiver's function that handles borrowed ETH or tokens can be called only by the pool and within a process initiated by the receiver's owner or other trusted source (e.g. multisig), if it includes potentially dangerous operations (e.g. sending back more ETH/tokens than borrowed)."
+        },
+        {
+          "id": "14.5",
+          "text": "Verify that the calculations of the share in a liquidity pool are performed with the highest possible precision (e.g. if the contribution is calculated for ETH it should be done with 18 decimals precision - for Wei, not Ether). The dividend must be multiplied by the 10 to the power of the number of decimals (e.g. dividend * 10**18 / divisor)."
+        },
+        {
+          "id": "14.6",
+          "text": "Verify that the rewards cannot be calculated and distributed within the same function call that deposits tokens (it should also be defined as non-re-entrant). That protects from the momentary fluctuations in shares."
+        },
+        {
+          "id": "14.7",
+          "text": "Verify that the governance contracts are protected from the attacks that use flash loans. One possible security is to require the process of depositing governance tokens and proposing a change to be executed in different transactions included in different blocks."
+        },
+        {
+          "id": "14.8",
+          "text": "Verify that, when using an on-chain oracles, the smart contract is able to pause the operations based on the oracle's result (in case of oracle has been compromised)."
+        },
+        {
+          "id": "14.9",
+          "text": "Verify that the external contracts (even trusted) that are allowed to change the attributes of the smart contract (e.g. token price) have the following limitations implemented: a thresholds for the change (e.g. no more/less than 5%) and a limit of updates (e.g. one update per day)."
+        },
+        {
+          "id": "14.10",
+          "text": "Verify that the smart contract attributes that can be updated by the external contracts (even trusted) are monitored (e.g. using events) and the procedure of incident response is implemented (e.g. the response to an ongoing attack)."
+        },
+        {
+          "id": "14.11",
+          "text": "Verify that the complex math operations that consist of both multiplication and division operations firstly perform the multiplications and then division."
+        },
+        {
+          "id": "14.12",
+          "text": "Verify that, when calculating conversion price (e.g. price in ETH for selling a token), the numerator and denominator are multiplied by the reserves (see the *getInputPrice* function in *UniswapExchange* contract as an example)."
+        }
+      ]
+    }
+  ]
+}
